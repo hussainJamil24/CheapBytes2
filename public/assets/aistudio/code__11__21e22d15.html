@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><title>CheapBytes Admin</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;margin:0;padding:0;min-height:100%;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-error": "#ffffff", "on-secondary-fixed-variant": "#783200", "primary": "#426650", "tertiary-fixed": "#ffdbcb", "surface-container-highest": "#e6e2db", "on-tertiary-fixed-variant": "#713714", "on-tertiary": "#ffffff", "tertiary-container": "#dd8e65", "surface-container-low": "#f7f3ec", "on-secondary-container": "#632800", "surface-variant": "#e6e2db", "primary-container": "#84aa91", "tertiary-fixed-dim": "#ffb691", "outline": "#727973", "on-secondary-fixed": "#331100", "on-primary": "#ffffff", "surface-container": "#f2ede7", "secondary-fixed-dim": "#ffb690", "surface-container-high": "#ece8e1", "on-secondary": "#ffffff", "secondary": "#9d4400", "on-background": "#1c1c18", "on-primary-container": "#1b3f2b", "background": "#fdf9f2", "inverse-on-surface": "#f5f0e9", "surface-dim": "#ded9d3", "on-surface-variant": "#414843", "primary-fixed-dim": "#a8d0b5", "primary-fixed": "#c4ecd0", "on-primary-fixed": "#002111", "on-tertiary-container": "#5e2806", "surface-container-lowest": "#ffffff", "error-container": "#ffdad6", "on-primary-fixed-variant": "#2b4e3a", "inverse-primary": "#a8d0b5", "on-tertiary-fixed": "#341100", "surface-bright": "#fdf9f2", "secondary-container": "#fe8032", "inverse-surface": "#32302c", "surface-tint": "#426650", "on-error-container": "#93000a", "error": "#ba1a1a", "tertiary": "#8e4d2a", "secondary-fixed": "#ffdbca", "outline-variant": "#c1c8c1", "on-surface": "#1c1c18", "surface": "#fdf9f2" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-lg": "1.5rem", "gutter-sm": "0.75rem", "gutter": "1rem", "margin": "1rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "margin-lg": "1.5rem", "space-md": "1rem", "space-xl": "2rem" }, "fontFamily": { "headline-xl-mobile": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"] }, "fontSize": { "headline-xl-mobile": ["28px", { "lineHeight": "34px", "fontWeight": "800" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "700" }], "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "700" }], "headline-xl": ["36px", { "lineHeight": "44px", "fontWeight": "800" }], "label-sm": ["10px", { "lineHeight": "14px", "fontWeight": "800" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "headline-lg": ["28px", { "lineHeight": "36px", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "18px", "fontWeight": "700" }], "headline-lg-mobile": ["22px", { "lineHeight": "28px", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface min-h-full flex flex-col antialiased"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(100,70,30,0.06)]"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><div class="flex-shrink-0 relative"><span class="flex items-center justify-center w-9 h-9 rounded-full bg-primary/10 text-primary"><span class="material-symbols-outlined text-[20px]">eco</span></span></div><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-on-surface truncate tracking-tight">CheapBytes Admin</span><span class="hidden sm:inline-flex text-on-surface-variant font-label-sm text-label-sm">•</span><span class="hidden sm:inline-flex font-label-md text-label-md text-primary font-bold truncate">Merchants</span></div><div class="flex items-center gap-space-xs"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span><span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider">Cyprus Live</span><span class="text-outline font-label-sm text-label-sm">•</span><span class="font-label-sm text-label-sm text-secondary font-bold">25% Commission</span></div></div></div><div class="flex items-center gap-space-xs flex-shrink-0"><button aria-label="Notifications" class="relative w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[24px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-secondary ring-2 ring-surface"></span></button><div class="flex items-center pl-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_2px_6px_rgba(100,70,30,0.12)]" src="https://lh3.googleusercontent.com/aida/ALJJyrBFM-VdYTgNZd_76BzP0ZwH8qd5PefPkvyGFrJdHcBY6_BDp5kGtHS_Z7ukdBH5M6BIBOK401vJsWh9QiuArQC32h6jbHYoiuGfetiUGX-Gq7zPthD-_WQacjbaOnyz57VqMVKTg5yqVOPaMeSOozclUgEB8pM2lkMTQ3TCPeIKojXGqxesr1wHDArBQ8qp_NFh4BO9upMdPyYq2v_cJKYEGMSStSuWtviPHTsyR3IBNnd0qj0-3flH6Q"/></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-24 bg-surface px-margin"><div class="flex flex-col w-full pb-8 space-y-space-md">
+<!-- Interactive Feedback Banner / Cyprus Operational Live Status -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-low p-space-md shadow-sm">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="space-y-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-primary animate-ping"></span>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Merchant Network Live</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">42 Partner Kitchens</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Live audit of surplus bags, 25% take-rate, and regional food hygiene records.</p>
+</div>
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">verified</span>
+</div>
+</div>
+<!-- Quick Metric Strip -->
+<div class="grid grid-cols-2 gap-gutter-sm mt-space-sm pt-space-sm border-t-0">
+<div class="p-space-xs rounded-lg bg-surface-container flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px]">euro_symbol</span>
+<div class="min-w-0">
+<p class="font-label-sm text-label-sm text-on-surface-variant leading-none">Net 25% Intake</p>
+<p class="font-headline-sm text-headline-sm text-secondary truncate font-extrabold">€1,360.12</p>
+</div>
+</div>
+<div class="p-space-xs rounded-lg bg-surface-container flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px]">compost</span>
+<div class="min-w-0">
+<p class="font-label-sm text-label-sm text-on-surface-variant leading-none">Food Rescued</p>
+<p class="font-headline-sm text-headline-sm text-primary truncate font-extrabold">1,420 kg</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Search & Cyprus District Controls -->
+<div class="space-y-space-sm">
+<!-- Search Bar with Cyprus Specific Hints -->
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span>
+<input class="w-full h-11 pl-10 pr-10 rounded-full bg-surface-container-lowest text-on-surface placeholder:text-outline font-body-sm text-body-sm shadow-sm focus:outline-none focus:ring-0 transition-all" id="merchant-search" placeholder="Search bakery, business name, Cyprus VAT, city..." type="text"/>
+<button aria-label="Clear Search" class="hidden absolute right-3 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center hover:bg-surface-container-highest" id="search-clear-btn" type="button">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+<!-- District Selector (Pill Slider) -->
+<div class="flex items-center gap-space-xs overflow-x-auto no-scrollbar py-0.5">
+<button class="district-pill flex-shrink-0 px-3.5 py-1.5 rounded-full font-label-md text-label-md transition-all bg-primary text-on-primary shadow-sm" data-district="all" type="button">
+        All Cyprus
+      </button>
+<button class="district-pill flex-shrink-0 px-3.5 py-1.5 rounded-full font-label-md text-label-md transition-all bg-surface-container-lowest text-on-surface-variant shadow-sm hover:bg-surface-container" data-district="nicosia" type="button">
+        Nicosia (Lefkosia)
+      </button>
+<button class="district-pill flex-shrink-0 px-3.5 py-1.5 rounded-full font-label-md text-label-md transition-all bg-surface-container-lowest text-on-surface-variant shadow-sm hover:bg-surface-container" data-district="limassol" type="button">
+        Limassol (Lemesos)
+      </button>
+<button class="district-pill flex-shrink-0 px-3.5 py-1.5 rounded-full font-label-md text-label-md transition-all bg-surface-container-lowest text-on-surface-variant shadow-sm hover:bg-surface-container" data-district="larnaca" type="button">
+        Larnaca
+      </button>
+<button class="district-pill flex-shrink-0 px-3.5 py-1.5 rounded-full font-label-md text-label-md transition-all bg-surface-container-lowest text-on-surface-variant shadow-sm hover:bg-surface-container" data-district="paphos" type="button">
+        Paphos
+      </button>
+</div>
+<!-- Status Category Filter Chips -->
+<div class="flex items-center gap-space-xs overflow-x-auto no-scrollbar pt-0.5 pb-1">
+<button class="status-chip flex-shrink-0 px-3 py-1 rounded-full font-label-sm text-label-sm font-bold bg-secondary-fixed text-on-secondary-fixed" data-status="all" type="button">
+        All (42)
+      </button>
+<button class="status-chip flex-shrink-0 px-3 py-1 rounded-full font-label-sm text-label-sm font-bold bg-surface-container text-on-surface-variant hover:bg-surface-container-high" data-status="verified" type="button">
+        Verified (38)
+      </button>
+<button class="status-chip flex-shrink-0 px-3 py-1 rounded-full font-label-sm text-label-sm font-bold bg-tertiary-fixed text-on-tertiary-fixed flex items-center gap-1" data-status="pending" type="button">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+        Pending Review (2)
+      </button>
+<button class="status-chip flex-shrink-0 px-3 py-1 rounded-full font-label-sm text-label-sm font-bold bg-surface-container text-on-surface-variant hover:bg-surface-container-high" data-status="high-volume" type="button">
+        High Volume (12)
+      </button>
+<button class="status-chip flex-shrink-0 px-3 py-1 rounded-full font-label-sm text-label-sm font-bold bg-surface-container text-on-surface-variant hover:bg-surface-container-high" data-status="suspended" type="button">
+        Suspended (2)
+      </button>
+</div>
+</div>
+<!-- Commission & Settlement Health Widget -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-space-md shadow-sm">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">account_balance_wallet</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Commission &amp; Payout Policy</h3>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-bold">
+        98.6% Healthy
+      </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+      Standard Platform Rule: <span class="font-bold text-on-surface">25% fee</span> auto-deducted at Stripe checkout, or billed bi-weekly for cash-on-collection pickups.
+    </p>
+<!-- Mini Progress Health Meter -->
+<div class="mt-space-sm space-y-1">
+<div class="flex justify-between items-center font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Merchant Compliance Index</span>
+<span class="font-bold text-primary">98.6% Target Met</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-700" style="width: 98.6%"></div>
+</div>
+<div class="flex justify-between items-center font-label-sm text-label-sm text-outline pt-0.5">
+<span>0 Disputed Claims</span>
+<span>Cyprus VAT Audit Clean</span>
+</div>
+</div>
+</div>
+<!-- Merchant Cards Section -->
+<div class="space-y-space-sm" id="merchant-list-container">
+<!-- Card 1: Zorbas Bakeries (Ledras Branch, Nicosia) -->
+<article class="merchant-item rounded-xl bg-surface-container-lowest p-space-md shadow-sm space-y-space-sm" data-city="nicosia" data-state="verified high-volume">
+<!-- Header Row -->
+<div class="flex items-start gap-space-sm">
+<img class="w-14 h-14 rounded-xl object-cover flex-shrink-0 bg-surface-container" data-alt="Artisanal Cypriot bakery window display with fresh sourdough loaves, tahinopita pastries, and olive pies in Ledras street Nicosia bathed in warm golden daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeFaY0GaD1eIGyhJpjqBB8AdUYvEBeTLXHBmPPTVOW1haLQY1gMWLEE_unoq7meK7Rn6tux45lcIu9RmueakQjKFg61dF1-rfhpq8uu4MjjnFaF95N1ak4mllevSFxiiauISwb6yPiSxkomtjOZudW3gwJNU1fhqfzux5FEI-9VHLTVmKOmU9LXjLL8McJrmxz1XLWW1uqgL4hwV02ybHLpRAonzCL4xwnluPDs8Q"/>
+<div class="min-w-0 flex-1">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm font-extrabold flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+              Verified Partner
+            </span>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">CY10293848L</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate mt-0.5">Zorbas Bakeries</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 truncate">
+<span class="material-symbols-outlined text-[15px] text-tertiary">location_on</span>
+            Ledras Branch • Nicosia (Lefkosia)
+          </p>
+</div>
+</div>
+<!-- Financial & Rescued Performance Bento Block -->
+<div class="grid grid-cols-2 gap-gutter-sm rounded-lg bg-surface-container-low p-space-sm">
+<div class="space-y-0.5">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Monthly GMV</p>
+<p class="font-headline-sm text-headline-sm text-on-surface font-extrabold">€2,840.50</p>
+<div class="flex items-center gap-1 text-secondary font-label-sm text-label-sm font-bold">
+<span>25% Cut:</span>
+<span>€710.12</span>
+</div>
+</div>
+<div class="space-y-0.5">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Surplus Rescued</p>
+<p class="font-headline-sm text-headline-sm text-primary font-extrabold">412 bags</p>
+<div class="flex items-center gap-1 text-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold truncate">
+<span class="material-symbols-outlined text-[13px]">eco</span>
+<span>988 kg offset</span>
+</div>
+</div>
+</div>
+<!-- Operational Reliability Stats -->
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm px-1">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold text-on-surface">4.9</span>
+<span>(340 reviews)</span>
+</div>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span class="font-bold">99.2% on-time pickup</span>
+</div>
+</div>
+<!-- Action Button Group -->
+<div class="grid grid-cols-3 gap-gutter-sm pt-space-xs">
+<button class="h-9 px-2 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-surface-container-high transition-colors flex items-center justify-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span>Audit</span>
+</button>
+<button class="h-9 px-2 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-surface-container-high transition-colors flex items-center justify-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">payments</span>
+<span>Payouts</span>
+</button>
+<button class="h-9 px-2 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm hover:opacity-95 transition-opacity flex items-center justify-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">shopping_bag</span>
+<span>Bags (6)</span>
+</button>
+</div>
+</article>
+<!-- Card 2: To Kypriako Mezedopoleio (Eleftheria Sq, Nicosia) -->
+<article class="merchant-item rounded-xl bg-surface-container-lowest p-space-md shadow-sm space-y-space-sm" data-city="nicosia" data-state="verified">
+<!-- Header Row -->
+<div class="flex items-start gap-space-sm">
+<img class="w-14 h-14 rounded-xl object-cover flex-shrink-0 bg-surface-container" data-alt="Rustic Mediterranean tavern interior in Cyprus featuring meze ceramic platters, grilled halloumi, fresh pita, and terraced wooden chairs near Eleftheria square" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOlZe1Y8gWNcfOzjCChJBRr0PdL_pnqndQGw1gq9FfJ7She___lBIJz1fsbUyIbd-C9Gv5ahjoKJn2c8C2XceqejvpUR3UFDgbPJYZfeEcHC6qDDzhWZ7ubmqfB9-gXzQ1OAWy44F3GyfRb3lYr3rZ7NzlxCivVIGgAZ3Zs8v85HQ-Vl6y-pjREXUqMhq44g3RoAYncp84h_GzVeAzpKWeIjVzoMepTf67Y0ZcM18"/>
+<div class="min-w-0 flex-1">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm font-extrabold flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+              Verified Partner
+            </span>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">CY20491823T</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate mt-0.5">To Kypriako Mezedopoleio</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 truncate">
+<span class="material-symbols-outlined text-[15px] text-tertiary">location_on</span>
+            Eleftheria Sq • Nicosia (Lefkosia)
+          </p>
+</div>
+</div>
+<!-- Financial & Surplus Numbers -->
+<div class="grid grid-cols-2 gap-gutter-sm rounded-lg bg-surface-container-low p-space-sm">
+<div class="space-y-0.5">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Monthly GMV</p>
+<p class="font-headline-sm text-headline-sm text-on-surface font-extrabold">€1,620.00</p>
+<div class="flex items-center gap-1 text-secondary font-label-sm text-label-sm font-bold">
+<span>25% Cut:</span>
+<span>€405.00</span>
+</div>
+</div>
+<div class="space-y-0.5">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Surplus Rescued</p>
+<p class="font-headline-sm text-headline-sm text-primary font-extrabold">184 boxes</p>
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-secondary text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold text-on-surface">4.8</span>
+<span>(198 reviews)</span>
+</div>
+</div>
+</div>
+<!-- Action Button Group -->
+<div class="grid grid-cols-2 gap-gutter-sm pt-space-xs">
+<button class="h-9 px-3 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-surface-container-high transition-colors flex items-center justify-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[16px]">receipt_long</span>
+<span>Audit Listings</span>
+</button>
+<button class="h-9 px-3 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm hover:bg-primary/20 transition-colors flex items-center justify-center gap-1.5 font-bold" type="button">
+<span class="material-symbols-outlined text-[16px]">call</span>
+<span>Contact Store</span>
+</button>
+</div>
+</article>
+<!-- Card 3: Maratheftiko Deli & Fromagerie (Limassol Marina) -->
+<article class="merchant-item rounded-xl bg-surface-container-lowest p-space-md shadow-sm space-y-space-sm" data-city="limassol" data-state="verified">
+<!-- Header Row -->
+<div class="flex items-start gap-space-sm">
+<img class="w-14 h-14 rounded-xl object-cover flex-shrink-0 bg-surface-container" data-alt="Gourmet delicatessen shelf in Limassol Marina displaying Cypriot goat cheeses, cured lountza, artisanal olive oils and wine bottles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIPbDBMxPpcGzfplv_tqnzJ02qbNnwzPJ5ur7szIf9OSXvBa6Kd5garPZ1FNZxmAHaoqh0hrrH2mE4kUoG5nigu0w_XNjZHI57o9xslw8DbW91pxow1BFTCtNcVl6dFAzlwpfUw0nr6NFpCEYL0rbsz4sNlFfDUbitptH85BWmtgzP-SASt4uk2IBC61ZrNwz3qO8zIG2P7qEvFo6isYONGKmqRPsoGJTYgrTCDsQ"/>
+<div class="min-w-0 flex-1">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm font-extrabold flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+              Verified Partner
+            </span>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">CY39102941P</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate mt-0.5">Maratheftiko Deli &amp; Fromagerie</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 truncate">
+<span class="material-symbols-outlined text-[15px] text-tertiary">location_on</span>
+            Limassol Marina • Lemesos
+          </p>
+</div>
+</div>
+<!-- Financial Bento -->
+<div class="grid grid-cols-2 gap-gutter-sm rounded-lg bg-surface-container-low p-space-sm">
+<div class="space-y-0.5">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Monthly GMV</p>
+<p class="font-headline-sm text-headline-sm text-on-surface font-extrabold">€980.00</p>
+<div class="flex items-center gap-1 text-secondary font-label-sm text-label-sm font-bold">
+<span>25% Cut:</span>
+<span>€245.00</span>
+</div>
+</div>
+<div class="space-y-0.5">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Customer Score</p>
+<div class="flex items-center gap-1 font-headline-sm text-headline-sm text-on-surface font-extrabold">
+<span class="material-symbols-outlined text-secondary text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span>4.7</span>
+</div>
+<p class="font-label-sm text-label-sm text-primary font-semibold">100% Bag Fill Rate</p>
+</div>
+</div>
+<!-- Quick Action Single Row -->
+<div class="grid grid-cols-2 gap-gutter-sm pt-space-xs">
+<button class="h-9 px-3 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-surface-container-high transition-colors flex items-center justify-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span>Audit Listings</span>
+</button>
+<button class="h-9 px-3 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-surface-container-high transition-colors flex items-center justify-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+<span>Settings</span>
+</button>
+</div>
+</article>
+<!-- Card 4: New Bakery Applicant: Larnaca Seaside Artisans -->
+<article class="merchant-item rounded-xl bg-surface-container-lowest p-space-md shadow-md space-y-space-sm ring-0" data-city="larnaca" data-state="pending">
+<!-- High Priority Badge -->
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-extrabold flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+          Pending Verification
+        </span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Action Required</span>
+</div>
+<!-- Header Row -->
+<div class="flex items-start gap-space-sm">
+<img class="w-14 h-14 rounded-xl object-cover flex-shrink-0 bg-surface-container" data-alt="Sunlit seaside bakery storefront in Finikoudes Larnaca with fresh flaounes and Mediterranean sesame breads on wood cutting boards" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyUXUMd_0jF3MBTZcaPiQgUmlhZX_QWrol376TOO1JC45oIlPOL0-ANSPX1eWaluwSvYk36GCZ8SACmSM0HFkbagUWlZSHa0OdJiv4mRwJqLre_jDKqzQRD9ffb8YIJ2EkucQw38SnoDl__8WAt_OKsJfCrt1ZwHeYlTyTEkETSAigFP09_yPcwflpA2-HKANgHScAb-7R-3QOa_Jvjv_sAdjiBbWBnXw27a8BrMw"/>
+<div class="min-w-0 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Larnaca Seaside Artisans</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 truncate">
+<span class="material-symbols-outlined text-[15px] text-tertiary">location_on</span>
+            Finikoudes Promenade • Larnaca
+          </p>
+<p class="font-label-sm text-label-sm text-outline mt-0.5">Applied: Today at 09:14 AM</p>
+</div>
+</div>
+<!-- Submitted Compliance Attachments Checklist -->
+<div class="rounded-lg bg-surface-container-low p-space-sm space-y-space-xs">
+<p class="font-label-sm text-label-sm text-on-surface font-bold uppercase tracking-wider">Uploaded Documents (Cyprus RoC)</p>
+<div class="flex items-center justify-between text-on-surface font-body-sm text-body-sm bg-surface-container-lowest px-2.5 py-1.5 rounded-lg shadow-sm">
+<div class="flex items-center gap-2 truncate">
+<span class="material-symbols-outlined text-primary text-[18px]">verified_user</span>
+<span class="truncate">Health_Sanitary_Permit_2025.pdf</span>
+</div>
+<button aria-label="Inspect Health Permit" class="text-secondary font-label-sm text-label-sm font-bold flex-shrink-0" type="button">View</button>
+</div>
+<div class="flex items-center justify-between text-on-surface font-body-sm text-body-sm bg-surface-container-lowest px-2.5 py-1.5 rounded-lg shadow-sm">
+<div class="flex items-center gap-2 truncate">
+<span class="material-symbols-outlined text-primary text-[18px]">badge</span>
+<span class="truncate">Cyprus_RoC_VAT_Reg.pdf</span>
+</div>
+<button aria-label="Inspect RoC Certificate" class="text-secondary font-label-sm text-label-sm font-bold flex-shrink-0" type="button">View</button>
+</div>
+</div>
+<!-- Urgent Action Buttons -->
+<div class="grid grid-cols-2 gap-gutter-sm pt-space-xs">
+<button class="h-10 px-3 rounded-full bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors flex items-center justify-center gap-1" id="btn-request-docs" type="button">
+<span class="material-symbols-outlined text-[18px]">contact_support</span>
+<span>Request Info</span>
+</button>
+<button class="h-10 px-3 rounded-full bg-primary text-on-primary font-label-md text-label-md hover:opacity-95 transition-all shadow-sm flex items-center justify-center gap-1.5" id="btn-approve-merchant" type="button">
+<span class="material-symbols-outlined text-[18px]">task_alt</span>
+<span>Approve &amp; Onboard</span>
+</button>
+</div>
+</article>
+</div>
+<!-- Empty State (Hidden by default, triggered on no search/filter matches) -->
+<div class="hidden flex-col items-center justify-center py-12 px-space-md text-center rounded-xl bg-surface-container-lowest space-y-space-sm shadow-sm" id="no-merchants-state">
+<div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[32px]">store_mall_directory</span>
+</div>
+<div class="space-y-1">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">No Partner Found</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-xs">
+        We couldn't find any merchant matching that VAT, name, or city filter across Cyprus.
+      </p>
+</div>
+<button class="px-4 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" id="reset-filters-btn" type="button">
+      Reset All Filters
+    </button>
+</div>
+<!-- Global Action Toast (DOM Micro-interaction) -->
+<div class="fixed top-20 left-1/2 -translate-x-1/2 z-50 transform -translate-y-12 opacity-0 pointer-events-none transition-all duration-300 flex items-center gap-2 px-4 py-2.5 rounded-full bg-inverse-surface text-inverse-on-surface shadow-xl font-label-md text-label-md" id="toast-notification">
+<span class="material-symbols-outlined text-primary-fixed-dim text-[18px]" id="toast-icon">check_circle</span>
+<span id="toast-message">Merchant status updated successfully.</span>
+</div>
+</div>
+<script>
+  (function () {
+    const searchInput = document.getElementById('merchant-search');
+    const clearBtn = document.getElementById('search-clear-btn');
+    const districtPills = document.querySelectorAll('.district-pill');
+    const statusChips = document.querySelectorAll('.status-chip');
+    const merchantCards = document.querySelectorAll('.merchant-item');
+    const emptyState = document.getElementById('no-merchants-state');
+    const toast = document.getElementById('toast-notification');
+    const toastMsg = document.getElementById('toast-message');
+    const toastIcon = document.getElementById('toast-icon');
+
+    const approveBtn = document.getElementById('btn-approve-merchant');
+    const requestDocsBtn = document.getElementById('btn-request-docs');
+    const resetFiltersBtn = document.getElementById('reset-filters-btn');
+
+    let currentDistrict = 'all';
+    let currentStatus = 'all';
+    let currentQuery = '';
+
+    function showToast(message, icon = 'check_circle') {
+      if (!toast) return;
+      toastMsg.textContent = message;
+      toastIcon.textContent = icon;
+      toast.classList.remove('opacity-0', '-translate-y-12', 'pointer-events-none');
+      toast.classList.add('opacity-100', 'translate-y-0');
+
+      setTimeout(() => {
+        toast.classList.add('opacity-0', '-translate-y-12', 'pointer-events-none');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 3000);
+    }
+
+    function filterMerchants() {
+      let visibleCount = 0;
+
+      merchantCards.forEach(card => {
+        const city = card.getAttribute('data-city') || '';
+        const states = (card.getAttribute('data-state') || '').split(' ');
+        const cardText = card.innerText.toLowerCase();
+
+        const matchesDistrict = (currentDistrict === 'all' || city === currentDistrict);
+        const matchesStatus = (currentStatus === 'all' || states.includes(currentStatus));
+        const matchesSearch = (!currentQuery || cardText.includes(currentQuery));
+
+        if (matchesDistrict && matchesStatus && matchesSearch) {
+          card.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      if (visibleCount === 0) {
+        emptyState.classList.remove('hidden');
+        emptyState.classList.add('flex');
+      } else {
+        emptyState.classList.add('hidden');
+        emptyState.classList.remove('flex');
+      }
+    }
+
+    // District filter handler
+    districtPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        districtPills.forEach(p => {
+          p.classList.remove('bg-primary', 'text-on-primary');
+          p.classList.add('bg-surface-container-lowest', 'text-on-surface-variant');
+        });
+        pill.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+        pill.classList.add('bg-primary', 'text-on-primary');
+
+        currentDistrict = pill.getAttribute('data-district') || 'all';
+        filterMerchants();
+      });
+    });
+
+    // Status filter handler
+    statusChips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        statusChips.forEach(c => {
+          c.classList.remove('bg-secondary-fixed', 'text-on-secondary-fixed');
+          c.classList.add('bg-surface-container', 'text-on-surface-variant');
+        });
+        chip.classList.remove('bg-surface-container', 'text-on-surface-variant');
+        chip.classList.add('bg-secondary-fixed', 'text-on-secondary-fixed');
+
+        currentStatus = chip.getAttribute('data-status') || 'all';
+        filterMerchants();
+      });
+    });
+
+    // Search input handler
+    if (searchInput) {
+      searchInput.addEventListener('input', (e) => {
+        currentQuery = (e.target.value || '').trim().toLowerCase();
+        if (currentQuery.length > 0) {
+          clearBtn.classList.remove('hidden');
+        } else {
+          clearBtn.classList.add('hidden');
+        }
+        filterMerchants();
+      });
+    }
+
+    if (clearBtn) {
+      clearBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        currentQuery = '';
+        clearBtn.classList.add('hidden');
+        filterMerchants();
+        searchInput.focus();
+      });
+    }
+
+    // Reset filters button in empty state
+    if (resetFiltersBtn) {
+      resetFiltersBtn.addEventListener('click', () => {
+        if (searchInput) searchInput.value = '';
+        currentQuery = '';
+        currentDistrict = 'all';
+        currentStatus = 'all';
+        
+        districtPills.forEach((p, idx) => {
+          if (idx === 0) {
+            p.classList.add('bg-primary', 'text-on-primary');
+            p.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+          } else {
+            p.classList.remove('bg-primary', 'text-on-primary');
+            p.classList.add('bg-surface-container-lowest', 'text-on-surface-variant');
+          }
+        });
+
+        statusChips.forEach((c, idx) => {
+          if (idx === 0) {
+            c.classList.add('bg-secondary-fixed', 'text-on-secondary-fixed');
+            c.classList.remove('bg-surface-container', 'text-on-surface-variant');
+          } else {
+            c.classList.remove('bg-secondary-fixed', 'text-on-secondary-fixed');
+            c.classList.add('bg-surface-container', 'text-on-surface-variant');
+          }
+        });
+
+        if (clearBtn) clearBtn.classList.add('hidden');
+        filterMerchants();
+      });
+    }
+
+    // Interactive Onboard Button
+    if (approveBtn) {
+      approveBtn.addEventListener('click', function () {
+        const applicantCard = this.closest('article');
+        if (applicantCard) {
+          this.disabled = true;
+          this.innerHTML = '<span class="material-symbols-outlined text-[18px] animate-spin">refresh</span><span>Onboarding...</span>';
+
+          setTimeout(() => {
+            applicantCard.setAttribute('data-state', 'verified');
+            const badge = applicantCard.querySelector('.bg-tertiary-fixed');
+            if (badge) {
+              badge.className = 'px-2.5 py-1 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm font-extrabold flex items-center gap-1.5';
+              badge.innerHTML = '<span class="material-symbols-outlined text-[14px]">check_circle</span> Verified & Live in Larnaca';
+            }
+            this.className = 'h-10 px-3 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md flex items-center justify-center gap-1.5 cursor-default';
+            this.innerHTML = '<span class="material-symbols-outlined text-[18px]">done</span><span>Partner Active</span>';
+            showToast('Larnaca Seaside Artisans successfully approved! 25% take-rate active.', 'verified');
+          }, 800);
+        }
+      });
+    }
+
+    // Request Document interaction
+    if (requestDocsBtn) {
+      requestDocsBtn.addEventListener('click', () => {
+        showToast('Official Cyprus Ministry compliance request sent to merchant.', 'forward_to_inbox');
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-4px_20px_rgba(100,70,30,0.08)]" data-active-classes="text-primary font-bold [&amp;&gt;div]:bg-primary-container/25 [&amp;&gt;div&gt;span]:font-bold [&amp;&gt;span]:text-primary"><div class="h-20 px-space-xs flex items-center justify-around"><a class="flex flex-col items-center justify-center w-16 h-14 rounded-xl text-on-surface-variant hover:text-on-surface transition-all gap-space-xs" data-path="overview" href="#"><div class="flex items-center justify-center w-10 h-7 rounded-full transition-colors"><span class="material-symbols-outlined text-[22px]">analytics</span></div><span class="font-label-sm text-label-sm tracking-tight text-center truncate w-full">Overview</span></a><a aria-current="page" class="flex flex-col items-center justify-center w-16 h-14 rounded-xl transition-all gap-space-xs text-primary font-bold [&amp;&gt;div]:bg-primary-container/25 [&amp;&gt;div&gt;span]:font-bold [&amp;&gt;span]:text-primary" data-path="merchants" href="#"><div class="flex items-center justify-center w-10 h-7 rounded-full transition-colors"><span class="material-symbols-outlined text-[22px]">store</span></div><span class="font-label-sm text-label-sm tracking-tight text-center truncate w-full">Merchants</span></a><a class="flex flex-col items-center justify-center w-16 h-14 rounded-xl text-on-surface-variant hover:text-on-surface transition-all gap-space-xs" data-path="products-&amp;-bags" href="#"><div class="flex items-center justify-center w-10 h-7 rounded-full transition-colors"><span class="material-symbols-outlined text-[22px]">shopping_bag</span></div><span class="font-label-sm text-label-sm tracking-tight text-center truncate w-full">Bags</span></a><a class="flex flex-col items-center justify-center w-16 h-14 rounded-xl text-on-surface-variant hover:text-on-surface transition-all gap-space-xs" data-path="discounts" href="#"><div class="flex items-center justify-center w-10 h-7 rounded-full transition-colors"><span class="material-symbols-outlined text-[22px]">percent</span></div><span class="font-label-sm text-label-sm tracking-tight text-center truncate w-full">Discounts</span></a><a class="flex flex-col items-center justify-center w-16 h-14 rounded-xl text-on-surface-variant hover:text-on-surface transition-all gap-space-xs" data-path="finance-&amp;-reports" href="#"><div class="flex items-center justify-center w-10 h-7 rounded-full transition-colors"><span class="material-symbols-outlined text-[22px]">account_balance_wallet</span></div><span class="font-label-sm text-label-sm tracking-tight text-center truncate w-full">Finance</span></a></div></nav></body></html>

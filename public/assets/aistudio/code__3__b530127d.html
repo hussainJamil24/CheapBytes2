@@ -1,0 +1,445 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_stack" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"primary-fixed-dim":"#a8d0b5","outline":"#727973","on-tertiary-fixed-variant":"#713714","on-background":"#1c1c18","surface-tint":"#426650","on-tertiary-fixed":"#341100","surface":"#fdf9f2","surface-container-highest":"#e6e2db","secondary-fixed":"#ffdbca","surface-container-low":"#f7f3ec","surface-variant":"#e6e2db","on-primary-fixed":"#002111","secondary":"#9d4400","on-surface-variant":"#414843","error-container":"#ffdad6","secondary-container":"#fe8032","secondary-fixed-dim":"#ffb690","tertiary-container":"#dd8e65","surface-container-lowest":"#ffffff","error":"#ba1a1a","surface-dim":"#ded9d3","on-tertiary-container":"#5e2806","surface-bright":"#fdf9f2","surface-container-high":"#ece8e1","on-secondary-fixed":"#331100","primary-fixed":"#c4ecd0","background":"#fdf9f2","tertiary":"#8e4d2a","on-primary-container":"#1b3f2b","tertiary-fixed-dim":"#ffb691","on-primary":"#ffffff","on-secondary":"#ffffff","inverse-primary":"#a8d0b5","on-surface":"#1c1c18","on-error-container":"#93000a","inverse-on-surface":"#f5f0e9","primary-container":"#84aa91","surface-container":"#f2ede7","on-secondary-container":"#632800","on-primary-fixed-variant":"#2b4e3a","primary":"#426650","on-tertiary":"#ffffff","on-secondary-fixed-variant":"#783200","inverse-surface":"#32302c","tertiary-fixed":"#ffdbcb","outline-variant":"#c1c8c1","on-error":"#ffffff"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"space-md":"1rem","space-lg":"1.5rem","space-sm":"0.5rem","space-xl":"2rem","margin-lg":"1.5rem","gutter":"1rem","gutter-sm":"0.75rem","margin":"1rem","space-xs":"0.25rem"},fontFamily:{"headline-sm":["Plus Jakarta Sans"],"headline-xl-mobile":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"headline-xl":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"]},fontSize:{"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"700"}],"headline-xl-mobile":["28px",{"lineHeight":"34px","fontWeight":"800"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"18px","fontWeight":"700"}],"label-md":["12px",{"lineHeight":"16px","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"headline-lg":["28px",{"lineHeight":"36px","fontWeight":"700"}],"headline-xl":["36px",{"lineHeight":"44px","fontWeight":"800"}],"label-sm":["10px",{"lineHeight":"14px","fontWeight":"800"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-lg-mobile":["22px",{"lineHeight":"28px","fontWeight":"700"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_4px_16px_-2px_rgba(100,70,30,0.06)] pt-safe"><div class="h-16 px-space-sm flex items-center justify-between"><div class="flex items-center gap-space-xs"><button aria-label="Navigate back" class="w-11 h-11 flex items-center justify-center text-on-surface rounded-full hover:bg-surface-container active:scale-95 transition-all" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span><span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">CYPRUS LIVE • 25% Commission</span></div><h1 class="font-headline-sm text-headline-sm text-on-surface truncate">Merchant Payouts</h1></div></div><div class="flex items-center gap-space-sm pr-space-xs"><span class="px-space-sm py-0.5 rounded-full bg-surface-container-high font-label-sm text-label-sm text-on-surface-variant font-semibold">Admin</span><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_2px_8px_rgba(100,70,30,0.12)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGA3rebDFGq9I-r0iYc23tiN47CKqWNq8CUW3les5uuTYdgP52UnSaTneM-SniY4aWDPIq2L2xCsji5ZQEnn_8iXPdP3qzjyh5yPAAezL9ooCeLzC8HUsO8YhGf8zeFb5gwK7kvQ1NR9Sbcz0Zl4trg284ry7JOaQLsMJ0H8p6p9-AXgIEiS0bwHiG98SPXYJsWomupfa4qFbPPpQ6Zl8EkH0LN5N6LZzJYn4sdI0vZnNku29ytB0e"></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-safe bg-surface"><div class="flex flex-col w-full">
+<!-- Subtle Mediterranean Top Banner & Live Sync Status -->
+<div class="px-margin pt-space-md pb-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-primary animate-ping" style="animation-duration: 2s;"></span>
+<p class="font-label-md text-label-md text-primary font-bold">Ledger Synced Live (Cyprus EEST)</p>
+</div>
+<div class="flex items-center gap-1 bg-surface-container-high px-space-sm py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[14px] text-tertiary">lock</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold tracking-tight">SEPA Protocol Ready</span>
+</div>
+</div>
+<!-- Key Metrics Bento Grid (Level 1 Elevation) -->
+<div class="px-margin pb-space-md">
+<div class="grid grid-cols-2 gap-gutter-sm">
+<!-- Gross GMV Card -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_4px_16px_-2px_rgba(100,70,30,0.06)] relative overflow-hidden flex flex-col justify-between">
+<div class="absolute -right-4 -bottom-4 w-16 h-16 rounded-full bg-surface-container opacity-40 pointer-events-none"></div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Gross GMV</span>
+<span class="material-symbols-outlined text-[18px] text-primary" style="font-variation-settings: 'FILL' 1;">payments</span>
+</div>
+<div class="mt-space-sm">
+<p class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight">€24,850<span class="font-label-md text-label-md text-outline">.00</span></p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[14px] text-primary">trending_up</span>
+<p class="font-label-sm text-label-sm text-primary font-bold">+18.4% vs Sep</p>
+</div>
+</div>
+</div>
+<!-- Commission Card -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_4px_16px_-2px_rgba(100,70,30,0.06)] relative overflow-hidden flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider font-extrabold">25% Commission</span>
+<span class="material-symbols-outlined text-[18px] text-secondary" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+</div>
+<div class="mt-space-sm">
+<p class="font-headline-lg-mobile text-headline-lg-mobile text-secondary tracking-tight">€6,212<span class="font-label-md text-label-md text-secondary">.50</span></p>
+<div class="flex items-center gap-1 mt-1"><span class="font-label-sm text-label-sm text-on-surface-variant">25% Net Rev (Excl Delivery)</span></div>
+</div>
+</div>
+<!-- Orders Volume Card -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_4px_16px_-2px_rgba(100,70,30,0.06)] flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Processed Orders</span>
+<span class="material-symbols-outlined text-[18px] text-primary-container">shopping_bag</span>
+</div>
+<div class="mt-space-sm">
+<p class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight">2,410</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Nicosia, Lim., Larn., Paph.</p>
+</div>
+</div>
+<!-- Dispute / Refund Card -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_4px_16px_-2px_rgba(100,70,30,0.06)] flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Dispute Rate</span>
+<span class="material-symbols-outlined text-[18px] text-tertiary">verified_user</span>
+</div>
+<div class="mt-space-sm">
+<p class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight">0.12%</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">3 refunds resolved</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Filter & Segmentation Panel -->
+<div class="px-margin pb-space-md space-y-space-sm">
+<!-- Active Date Pill & Live Indicator -->
+<div class="flex items-center justify-between bg-surface-container-low px-space-md py-space-xs rounded-full">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-secondary">calendar_today</span>
+<span class="font-label-md text-label-md text-on-surface">October 2024 (Live MTD)</span>
+</div>
+<button class="flex items-center gap-0.5 text-secondary font-label-md text-label-md active:scale-95 transition-transform" id="btn-period">
+        Change
+        <span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+</div>
+<!-- Payment Method Filter Carousel -->
+<div class="flex gap-space-xs overflow-x-auto no-scrollbar py-0.5" id="payment-filters">
+<button class="px-space-md py-1.5 rounded-full bg-primary text-on-primary font-label-md text-label-md whitespace-nowrap shadow-sm filter-pill" data-filter="all">
+        All Methods
+      </button>
+<button class="px-space-md py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md whitespace-nowrap shadow-sm hover:bg-surface-container filter-pill" data-filter="apple">
+        Online Card / Apple Pay (62%)
+      </button>
+<button class="px-space-md py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md whitespace-nowrap shadow-sm hover:bg-surface-container filter-pill" data-filter="cash-collection">
+        Cash on Collection (31%)
+      </button>
+<button class="px-space-md py-1.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md whitespace-nowrap shadow-sm hover:bg-surface-container filter-pill" data-filter="cod">
+        Cash on Delivery (7%)
+      </button>
+</div>
+<!-- Fulfilment Sub-Toggle -->
+<div class="flex items-center bg-surface-container-high p-1 rounded-full text-center">
+<button class="flex-1 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-sm transition-all" id="btn-fulfil-shop">
+<span class="inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">storefront</span>
+          Shop Collection (84%)
+        </span>
+</button>
+<button class="flex-1 py-1 rounded-full text-on-surface-variant font-label-sm text-label-sm transition-all" id="btn-fulfil-deliv">
+<span class="inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">moped</span>
+          Home Delivery (16%)
+        </span>
+</button>
+</div>
+</div>
+<!-- Interactive Ledger Header -->
+<div class="px-margin flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-xs">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Recent Postings</h2>
+<span class="px-2 py-0.5 rounded-full bg-primary-container/30 text-on-primary-container font-label-sm text-label-sm">4 New</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[18px]">search</span>
+</button>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+</div>
+</div>
+<!-- Interactive Ledger Cards Feed -->
+<div class="px-margin space-y-space-sm pb-space-lg" id="tx-ledger-list">
+<!-- Txn #CB-9824 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_16px_-2px_rgba(100,70,30,0.06)] active:scale-[0.99] transition-all cursor-pointer" onclick="toggleTxDetails('cb-9824')">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-full bg-primary-container/20 flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">bakery_dining</span>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm text-secondary font-extrabold">#CB-9824</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Zorbas Bakeries (Ledras)</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface truncate">Elena M.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<p class="font-headline-sm text-headline-sm text-on-surface">€4.50</p>
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+            Completed
+          </span>
+</div>
+</div>
+<!-- Financial Split Pill Matrix -->
+<div class="mt-space-sm pt-space-sm grid grid-cols-2 gap-space-xs bg-surface-container-low p-2 rounded-lg"><div class="flex flex-col"><span class="font-label-sm text-label-sm text-secondary font-bold">25% Commission</span><span class="font-label-lg text-label-lg text-secondary">€1.13</span></div><div class="flex flex-col text-right"><span class="font-label-sm text-label-sm text-on-surface-variant font-bold">75% Merchant Payout</span><span class="font-label-lg text-label-lg text-on-surface">€3.37</span></div></div>
+<!-- Tags / Meta -->
+<div class="mt-space-sm flex items-center justify-between text-body-sm font-body-sm text-on-surface-variant">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center gap-1 bg-surface-container px-2 py-0.5 rounded-full font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px] text-tertiary">contactless</span>
+            Apple Pay
+          </span>
+<span class="inline-flex items-center gap-1 bg-surface-container px-2 py-0.5 rounded-full font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px] text-primary">storefront</span>
+            Shop Collection
+          </span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">18:42</span>
+</div>
+<!-- Collapsible Audit Metadata -->
+<div class="hidden mt-space-sm pt-space-sm bg-surface-container-highest/40 p-2.5 rounded-lg space-y-1" id="details-cb-9824">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Merchant ID:</span>
+<span class="text-on-surface font-bold">CY-NIC-ZRB-04</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Stripe Auth Token:</span>
+<span class="text-on-surface font-mono">ch_3OkY9vLkd</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">19% VAT Withheld:</span>
+<span class="text-on-surface">€0.18</span>
+</div>
+</div>
+</div>
+<!-- Txn #CB-9823 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_16px_-2px_rgba(100,70,30,0.06)] active:scale-[0.99] transition-all cursor-pointer" onclick="toggleTxDetails('cb-9823')">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed/40 flex items-center justify-center shrink-0 text-secondary">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm text-secondary font-extrabold">#CB-9823</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">To Kypriako (Eleftheria)</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface truncate">Giorgos C.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<p class="font-headline-sm text-headline-sm text-on-surface">€11.00</p>
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+            Completed
+          </span>
+</div>
+</div>
+<!-- Financial Split Pill Matrix -->
+<div class="mt-space-sm pt-space-sm grid grid-cols-2 gap-space-xs bg-surface-container-low p-2 rounded-lg"><div class="flex flex-col"><span class="font-label-sm text-label-sm text-secondary font-bold">25% Commission</span><span class="font-label-lg text-label-lg text-secondary">€2.75</span></div><div class="flex flex-col text-right"><span class="font-label-sm text-label-sm text-on-surface-variant font-bold">75% Merchant Payout</span><span class="font-label-lg text-label-lg text-on-surface">€8.25</span></div></div>
+<!-- Tags / Meta -->
+<div class="mt-space-sm flex items-center justify-between text-body-sm font-body-sm text-on-surface-variant">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center gap-1 bg-surface-container px-2 py-0.5 rounded-full font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px] text-secondary">payments</span>
+            Cash on Collection
+          </span>
+<span class="inline-flex items-center gap-1 bg-surface-container px-2 py-0.5 rounded-full font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px] text-primary">storefront</span>
+            Shop Collection
+          </span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">18:29</span>
+</div>
+<!-- Collapsible Audit Metadata -->
+<div class="hidden mt-space-sm pt-space-sm bg-surface-container-highest/40 p-2.5 rounded-lg space-y-1" id="details-cb-9823">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Merchant ID:</span>
+<span class="text-on-surface font-bold">CY-NIC-KYP-01</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Escrow Settlement:</span>
+<span class="text-on-surface">Invoiced Bi-Weekly</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">19% VAT Withheld:</span>
+<span class="text-on-surface">€0.44</span>
+</div>
+</div>
+</div>
+<!-- Txn #CB-9822 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_16px_-2px_rgba(100,70,30,0.06)] active:scale-[0.99] transition-all cursor-pointer" onclick="toggleTxDetails('cb-9822')">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed/50 flex items-center justify-center shrink-0 text-tertiary">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">lunch_dining</span>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm text-secondary font-extrabold">#CB-9822</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Maratheftiko Deli (Limassol)</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface truncate">Chloe K.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<p class="font-headline-sm text-headline-sm text-on-surface">€14.20</p>
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-secondary-container/20 text-secondary font-label-sm text-label-sm animate-pulse">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+            In Transit
+          </span>
+</div>
+</div>
+<!-- Financial Split Pill Matrix -->
+<div class="mt-space-sm pt-space-sm grid grid-cols-2 gap-space-xs bg-surface-container-low p-2 rounded-lg"><div class="flex flex-col"><span class="font-label-sm text-label-sm text-secondary font-bold">25% Commission (Item)</span><span class="font-label-lg text-label-lg text-secondary">€3.55</span></div><div class="flex flex-col text-right"><span class="font-label-sm text-label-sm text-on-surface-variant font-bold">75% Merchant Payout</span><span class="font-label-lg text-label-lg text-on-surface">€10.65</span></div></div>
+<!-- Tags / Meta -->
+<div class="mt-space-sm flex items-center justify-between text-body-sm font-body-sm text-on-surface-variant">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center gap-1 bg-surface-container px-2 py-0.5 rounded-full font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px] text-tertiary">local_shipping</span>
+            Cash on Deliv.
+          </span>
+<span class="inline-flex items-center gap-1 bg-surface-container px-2 py-0.5 rounded-full font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px] text-secondary">moped</span>
+            Home Delivery
+          </span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">18:14</span>
+</div>
+<!-- Collapsible Audit Metadata -->
+<div class="hidden mt-space-sm pt-space-sm bg-surface-container-highest/40 p-2.5 rounded-lg space-y-1" id="details-cb-9822"><div class="flex justify-between font-label-sm text-label-sm"><span class="text-on-surface-variant">Merchant ID:</span><span class="text-on-surface font-bold">CY-LIM-MAR-08</span></div><div class="flex justify-between font-label-sm text-label-sm"><span class="text-on-surface-variant">Courier Assigned:</span><span class="text-on-surface">Wolt Courier Fleet Limassol</span></div><div class="flex justify-between font-label-sm text-label-sm"><span class="text-on-surface-variant">Commission Base:</span><span class="text-on-surface">Product Price (Delivery Excl.)</span></div><div class="flex justify-between font-label-sm text-label-sm"><span class="text-on-surface-variant">19% VAT Withheld:</span><span class="text-on-surface">€0.57</span></div></div>
+</div>
+<!-- Txn #CB-9821 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_16px_-2px_rgba(100,70,30,0.06)] active:scale-[0.99] transition-all cursor-pointer" onclick="toggleTxDetails('cb-9821')">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-full bg-primary-fixed-dim/40 flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">cake</span>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm text-secondary font-extrabold">#CB-9821</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Paul Cyprus (Makariou)</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface truncate">Marios P.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<p class="font-headline-sm text-headline-sm text-on-surface">€5.40</p>
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+            Completed
+          </span>
+</div>
+</div>
+<!-- Financial Split Pill Matrix -->
+<div class="mt-space-sm pt-space-sm grid grid-cols-2 gap-space-xs bg-surface-container-low p-2 rounded-lg"><div class="flex flex-col"><span class="font-label-sm text-label-sm text-secondary font-bold">25% Commission</span><span class="font-label-lg text-label-lg text-secondary">€1.35</span></div><div class="flex flex-col text-right"><span class="font-label-sm text-label-sm text-on-surface-variant font-bold">75% Merchant Payout</span><span class="font-label-lg text-label-lg text-on-surface">€4.05</span></div></div>
+<!-- Tags / Meta -->
+<div class="mt-space-sm flex items-center justify-between text-body-sm font-body-sm text-on-surface-variant">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center gap-1 bg-surface-container px-2 py-0.5 rounded-full font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px] text-tertiary">credit_card</span>
+            Online Card
+          </span>
+<span class="inline-flex items-center gap-1 bg-surface-container px-2 py-0.5 rounded-full font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px] text-primary">storefront</span>
+            Shop Collection
+          </span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">18:02</span>
+</div>
+<!-- Collapsible Audit Metadata -->
+<div class="hidden mt-space-sm pt-space-sm bg-surface-container-highest/40 p-2.5 rounded-lg space-y-1" id="details-cb-9821">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Merchant ID:</span>
+<span class="text-on-surface font-bold">CY-NIC-PAU-02</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Card Issuer:</span>
+<span class="text-on-surface">Bank of Cyprus (Visa •• 4091)</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">19% VAT Withheld:</span>
+<span class="text-on-surface">€0.22</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Detailed Financial Reconciliation Footer Panel (Level 2 Elevation) -->
+<div class="mx-margin mb-space-lg p-space-md rounded-xl bg-surface-container-lowest shadow-[0_12px_32px_-4px_rgba(100,70,30,0.12)]">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[22px] text-primary" style="font-variation-settings: 'FILL' 1;">account_balance</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">SEPA Reconciliation</h3>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm font-bold">Batch #44 Ready</span>
+</div>
+<!-- Settlement Breakdown Table-like Rows -->
+<div class="space-y-space-xs bg-surface-container-low p-space-sm rounded-lg mb-space-md">
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">Next Settlement Date:</span>
+<span class="font-label-md text-label-md text-on-surface">Friday, 1 Nov 2024</span>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">Cyprus VAT Allocation (19%):</span>
+<span class="font-label-md text-label-md text-secondary">€1,242.50</span>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">Net Merchant Escrow Transfer:</span>
+<span class="font-label-md text-label-md text-primary font-bold">€18,637.50</span>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="space-y-space-xs">
+<button class="w-full py-3 rounded-full bg-secondary text-on-secondary font-label-lg text-label-lg active:scale-[0.98] transition-all flex items-center justify-center gap-2 shadow-[0_4px_16px_rgba(157,68,0,0.25)]" onclick="triggerAuditDownload()">
+<span class="material-symbols-outlined text-[20px]">download</span>
+        Export Full Audit Report (CSV / PDF)
+      </button>
+<button class="w-full py-2.5 rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md active:scale-[0.98] transition-all flex items-center justify-center gap-1.5" onclick="triggerManualReconciliation()">
+<span class="material-symbols-outlined text-[18px]">sync_alt</span>
+        Trigger Manual Bank of Cyprus Dispatch
+      </button>
+</div>
+</div>
+<!-- Toast notification element -->
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface px-space-md py-2 rounded-full font-label-md text-label-md shadow-xl opacity-0 transition-opacity pointer-events-none flex items-center gap-2 z-50" id="toast-notification">
+<span class="material-symbols-outlined text-[18px] text-primary-fixed">check_circle</span>
+<span id="toast-message">Report prepared for download</span>
+</div>
+</div>
+<script>
+  function toggleTxDetails(id) {
+    const el = document.getElementById('details-' + id);
+    if (el) {
+      el.classList.toggle('hidden');
+    }
+  }
+
+  function showToast(message) {
+    const toast = document.getElementById('toast-notification');
+    const toastMsg = document.getElementById('toast-message');
+    if (toast && toastMsg) {
+      toastMsg.textContent = message;
+      toast.classList.remove('opacity-0');
+      toast.classList.add('opacity-100');
+      setTimeout(() => {
+        toast.classList.remove('opacity-100');
+        toast.classList.add('opacity-0');
+      }, 2500);
+    }
+  }
+
+  function triggerAuditDownload() {
+    showToast('Exporting Cyprus Tax Authority audit file...');
+  }
+
+  function triggerManualReconciliation() {
+    showToast('Dispatching SEPA Batch #44 to Bank of Cyprus API...');
+  }
+
+  // Handle payment method pills
+  const filterPills = document.querySelectorAll('.filter-pill');
+  filterPills.forEach(pill => {
+    pill.addEventListener('click', () => {
+      filterPills.forEach(p => {
+        p.classList.remove('bg-primary', 'text-on-primary');
+        p.classList.add('bg-surface-container-lowest', 'text-on-surface-variant');
+      });
+      pill.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+      pill.classList.add('bg-primary', 'text-on-primary');
+      showToast(`Filter applied: ${pill.textContent.trim()}`);
+    });
+  });
+
+  // Handle fulfilment sub-toggle
+  const shopBtn = document.getElementById('btn-fulfil-shop');
+  const delivBtn = document.getElementById('btn-fulfil-deliv');
+
+  if (shopBtn && delivBtn) {
+    shopBtn.addEventListener('click', () => {
+      shopBtn.className = 'flex-1 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-sm transition-all';
+      delivBtn.className = 'flex-1 py-1 rounded-full text-on-surface-variant font-label-sm text-label-sm transition-all';
+      showToast('Showing Shop Collection transactions');
+    });
+
+    delivBtn.addEventListener('click', () => {
+      delivBtn.className = 'flex-1 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-sm transition-all';
+      shopBtn.className = 'flex-1 py-1 rounded-full text-on-surface-variant font-label-sm text-label-sm transition-all';
+      showToast('Showing Home Delivery transactions');
+    });
+  }
+</script></main>
+
+</body></html>

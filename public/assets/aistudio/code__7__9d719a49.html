@@ -1,0 +1,311 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { colors: { 'secondary-fixed-dim': '#ffb690', 'secondary-fixed': '#ffdbca', 'surface-container-high': '#ece8e1', 'tertiary-fixed': '#ffdbcb', 'secondary': '#9d4400', 'surface-container-highest': '#e6e2db', 'error-container': '#ffdad6', 'tertiary-container': '#dd8e65', 'on-error-container': '#93000a', 'on-primary': '#ffffff', 'on-background': '#1c1c18', 'surface-variant': '#e6e2db', 'on-surface-variant': '#414843', 'tertiary': '#8e4d2a', 'surface-tint': '#426650', 'secondary-container': '#fe8032', 'primary-container': '#84aa91', 'outline-variant': '#c1c8c1', 'on-secondary-fixed-variant': '#783200', 'primary-fixed': '#c4ecd0', 'on-error': '#ffffff', 'background': '#fdf9f2', 'primary-fixed-dim': '#a8d0b5', 'on-secondary-container': '#632800', 'on-tertiary-fixed-variant': '#713714', 'on-primary-container': '#1b3f2b', 'on-secondary': '#ffffff', 'on-tertiary': '#ffffff', 'surface-bright': '#fdf9f2', 'surface-container-low': '#f7f3ec', 'inverse-primary': '#a8d0b5', 'on-surface': '#1c1c18', 'surface-container-lowest': '#ffffff', 'inverse-surface': '#32302c', 'on-primary-fixed': '#002111', 'on-primary-fixed-variant': '#2b4e3a', 'surface-dim': '#ded9d3', 'tertiary-fixed-dim': '#ffb691', 'on-tertiary-container': '#5e2806', 'primary': '#426650', 'outline': '#727973', 'surface-container': '#f2ede7', 'on-secondary-fixed': '#331100', 'error': '#ba1a1a', 'inverse-on-surface': '#f5f0e9', 'on-tertiary-fixed': '#341100', 'surface': '#fdf9f2' }, borderRadius: { 'DEFAULT': '0.25rem', 'lg': '0.5rem', 'xl': '0.75rem', 'full': '9999px' }, spacing: { 'space-lg': '1.5rem', 'space-sm': '0.5rem', 'space-md': '1rem', 'gutter': '1rem', 'margin-lg': '1.5rem', 'gutter-sm': '0.75rem', 'space-xs': '0.25rem', 'space-xl': '2rem', 'margin': '1rem' }, fontFamily: { 'headline-xl-mobile': ['Plus Jakarta Sans'], 'label-lg': ['Plus Jakarta Sans'], 'body-sm': ['Plus Jakarta Sans'], 'body-md': ['Plus Jakarta Sans'], 'label-md': ['Plus Jakarta Sans'], 'headline-sm': ['Plus Jakarta Sans'], 'headline-lg-mobile': ['Plus Jakarta Sans'], 'body-lg': ['Plus Jakarta Sans'], 'label-sm': ['Plus Jakarta Sans'], 'headline-xl': ['Plus Jakarta Sans'], 'headline-lg': ['Plus Jakarta Sans'] }, fontSize: { 'headline-xl-mobile': ['28px', { lineHeight: '34px', fontWeight: '800' }], 'label-lg': ['14px', { lineHeight: '18px', fontWeight: '700' }], 'body-sm': ['12px', { lineHeight: '16px', fontWeight: '400' }], 'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }], 'label-md': ['12px', { lineHeight: '16px', fontWeight: '700' }], 'headline-sm': ['18px', { lineHeight: '24px', fontWeight: '700' }], 'headline-lg-mobile': ['22px', { lineHeight: '28px', fontWeight: '700' }], 'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }], 'label-sm': ['10px', { lineHeight: '14px', fontWeight: '800' }], 'headline-xl': ['36px', { lineHeight: '44px', fontWeight: '800' }], 'headline-lg': ['28px', { lineHeight: '36px', fontWeight: '700' }] } } } };</script><style>@layer base{html,body{width:100%;margin:0;padding:0;min-height:100%;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_4px_20px_-4px_rgba(100,70,30,0.06)] pt-safe"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-xs min-w-0 flex-1"><div class="w-9 h-9 rounded-full bg-primary-container/30 flex items-center justify-center text-primary shrink-0 shadow-[0_1px_4px_rgba(100,70,30,0.08)]"><span class="material-symbols-outlined text-[20px]">eco</span></div><button aria-label="Select Location" class="flex items-center gap-space-xs py-space-xs px-space-sm rounded-full bg-surface-container-low hover:bg-surface-container active:scale-95 transition-all text-left min-w-0 max-w-[190px]" type="button"><span class="material-symbols-outlined text-tertiary text-[18px] shrink-0">location_on</span><div class="flex flex-col min-w-0 leading-none"><span class="font-label-sm text-label-sm text-tertiary truncate uppercase tracking-wider">Cyprus</span><span class="font-label-md text-label-md text-on-surface truncate">Nicosia / Limassol / Larnaca</span></div><span class="material-symbols-outlined text-outline text-[16px] shrink-0">expand_more</span></button></div><div class="flex items-center gap-space-xs shrink-0"><div class="flex items-center bg-surface-container-low p-0.5 rounded-full"><button aria-label="English Language" class="px-2 py-1 rounded-full font-label-sm text-label-sm bg-surface-container-lowest text-primary shadow-[0_1px_4px_rgba(100,70,30,0.08)]" type="button">EN</button><button aria-label="Greek Language" class="px-2 py-1 rounded-full font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface" type="button">EL</button></div><a aria-label="Customer Profile" class="flex items-center justify-center p-0.5 rounded-full hover:ring-2 hover:ring-primary-container transition-all ml-space-xs" data-path="profile-hub" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_2px_8px_rgba(100,70,30,0.12)]" src="https://lh3.googleusercontent.com/aida/ALJJyrBFM-VdYTgNZd_76BzP0ZwH8qd5PefPkvyGFrJdHcBY6_BDp5kGtHS_Z7ukdBH5M6BIBOK401vJsWh9QiuArQC32h6jbHYoiuGfetiUGX-Gq7zPthD-_WQacjbaOnyz57VqMVKTg5yqVOPaMeSOozclUgEB8pM2lkMTQ3TCPeIKojXGqxesr1wHDArBQ8qp_NFh4BO9upMdPyYq2v_cJKYEGMSStSuWtviPHTsyR3IBNnd0qj0-3flH6Q"></a></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full relative">
+<!-- Interactive Map Viewport Canvas Wrapper -->
+<div class="relative w-full h-[620px] overflow-hidden bg-surface-container select-none">
+<!-- Stylized Mediterranean Vector Map Canvas -->
+<svg class="absolute inset-0 w-full h-full object-cover pointer-events-none" fill="none" viewBox="0 0 430 680" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern height="12" id="terracotta-hatch" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse" width="12">
+<line stroke="#dd8e65" stroke-opacity="0.15" stroke-width="0.75" x1="0" x2="0" y1="0" y2="12"></line>
+</pattern>
+<radialGradient cx="50%" cy="50%" id="pin-glow" r="50%">
+<stop offset="0%" stop-color="#fe8032" stop-opacity="0.35"></stop>
+<stop offset="100%" stop-color="#fe8032" stop-opacity="0"></stop>
+</radialGradient>
+</defs>
+<!-- Land base / Urban fabric -->
+<rect fill="#f7f3ec" height="680" width="430"></rect>
+<!-- Venetian Walls Historic Enclosure (Nicosia Old Town Bastion outline) -->
+<path d="M 60,110 L 150,70 L 250,70 L 340,110 L 390,210 L 370,330 L 290,410 L 170,410 L 70,340 L 40,220 Z" fill="#f2ede7" stroke="#e6e2db" stroke-dasharray="6 4" stroke-width="3"></path>
+<!-- Municipal Garden & Moat Green Corridors -->
+<path d="M 40,215 C 30,280 60,360 110,410 C 130,430 160,435 190,420 C 140,390 100,340 75,270 Z" fill="#84aa91" fill-opacity="0.22"></path>
+<path d="M 280,410 C 330,370 370,310 380,240 C 395,270 385,340 330,415 Z" fill="#84aa91" fill-opacity="0.18"></path>
+<!-- Pedestrian Zones (Ledras & Onasagorou Cobblestone streets) -->
+<path d="M 185,100 L 195,190 L 198,280 L 210,380" stroke="#ffb690" stroke-linecap="round" stroke-opacity="0.4" stroke-width="9"></path>
+<path d="M 215,120 L 225,220 L 228,320 L 235,390" stroke="#ffdbca" stroke-linecap="round" stroke-opacity="0.6" stroke-width="7"></path>
+<!-- Primary Arteries: Makariou, Stasinou, Rigenis, Solomou -->
+<path d="M -20,240 C 60,245 130,260 210,380 C 260,450 310,540 340,650" stroke="#ffffff" stroke-linecap="round" stroke-width="12"></path>
+<path d="M -20,240 C 60,245 130,260 210,380 C 260,450 310,540 340,650" stroke="#e6e2db" stroke-linecap="round" stroke-width="6"></path>
+<path d="M 140,400 C 210,405 290,400 420,360" stroke="#ffffff" stroke-linecap="round" stroke-width="10"></path>
+<path d="M 140,400 C 210,405 290,400 420,360" stroke="#e6e2db" stroke-linecap="round" stroke-width="5"></path>
+<!-- Secondary Alleys & City Grid -->
+<path d="M 100,140 L 280,160 M 80,180 L 310,210 M 110,270 L 290,290 M 100,330 L 260,350 M 150,70 L 160,390 M 270,80 L 260,370" stroke="#f2ede7" stroke-linecap="round" stroke-width="3"></path>
+<!-- Eleftheria Square Modern Canopy Bridge -->
+<path d="M 180,365 C 210,380 250,380 280,365" stroke="#dd8e65" stroke-linecap="round" stroke-opacity="0.7" stroke-width="6"></path>
+<!-- Palm Botanical Watermark motifs (CheapBytes Island Identity) -->
+<g fill="none" opacity="0.16" stroke="#426650" stroke-width="2.5" transform="translate(48, 125) scale(0.4)">
+<path d="M20 90 Q40 50 80 20"></path>
+<path d="M80 20 Q55 25 35 45 M80 20 Q65 38 45 60 M80 20 Q70 52 55 75 M80 20 Q50 15 25 32"></path>
+</g>
+<g fill="none" opacity="0.14" stroke="#8e4d2a" stroke-width="2.5" transform="translate(325, 460) scale(0.45)">
+<path d="M20 90 Q40 50 80 20"></path>
+<path d="M80 20 Q55 25 35 45 M80 20 Q65 38 45 60 M80 20 Q70 52 55 75"></path>
+</g>
+<!-- Cyprus Area Labeling -->
+<text fill="#727973" font-size="10" font-weight="700" letter-spacing="1.5" opacity="0.6" x="135" y="105">OLD TOWN NICOSIA</text>
+<text fill="#8e4d2a" font-size="9" font-weight="700" letter-spacing="0.5" opacity="0.45" x="180" y="235">LEDRAS STREET</text>
+<text fill="#426650" font-size="9" font-weight="700" letter-spacing="0.5" opacity="0.5" x="210" y="360">ELEFTHERIA SQ</text>
+<text fill="#727973" font-size="9" font-weight="700" letter-spacing="0.8" opacity="0.45" x="270" y="490">MAKARIOU AVE</text>
+</svg>
+<!-- Floating Top Header Overlay: Search & View Toggle -->
+<div class="absolute top-0 inset-x-0 p-space-sm z-30 flex flex-col gap-space-xs pointer-events-auto">
+<!-- Primary Floating Search Bar Pill -->
+<div class="flex items-center gap-space-xs bg-surface-container-lowest/95 backdrop-blur-md px-space-sm py-2 rounded-full shadow-[0_4px_16px_-2px_rgba(100,70,30,0.12)]">
+<span class="material-symbols-outlined text-tertiary text-[20px] shrink-0 ml-1">search</span>
+<input class="bg-transparent font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none flex-1 truncate" placeholder="Search bakeries, tavernas in Nicosia..." type="text" value="Ledras &amp; Eleftheria, Nicosia">
+<button aria-label="Locate me" class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[18px]">near_me</span>
+</button>
+<!-- Toggle View Mode: Map vs List -->
+<div class="flex items-center bg-surface-container p-0.5 rounded-full shrink-0">
+<button class="flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary text-on-primary font-label-sm text-label-sm shadow-sm transition-all">
+<span class="material-symbols-outlined text-[14px]">map</span>
+<span>Map</span>
+</button>
+<button class="flex items-center gap-1 px-2.5 py-1 rounded-full text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm transition-all">
+<span class="material-symbols-outlined text-[14px]">format_list_bulleted</span>
+<span>List</span>
+</button>
+</div>
+</div>
+<!-- Quick Filter Chips Scrollable Row -->
+<div class="flex items-center gap-space-xs overflow-x-auto no-scrollbar py-0.5 px-0.5">
+<button class="shrink-0 flex items-center gap-1 px-3 py-1.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm shadow-[0_2px_8px_rgba(66,102,80,0.2)]">
+<span class="material-symbols-outlined text-[14px]">bolt</span>
+<span>Open Now</span>
+</button>
+<button class="shrink-0 flex items-center gap-1 px-3 py-1.5 rounded-full bg-surface-container-lowest/90 backdrop-blur text-on-surface font-label-sm text-label-sm shadow-[0_2px_8px_-2px_rgba(100,70,30,0.08)] active:bg-secondary-fixed">
+<span class="material-symbols-outlined text-[14px] text-secondary">shopping_bag</span>
+<span>Mystery Bags</span>
+</button>
+<button class="shrink-0 flex items-center gap-1 px-3 py-1.5 rounded-full bg-surface-container-lowest/90 backdrop-blur text-on-surface font-label-sm text-label-sm shadow-[0_2px_8px_-2px_rgba(100,70,30,0.08)] active:bg-secondary-fixed">
+<span class="material-symbols-outlined text-[14px] text-tertiary">savings</span>
+<span>Under €5</span>
+</button>
+<button class="shrink-0 flex items-center gap-1 px-3 py-1.5 rounded-full bg-surface-container-lowest/90 backdrop-blur text-on-surface font-label-sm text-label-sm shadow-[0_2px_8px_-2px_rgba(100,70,30,0.08)]">
+<span class="material-symbols-outlined text-[14px] text-primary">bakery_dining</span>
+<span>Bakeries</span>
+</button>
+<button class="shrink-0 flex items-center gap-1 px-3 py-1.5 rounded-full bg-surface-container-lowest/90 backdrop-blur text-on-surface font-label-sm text-label-sm shadow-[0_2px_8px_-2px_rgba(100,70,30,0.08)]">
+<span class="material-symbols-outlined text-[14px] text-primary">eco</span>
+<span>Vegetarian</span>
+</button>
+</div>
+</div>
+<!-- Active User Geolocation Pulse Beacon -->
+<div class="absolute top-[285px] left-[155px] -translate-x-1/2 -translate-y-1/2 pointer-events-none z-10">
+<div class="relative flex items-center justify-center">
+<span class="absolute w-8 h-8 rounded-full bg-primary/25 animate-ping"></span>
+<div class="w-4 h-4 rounded-full bg-primary flex items-center justify-center shadow-[0_0_10px_rgba(66,102,80,0.6)]">
+<div class="w-1.5 h-1.5 rounded-full bg-surface-container-lowest"></div>
+</div>
+</div>
+</div>
+<!-- DYNAMIC MERCHANT MAP PINS -->
+<!-- Pin 1: Zorbas Bakeries (Ledras) - SELECTED STATE -->
+<div class="absolute top-[180px] left-[185px] -translate-x-1/2 -translate-y-full z-20 cursor-pointer group">
+<!-- Glow halo -->
+<div class="absolute -bottom-2.5 left-1/2 -translate-x-1/2 w-14 h-6 bg-secondary/30 rounded-full blur-[6px]"></div>
+<!-- Chip badge -->
+<div class="relative flex flex-col items-center">
+<div class="flex items-center gap-1 bg-secondary text-on-secondary px-2.5 py-1 rounded-full shadow-[0_4px_16px_rgba(157,68,0,0.35)] ring-2 ring-surface-container-lowest">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">local_mall</span>
+<span class="font-label-sm text-label-sm font-bold">€4.50 • 3 left</span>
+</div>
+<!-- Pointer arrow -->
+<div class="w-2.5 h-2.5 bg-secondary rotate-45 -mt-1.5 shadow-sm"></div>
+<!-- Pulsing dot anchor -->
+<div class="w-2.5 h-2.5 rounded-full bg-on-surface ring-2 ring-surface-container-lowest mt-0.5"></div>
+</div>
+</div>
+<!-- Pin 2: To Kypriako Mezedopoleio (Eleftheria Square) -->
+<div class="absolute top-[345px] left-[255px] -translate-x-1/2 -translate-y-full z-15 cursor-pointer hover:scale-105 active:scale-95 transition-transform">
+<div class="relative flex flex-col items-center">
+<div class="flex items-center gap-1 bg-tertiary text-on-tertiary px-2 py-0.5 rounded-full shadow-[0_3px_10px_rgba(142,77,42,0.25)]">
+<span class="material-symbols-outlined text-[13px]">restaurant</span>
+<span class="font-label-sm text-label-sm">€5.50 • 2 bags</span>
+</div>
+<div class="w-2 h-2 bg-tertiary rotate-45 -mt-1"></div>
+<div class="w-2 h-2 rounded-full bg-outline ring-1 ring-surface-container-lowest mt-0.5"></div>
+</div>
+</div>
+<!-- Pin 3: Paul Cyprus (Makariou Ave) -->
+<div class="absolute top-[430px] left-[305px] -translate-x-1/2 -translate-y-full z-15 cursor-pointer hover:scale-105 active:scale-95 transition-transform">
+<div class="relative flex flex-col items-center">
+<div class="flex items-center gap-1 bg-primary text-on-primary px-2 py-0.5 rounded-full shadow-[0_3px_10px_rgba(66,102,80,0.25)]">
+<span class="material-symbols-outlined text-[13px]">cake</span>
+<span class="font-label-sm text-label-sm">€5.40 • 4 bags</span>
+</div>
+<div class="w-2 h-2 bg-primary rotate-45 -mt-1"></div>
+<div class="w-2 h-2 rounded-full bg-outline ring-1 ring-surface-container-lowest mt-0.5"></div>
+</div>
+</div>
+<!-- Pin 4: Maratheftiko Deli (Stasinou) -->
+<div class="absolute top-[280px] left-[78px] -translate-x-1/2 -translate-y-full z-15 cursor-pointer hover:scale-105 active:scale-95 transition-transform">
+<div class="relative flex flex-col items-center">
+<div class="flex items-center gap-1 bg-secondary-container text-on-secondary-container px-2 py-0.5 rounded-full shadow-sm">
+<span class="material-symbols-outlined text-[13px]">storefront</span>
+<span class="font-label-sm text-label-sm">€4.20 • 1 left</span>
+</div>
+<div class="w-2 h-2 bg-secondary-container rotate-45 -mt-1"></div>
+<div class="w-2 h-2 rounded-full bg-outline ring-1 ring-surface-container-lowest mt-0.5"></div>
+</div>
+</div>
+<!-- Pin 5: Woodman Bakery (Sold Out) -->
+<div class="absolute top-[135px] left-[295px] -translate-x-1/2 -translate-y-full z-10 opacity-70 cursor-pointer">
+<div class="relative flex flex-col items-center">
+<div class="flex items-center gap-1 bg-surface-container-highest text-on-surface-variant px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[12px]">block</span>
+<span class="font-label-sm text-label-sm">Sold Out</span>
+</div>
+<div class="w-1.5 h-1.5 bg-surface-container-highest rotate-45 -mt-0.5"></div>
+</div>
+</div>
+<!-- Floating Map Controls (Right Side Anchor) -->
+<div class="absolute right-3 top-[125px] flex flex-col gap-2 z-20">
+<!-- Radius Selector Pill Button -->
+<button class="bg-surface-container-lowest/95 backdrop-blur-md text-tertiary px-2.5 py-1 rounded-full shadow-[0_4px_12px_rgba(100,70,30,0.12)] flex items-center gap-1 font-label-sm text-label-sm active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[15px]">radar</span>
+<span>3 km</span>
+</button>
+<!-- Zoom In / Out Group -->
+<div class="flex flex-col bg-surface-container-lowest/95 backdrop-blur-md rounded-xl shadow-[0_4px_12px_rgba(100,70,30,0.12)] overflow-hidden">
+<button aria-label="Zoom In" class="w-9 h-9 flex items-center justify-center text-on-surface hover:bg-surface-container active:scale-90 transition-all">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+<div class="w-full h-[1px] bg-surface-container"></div>
+<button aria-label="Zoom Out" class="w-9 h-9 flex items-center justify-center text-on-surface hover:bg-surface-container active:scale-90 transition-all">
+<span class="material-symbols-outlined text-[18px]">remove</span>
+</button>
+</div>
+<!-- Re-Center GPS Location -->
+<button aria-label="Re-center Location" class="w-9 h-9 rounded-full bg-surface-container-lowest/95 backdrop-blur-md flex items-center justify-center text-secondary shadow-[0_4px_12px_rgba(100,70,30,0.12)] active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">my_location</span>
+</button>
+<!-- Layer Toggle (Satellite / Eco-Hotspots) -->
+<button aria-label="Map Layers" class="w-9 h-9 rounded-full bg-surface-container-lowest/95 backdrop-blur-md flex items-center justify-center text-primary shadow-[0_4px_12px_rgba(100,70,30,0.12)] active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[18px]">layers</span>
+</button>
+</div>
+</div>
+<!-- FLOATING MERCHANT DETAIL BOTTOM SHEET (Selected: Zorbas Bakeries Ledras) -->
+<div class="relative -mt-10 mx-margin z-30 pb-4">
+<div class="w-full bg-surface-container-lowest rounded-xl shadow-[0_12px_32px_-4px_rgba(100,70,30,0.14)] p-space-md flex flex-col gap-space-sm relative overflow-hidden">
+<!-- Subtle Botanical Top Banner Watermark -->
+<div class="absolute -right-6 -top-6 w-24 h-24 opacity-5 pointer-events-none text-primary">
+<svg fill="currentColor" viewBox="0 0 100 100">
+<path d="M10 90 Q30 50 70 20 Q55 25 35 45 Q70 20 45 60 Q70 20 55 75 Q70 20 25 32"></path>
+</svg>
+</div>
+<!-- Sheet Drag Handle Indicator -->
+<div class="w-10 h-1 bg-surface-container-highest rounded-full mx-auto -mt-1 mb-1"></div>
+<!-- Main Store Info Row -->
+<div class="flex items-start gap-space-sm">
+<!-- Thumbnail: Fresh Artisan Breads & Pastries -->
+<div class="relative shrink-0 w-20 h-20 rounded-lg overflow-hidden bg-surface-container shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Sunlit close up of freshly baked traditional Cypriot sourdough loaves, sesame koulouri bread rings, and flaky warm tahinopita pastries resting on artisanal rustic linen cloth in an authentic Nicosia bakery, warm amber lighting, shallow depth of field, food photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDY6f0VW7ofRol-f4t_snidsbCxjwArOiNaiV3Q_GqMrbE0xZC06am5P4E0_j--GiyJanXUmlHHAet9Vxk5Fm9lJ1xOD8K1tpbRCQfqScjPk4kQwlVAC3pEItBoeq0XNf4BX0d5NNl15-PKiftbtdPifVpy47Q8cCL1Yu4rK9GNhEUGXQ1lPcFsfxqMSMTUiLOn1iEgGk9haDJTXIneVRA_BumPX4qDLhJylQVQoow">
+<div class="absolute top-1 left-1 bg-secondary text-on-secondary font-label-sm text-[10px] font-bold px-1.5 py-0.5 rounded-full">
+            -70%
+          </div>
+</div>
+<!-- Details Column -->
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface truncate">
+              Zorbas Bakeries
+            </h2>
+<span class="material-symbols-outlined text-primary text-[16px] shrink-0" title="Verified Surplus Partner">verified</span>
+</div>
+<div class="flex items-center gap-1.5 text-on-surface-variant font-body-sm text-body-sm mt-0.5">
+<span class="text-tertiary font-semibold">Ledras Old Town</span>
+<span>•</span>
+<span class="flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">directions_walk</span>
+              0.4 km (5 min)
+            </span>
+</div>
+<!-- Mystery Bag Title & Quantity -->
+<div class="flex items-center justify-between mt-2">
+<div class="flex items-baseline gap-1.5">
+<span class="font-headline-sm text-headline-sm text-secondary font-extrabold">€4.50</span>
+<span class="font-body-sm text-body-sm text-outline line-through">€15.00</span>
+</div>
+<span class="bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm px-2 py-0.5 rounded-full font-bold">
+              3 bags left
+            </span>
+</div>
+</div>
+</div>
+<!-- Offer Snapshot Badge: Pickup Window & Urgency -->
+<div class="flex items-center justify-between bg-surface-container-low px-space-sm py-2 rounded-lg">
+<div class="flex items-center gap-1.5 text-tertiary">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+<div class="flex flex-col leading-none">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-outline">Pickup Window</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Today 19:30 – 21:00</span>
+</div>
+</div>
+<span class="bg-tertiary-container/25 text-on-tertiary-container font-label-sm text-label-sm px-2 py-0.5 rounded-full font-bold shrink-0">
+          Starts in 1h 45m
+        </span>
+</div>
+<!-- Fulfilment Options Pills -->
+<div class="flex items-center gap-space-xs">
+<label class="flex-1 flex items-center justify-between px-space-sm py-1.5 bg-primary-fixed/30 rounded-lg cursor-pointer">
+<div class="flex items-center gap-1.5">
+<input checked="" class="accent-primary" name="fulfillment" type="radio">
+<span class="font-label-sm text-label-sm text-on-primary-container font-semibold">Self Pickup</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-bold">FREE</span>
+</label>
+<label class="flex-1 flex items-center justify-between px-space-sm py-1.5 bg-surface-container rounded-lg cursor-pointer">
+<div class="flex items-center gap-1.5">
+<input class="accent-primary" name="fulfillment" type="radio">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Eco-Bike</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold">+€2.20</span>
+</label>
+</div>
+<!-- CTA Action Row -->
+<div class="flex items-center gap-space-xs pt-1">
+<button aria-label="Directions and merchant details" class="w-11 h-11 rounded-full bg-surface-container hover:bg-surface-container-high active:scale-95 transition-transform flex items-center justify-center text-on-surface shrink-0">
+<span class="material-symbols-outlined text-[20px]">directions</span>
+</button>
+<button aria-label="Favorite this merchant" class="w-11 h-11 rounded-full bg-surface-container hover:bg-surface-container-high active:scale-95 transition-transform flex items-center justify-center text-on-surface shrink-0">
+<span class="material-symbols-outlined text-[20px] text-tertiary">favorite_border</span>
+</button>
+<!-- Reserve Primary CTA Button (Burnt Orange) -->
+<button class="flex-1 h-11 bg-secondary text-on-secondary rounded-full font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 shadow-[0_4px_16px_rgba(157,68,0,0.28)] active:bg-on-secondary-container active:scale-[0.98] transition-all"><span class="material-symbols-outlined text-[18px]">shopping_basket</span><span>Buy Now • €4.50</span></button>
+</div>
+</div>
+</div>
+<!-- Cyprus City Fast-Hop Bar -->
+<div class="px-margin flex flex-col gap-1.5 pb-2">
+<div class="flex items-center justify-between text-outline font-label-sm text-label-sm px-1">
+<span class="uppercase tracking-wider">Explore Other Districts</span>
+<span class="text-tertiary font-bold">28 Bags in Cyprus</span>
+</div>
+<div class="flex items-center gap-space-xs overflow-x-auto no-scrollbar py-1">
+<button class="px-3 py-1 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold shrink-0">
+        Nicosia (14)
+      </button>
+<button class="px-3 py-1 rounded-full bg-surface-container text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm shrink-0">
+        Limassol Old Port (8)
+      </button>
+<button class="px-3 py-1 rounded-full bg-surface-container text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm shrink-0">
+        Larnaca Finikoudes (4)
+      </button>
+<button class="px-3 py-1 rounded-full bg-surface-container text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm shrink-0">
+        Paphos Harbor (2)
+      </button>
+</div>
+</div>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-8px_24px_-4px_rgba(100,70,30,0.08)]" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-16 px-space-xs max-w-md mx-auto"><a aria-label="Explore" class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary transition-all relative" data-path="customer-home-screen" href="#"><span class="material-symbols-outlined text-[24px]">storefront</span><span class="font-label-sm text-label-sm mt-0.5">Explore</span></a><a aria-label="Search" class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary transition-all relative" data-path="customer-search" href="#"><span class="material-symbols-outlined text-[24px]">search</span><span class="font-label-sm text-label-sm mt-0.5">Search</span></a><a aria-label="Cart" class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary transition-all relative" data-path="active-reservations" href="#"><div class="relative flex items-center justify-center"><span class="material-symbols-outlined text-[24px]">shopping_bag</span><span class="absolute -top-1 -right-2 bg-secondary text-on-secondary font-label-sm text-[10px] w-4 h-4 rounded-full flex items-center justify-center shadow-[0_2px_4px_rgba(157,68,0,0.25)]">2</span></div><span class="font-label-sm text-label-sm mt-0.5">Cart</span></a><a aria-label="Alerts" class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary transition-all relative" data-path="notifications-center" href="#"><div class="relative flex items-center justify-center"><span class="material-symbols-outlined text-[24px]">notifications</span><span class="absolute 0.5 right-0.5 w-2 h-2 rounded-full bg-secondary ring-2 ring-surface"></span></div><span class="font-label-sm text-label-sm mt-0.5">Alerts</span></a><a aria-label="Profile" class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary transition-all relative" data-path="profile-hub" href="#"><span class="material-symbols-outlined text-[24px]">person</span><span class="font-label-sm text-label-sm mt-0.5">Profile</span></a></div></nav>
+
+</body></html>

@@ -1,0 +1,703 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { colors: { 'secondary-fixed-dim': '#ffb690', 'secondary-fixed': '#ffdbca', 'surface-container-high': '#ece8e1', 'tertiary-fixed': '#ffdbcb', 'secondary': '#9d4400', 'surface-container-highest': '#e6e2db', 'error-container': '#ffdad6', 'tertiary-container': '#dd8e65', 'on-error-container': '#93000a', 'on-primary': '#ffffff', 'on-background': '#1c1c18', 'surface-variant': '#e6e2db', 'on-surface-variant': '#414843', 'tertiary': '#8e4d2a', 'surface-tint': '#426650', 'secondary-container': '#fe8032', 'primary-container': '#84aa91', 'outline-variant': '#c1c8c1', 'on-secondary-fixed-variant': '#783200', 'primary-fixed': '#c4ecd0', 'on-error': '#ffffff', 'background': '#fdf9f2', 'primary-fixed-dim': '#a8d0b5', 'on-secondary-container': '#632800', 'on-tertiary-fixed-variant': '#713714', 'on-primary-container': '#1b3f2b', 'on-secondary': '#ffffff', 'on-tertiary': '#ffffff', 'surface-bright': '#fdf9f2', 'surface-container-low': '#f7f3ec', 'inverse-primary': '#a8d0b5', 'on-surface': '#1c1c18', 'surface-container-lowest': '#ffffff', 'inverse-surface': '#32302c', 'on-primary-fixed': '#002111', 'on-primary-fixed-variant': '#2b4e3a', 'surface-dim': '#ded9d3', 'tertiary-fixed-dim': '#ffb691', 'on-tertiary-container': '#5e2806', 'primary': '#426650', 'outline': '#727973', 'surface-container': '#f2ede7', 'on-secondary-fixed': '#331100', 'error': '#ba1a1a', 'inverse-on-surface': '#f5f0e9', 'on-tertiary-fixed': '#341100', 'surface': '#fdf9f2' }, borderRadius: { 'DEFAULT': '0.25rem', 'lg': '0.5rem', 'xl': '0.75rem', 'full': '9999px' }, spacing: { 'space-lg': '1.5rem', 'space-sm': '0.5rem', 'space-md': '1rem', 'gutter': '1rem', 'margin-lg': '1.5rem', 'gutter-sm': '0.75rem', 'space-xs': '0.25rem', 'space-xl': '2rem', 'margin': '1rem' }, fontFamily: { 'headline-xl-mobile': ['Plus Jakarta Sans'], 'label-lg': ['Plus Jakarta Sans'], 'body-sm': ['Plus Jakarta Sans'], 'body-md': ['Plus Jakarta Sans'], 'label-md': ['Plus Jakarta Sans'], 'headline-sm': ['Plus Jakarta Sans'], 'headline-lg-mobile': ['Plus Jakarta Sans'], 'body-lg': ['Plus Jakarta Sans'], 'label-sm': ['Plus Jakarta Sans'], 'headline-xl': ['Plus Jakarta Sans'], 'headline-lg': ['Plus Jakarta Sans'] }, fontSize: { 'headline-xl-mobile': ['28px', { lineHeight: '34px', fontWeight: '800' }], 'label-lg': ['14px', { lineHeight: '18px', fontWeight: '700' }], 'body-sm': ['12px', { lineHeight: '16px', fontWeight: '400' }], 'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }], 'label-md': ['12px', { lineHeight: '16px', fontWeight: '700' }], 'headline-sm': ['18px', { lineHeight: '24px', fontWeight: '700' }], 'headline-lg-mobile': ['22px', { lineHeight: '28px', fontWeight: '700' }], 'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }], 'label-sm': ['10px', { lineHeight: '14px', fontWeight: '800' }], 'headline-xl': ['36px', { lineHeight: '44px', fontWeight: '800' }], 'headline-lg': ['28px', { lineHeight: '36px', fontWeight: '700' }] } } } };</script><style>@layer base{html,body{width:100%;margin:0;padding:0;min-height:100%;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_4px_20px_-4px_rgba(100,70,30,0.06)] pt-safe"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0 flex-1"><button aria-label="Select Location" class="flex items-center gap-space-xs py-space-xs px-space-sm rounded-full bg-surface-container-low hover:bg-surface-container active:scale-95 transition-all text-left min-w-0 max-w-[190px]" type="button"><span class="material-symbols-outlined text-tertiary text-[18px] shrink-0">location_on</span><div class="flex flex-col min-w-0 leading-none"><span class="font-label-sm text-label-sm text-tertiary truncate uppercase tracking-wider">Cyprus</span><span class="font-label-md text-label-md text-on-surface truncate">Nicosia</span></div><span class="material-symbols-outlined text-outline text-[16px] shrink-0">expand_more</span></button></div><div class="flex items-center gap-space-xs shrink-0"><!-- View Toggle Switch: Cart vs Pickup Pass --><div class="flex items-center bg-surface-container p-0.5 rounded-full border border-surface-container-high shadow-inner"><button class="px-2.5 py-1 rounded-full font-label-sm text-label-sm bg-primary text-on-primary shadow-sm transition-all flex items-center gap-1" id="toggleCartViewBtn" onclick="showView('cart')" type="button"><span class="material-symbols-outlined text-[13px]">shopping_cart</span><span>Cart</span></button><button class="px-2.5 py-1 rounded-full font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-all flex items-center gap-1" id="togglePassViewBtn" onclick="showView('pass')" type="button"><span class="material-symbols-outlined text-[13px]">confirmation_number</span><span>Pass</span></button></div><div class="flex items-center bg-surface-container-low p-0.5 rounded-full ml-1"><button class="px-2 py-1 rounded-full font-label-sm text-label-sm bg-surface-container-lowest text-primary shadow-[0_1px_4px_rgba(100,70,30,0.08)]" type="button">EN</button><button class="px-2 py-1 rounded-full font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface" type="button">EL</button></div><a class="flex items-center justify-center p-0.5 rounded-full hover:ring-2 hover:ring-primary-container transition-all ml-space-xs" data-path="profile-hub" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_2px_8px_rgba(100,70,30,0.12)]" src="https://lh3.googleusercontent.com/aida/ALJJyrBFM-VdYTgNZd_76BzP0ZwH8qd5PefPkvyGFrJdHcBY6_BDp5kGtHS_Z7ukdBH5M6BIBOK401vJsWh9QiuArQC32h6jbHYoiuGfetiUGX-Gq7zPthD-_WQacjbaOnyz57VqMVKTg5yqVOPaMeSOozclUgEB8pM2lkMTQ3TCPeIKojXGqxesr1wHDArBQ8qp_NFh4BO9upMdPyYq2v_cJKYEGMSStSuWtviPHTsyR3IBNnd0qj0-3flH6Q"></a></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface min-h-screen">
+<!-- SECTION 1: CART CHECKOUT VIEW -->
+<div class="flex flex-col w-full pb-8" id="cartCheckoutView">
+<!-- Environmental Savings Micro-Celebration Header Banner -->
+<div class="px-margin mb-space-md">
+<div class="relative overflow-hidden bg-primary-fixed-dim/35 rounded-xl p-space-md shadow-[0_4px_16px_-2px_rgba(100,70,30,0.06)]">
+<!-- Faint Palm Leaf Watermark -->
+<svg class="absolute -right-6 -bottom-6 w-32 h-32 text-primary opacity-[0.08] pointer-events-none transform rotate-12" fill="currentColor" viewBox="0 0 100 100">
+<path d="M50 5 C45 25 30 40 10 50 C30 52 42 62 50 85 C58 62 70 52 90 50 C70 40 55 25 50 5 Z"></path>
+<path d="M50 15 C52 35 68 45 82 50 C68 55 52 65 50 85" fill="none" stroke="currentColor" stroke-width="2"></path>
+</svg>
+<div class="relative z-10 flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center shrink-0 shadow-[0_2px_8px_rgba(100,70,30,0.08)]">
+<span class="material-symbols-outlined text-secondary text-[22px]">eco</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Rescuer Milestone</span>
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-tertiary">2 Bags</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface mt-0.5 leading-snug">
+            Saving <span class="text-primary font-extrabold">4.1 kg</span> of food &amp; <span class="text-secondary font-extrabold">€21.50</span> today!
+          </p>
+<div class="flex items-center gap-space-md mt-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-primary">cloud_done</span>
+              8.2 kg CO₂e offset
+            </span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-tertiary">cloud_download</span>
+              Cyprus Surplus
+            </span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Fulfilment Mode Switcher (Tab Segmented Pill) -->
+<div class="px-margin mb-space-lg">
+<div class="bg-surface-container p-1 rounded-full flex items-center shadow-[inset_0_2px_4px_rgba(100,70,30,0.05)]" id="fulfilmentSwitch" role="tablist">
+<button aria-selected="true" class="flex-1 py-2.5 px-3 rounded-full flex items-center justify-center gap-1.5 font-label-md text-label-md transition-all duration-200 bg-primary-container text-on-primary-container shadow-[0_2px_8px_rgba(66,102,80,0.18)]" id="btnPickup" onclick="switchFulfilment('pickup')" role="tab" type="button">
+<span class="material-symbols-outlined text-[18px]">storefront</span>
+<span class="truncate">Shop Collection</span>
+</button>
+<button aria-selected="false" class="flex-1 py-2.5 px-3 rounded-full flex items-center justify-center gap-1.5 font-label-md text-label-md transition-all duration-200 text-on-surface-variant hover:text-on-surface" id="btnDelivery" onclick="switchFulfilment('delivery')" role="tab" type="button">
+<span class="material-symbols-outlined text-[18px]">moped</span>
+<span class="truncate">Cyprus Couriers</span>
+</button>
+</div>
+<!-- Delivery Note Prompt (Hidden by default) -->
+<div class="hidden mt-space-sm p-3 rounded-xl bg-surface-container-low text-body-sm font-body-sm text-on-surface-variant flex items-center gap-2" id="deliveryInfo">
+<span class="material-symbols-outlined text-secondary text-[18px]">local_shipping</span>
+<span>Express cold-chain dispatch across Nicosia municipality (+€2.50).</span>
+</div>
+</div>
+<!-- Cart Section Header -->
+<div class="px-margin flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-2">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Your Surplus Bags</h2>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">2 items</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">timer</span>
+      Held for 11:42
+    </span>
+</div>
+<!-- Active Cart Items List -->
+<div class="px-margin flex flex-col gap-space-md mb-space-xl" id="cartList">
+<!-- Item 1: Zorbas Bakery -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_16px_-2px_rgba(100,70,30,0.06)] relative overflow-hidden transition-all duration-300" id="cartItem1">
+<div class="flex gap-space-md">
+<!-- Visual Thumbnail with Surplus Tag -->
+<div class="relative w-20 h-20 rounded-lg overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A warm, artisanal bakery wooden tray loaded with rustic Mediterranean seeded bread loaves, fluffy freshly baked Cypriot halloumi pies, and golden flaky pastries under warm golden morning sunlight, earthy rustic styling with sage and terracotta hues." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCl_KEPR_F6WGmk6gziSahHCcT12D_2SKpAQgTW2wA5s_Cc6EPsY6qV39nG_e6oOxV0ypEXT-Qvey71p-Qa-oXtuHq8eXZ2fSsD0ZKOyzAllmQPAM0uyXIUAp71Ttp5tbN6_fZgjVje12-hWWnsixpKtNBX4y1PySPg6DVOwZ_Urfu0be3ByfDrC7oLDXApK0nrqZAdHD617ze5z-cvkQsDlBvCVbfObaT_XyfvuVc">
+<span class="absolute top-1 left-1 px-1.5 py-0.5 rounded-full bg-secondary text-on-secondary font-label-sm text-[9px] font-black tracking-tighter shadow-sm">
+            -70%
+          </span>
+</div>
+<!-- Details & Content -->
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<div>
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-tertiary">Zorbas Bakeries</p>
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Daily Bake Surplus Bag</h3>
+</div>
+<button aria-label="Remove Zorbas Daily Bake" class="text-outline hover:text-error active:scale-90 transition-all p-1 rounded-full hover:bg-error-container/30" onclick="removeItem('cartItem1', 4.50, 15.00)" type="button">
+<span class="material-symbols-outlined text-[19px]">delete_outline</span>
+</button>
+</div>
+<!-- Pickup Time & Location Chip -->
+<div class="mt-1.5 flex items-center gap-1 px-2 py-1 rounded-full bg-tertiary-fixed/30 text-tertiary font-label-sm text-label-sm w-fit max-w-full">
+<span class="material-symbols-outlined text-[14px] shrink-0 text-tertiary">schedule</span>
+<span class="truncate">Today 19:30 - 21:00 • Ledras, Nicosia</span>
+</div>
+<!-- Price & Stepper Row -->
+<div class="mt-3 flex items-center justify-between gap-2 pt-2 border-t-0">
+<div class="flex items-baseline gap-1.5">
+<span class="font-headline-sm text-headline-sm text-secondary font-extrabold">€4.50</span>
+<span class="font-body-sm text-body-sm text-outline line-through">€15.00</span>
+</div>
+<!-- Tactile Quantity Stepper -->
+<div class="flex items-center bg-surface-container rounded-full p-0.5 shadow-inner">
+<button aria-label="Decrease quantity" class="w-7 h-7 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center hover:bg-surface-container-high active:scale-95 transition-all text-sm font-bold shadow-sm" onclick="updateQty('qty1', -1, 4.50, 15.00, 'cartItem1')" type="button">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<span class="w-7 text-center font-label-md text-label-md text-on-surface select-none" id="qty1">1</span>
+<button aria-label="Increase quantity" class="w-7 h-7 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center hover:bg-surface-container-high active:scale-95 transition-all text-sm font-bold shadow-sm" onclick="updateQty('qty1', 1, 4.50, 15.00, 'cartItem1')" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 2: To Kypriako -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_16px_-2px_rgba(100,70,30,0.06)] relative overflow-hidden transition-all duration-300" id="cartItem2">
+<div class="flex gap-space-md">
+<!-- Visual Thumbnail with Surplus Tag -->
+<div class="relative w-20 h-20 rounded-lg overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="An artisanal cardboard Mediterranean takeout lunch box featuring vibrant roasted spiced vegetables, fresh wild oregano, lemon wedges, Greek salad with feta crumbles, and grilled souvlaki skewers, warm natural terrace light in Cyprus." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_cFPz71oIPG8R0rHxYVOBQReVUjIfmhUKVmDzlkULEO9am1C3YSUnlQPej_2NYXL1KXddDDXGANEYKc6y8lMpFa3fnLuaPT8vv8hy43X-rf4pDy_8y-T0veoGrTl_VCMPiK0DE1WhMwQ_qZfgGOzia8fvjnrsZUgdOrTR2hvdHYRpvJkf9jWSkek_kvQBvohmt-RXSaY9EMOunHh_YTCrskQ7Du2IkGgTfd2RivY">
+<span class="absolute top-1 left-1 px-1.5 py-0.5 rounded-full bg-secondary text-on-secondary font-label-sm text-[9px] font-black tracking-tighter shadow-sm">
+            -66%
+          </span>
+</div>
+<!-- Details & Content -->
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<div>
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-tertiary">To Kypriako Mezedopoleio</p>
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Mediterranean Lunch Box</h3>
+</div>
+<button aria-label="Remove To Kypriako Lunch Box" class="text-outline hover:text-error active:scale-90 transition-all p-1 rounded-full hover:bg-error-container/30" onclick="removeItem('cartItem2', 5.50, 16.50)" type="button">
+<span class="material-symbols-outlined text-[19px]">delete_outline</span>
+</button>
+</div>
+<!-- Pickup Time & Location Chip -->
+<div class="mt-1.5 flex items-center gap-1 px-2 py-1 rounded-full bg-tertiary-fixed/30 text-tertiary font-label-sm text-label-sm w-fit max-w-full">
+<span class="material-symbols-outlined text-[14px] shrink-0 text-tertiary">schedule</span>
+<span class="truncate">Today 15:00 - 16:30 • Eleftheria Sq</span>
+</div>
+<!-- Price & Stepper Row -->
+<div class="mt-3 flex items-center justify-between gap-2 pt-2 border-t-0">
+<div class="flex items-baseline gap-1.5">
+<span class="font-headline-sm text-headline-sm text-secondary font-extrabold">€5.50</span>
+<span class="font-body-sm text-body-sm text-outline line-through">€16.50</span>
+</div>
+<!-- Tactile Quantity Stepper -->
+<div class="flex items-center bg-surface-container rounded-full p-0.5 shadow-inner">
+<button aria-label="Decrease quantity" class="w-7 h-7 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center hover:bg-surface-container-high active:scale-95 transition-all text-sm font-bold shadow-sm" onclick="updateQty('qty2', -1, 5.50, 16.50, 'cartItem2')" type="button">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<span class="w-7 text-center font-label-md text-label-md text-on-surface select-none" id="qty2">1</span>
+<button aria-label="Increase quantity" class="w-7 h-7 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center hover:bg-surface-container-high active:scale-95 transition-all text-sm font-bold shadow-sm" onclick="updateQty('qty2', 1, 5.50, 16.50, 'cartItem2')" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Pickup Location Verification Map Peek -->
+<div class="px-margin mb-space-xl">
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_16px_-2px_rgba(100,70,30,0.06)] flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[20px]">pin_drop</span>
+<span class="font-label-md text-label-md text-on-surface">Pickup Centers in Nicosia</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-bold">2 Hubs Today</span>
+</div>
+<!-- Map with data-location -->
+<div class="w-full h-32 rounded-lg bg-cover bg-center overflow-hidden relative shadow-inner" data-location="Ledras Street and Eleftheria Square, Nicosia, Cyprus" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB_j53r7magRgXzHvYWWZA_7TEaDTUW-HilV0iVkqst9TxXvprzntL58EUgFSRIGU5UAwSibq0BIwht1hI6mkomGaiS6GeE2vgO8screAIkEiZ4A3U1xNvCaJV7mBUohLGDnNS1-iQkpeMHQWGn3xCGvzdmxRj2-MDMg1iMHm6Slzig7Ua8Ga1-jwKdyDTaibJBZeWvLI9UCohD0q0VfK-OOCVJJ3eqV6NyOHGhcto')">
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/40 via-transparent to-transparent flex items-end p-2.5">
+<div class="bg-surface/90 backdrop-blur-md px-2.5 py-1 rounded-full text-on-surface font-label-sm text-label-sm flex items-center gap-1 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+            Within 1.4 km of your current location
+          </div>
+</div>
+</div>
+</div>
+</div>
+<!-- Payment Method Selection -->
+<div class="px-margin mb-space-xl">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-space-sm">Payment Method</h2>
+<div class="flex flex-col gap-space-sm" id="paymentOptions">
+<!-- Option 1: Card Online (Active) -->
+<div class="flex flex-col p-space-md rounded-xl bg-surface-container-lowest shadow-[0_4px_16px_-2px_rgba(100,70,30,0.06)] transition-all border border-transparent has-[:checked]:border-primary/40 has-[:checked]:bg-primary-fixed/20">
+<label class="flex items-center justify-between cursor-pointer active:scale-[0.99]">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center shrink-0 text-on-surface">
+<span class="material-symbols-outlined text-[22px] text-primary">credit_card</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-md text-label-md text-on-surface truncate font-bold">Card Online</span>
+<span class="px-1.5 py-0.2 rounded bg-black text-white font-label-sm text-[10px] font-semibold flex items-center gap-0.5"><svg class="w-2.5 h-2.5 fill-current inline" viewBox="0 0 170 170"><path d="M150.37 130.25c-2.45 5.66-5.35 10.87-8.71 15.66-4.58 6.53-8.33 11.05-11.22 13.56-4.48 4.12-9.28 6.23-14.42 6.35-3.69 0-8.14-1.05-13.32-3.18-5.19-2.12-9.97-3.17-14.34-3.17-4.58 0-9.49 1.05-14.75 3.17-5.26 2.13-9.5 3.24-12.74 3.35-4.35.13-9.16-1.9-14.42-6.08-3.69-3.04-7.67-7.87-11.93-14.49-7.87-12.27-13.79-26.65-17.76-43.14-3.97-16.5-4.44-31.54-1.42-45.14 3.01-13.6 8.92-24.84 17.72-33.72 8.8-8.88 19.17-13.43 31.11-13.65 4.35 0 9.27 1.05 14.75 3.17 5.48 2.12 9.4 3.24 11.75 3.35 2.58-.11 6.64-1.29 12.19-3.53 5.55-2.24 10.38-3.23 14.49-2.98 11.93.65 21.6 4.78 29.01 12.4-10.45 6.31-15.67 15-15.67 26.06 0 8.7 3.26 16.09 9.78 22.18 6.52 6.09 14.35 9.78 23.48 11.09-1.96 6.09-4.24 12.28-6.85 18.57zm-27.18-112.59c.22 3.48-.44 7.07-1.96 10.76-1.52 3.7-3.7 6.96-6.52 9.78-2.83 2.83-5.98 4.89-9.46 6.2-3.48 1.3-6.85 1.85-10.11 1.63-.22-3.26.43-6.63 1.96-10.11 1.52-3.48 3.7-6.63 6.52-9.46 2.83-2.83 6.09-4.89 9.78-6.2 3.7-1.3 6.96-1.85 9.79-1.6z"></path></svg>Pay</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1.5">
+<span>•••• 4092</span>
+<span class="px-1.5 py-0.2 rounded bg-surface-container font-label-sm text-[9px] uppercase tracking-wider">Fast-Pass</span>
+</span>
+</div>
+</div>
+<div class="shrink-0 flex items-center justify-center">
+<input checked="" class="w-5 h-5 accent-secondary cursor-pointer" name="payment_method" type="radio" value="card">
+</div>
+</label>
+<!-- Instant One-Tap Apple Pay Trigger Button -->
+<div class="mt-3 pt-2.5 border-t border-surface-container flex items-center gap-2">
+<button class="w-full h-11 bg-black hover:bg-stone-900 active:scale-[0.98] transition-all rounded-xl text-white flex items-center justify-center gap-1.5 shadow-sm" onclick="openApplePaySheet()" type="button">
+<span class="font-medium text-[13px] tracking-tight">Pay with</span>
+<svg class="w-4 h-4 fill-white inline" viewBox="0 0 170 170"><path d="M150.37 130.25c-2.45 5.66-5.35 10.87-8.71 15.66-4.58 6.53-8.33 11.05-11.22 13.56-4.48 4.12-9.28 6.23-14.42 6.35-3.69 0-8.14-1.05-13.32-3.18-5.19-2.12-9.97-3.17-14.34-3.17-4.58 0-9.49 1.05-14.75 3.17-5.26 2.13-9.5 3.24-12.74 3.35-4.35.13-9.16-1.9-14.42-6.08-3.69-3.04-7.67-7.87-11.93-14.49-7.87-12.27-13.79-26.65-17.76-43.14-3.97-16.5-4.44-31.54-1.42-45.14 3.01-13.6 8.92-24.84 17.72-33.72 8.8-8.88 19.17-13.43 31.11-13.65 4.35 0 9.27 1.05 14.75 3.17 5.48 2.12 9.4 3.24 11.75 3.35 2.58-.11 6.64-1.29 12.19-3.53 5.55-2.24 10.38-3.23 14.49-2.98 11.93.65 21.6 4.78 29.01 12.4-10.45 6.31-15.67 15-15.67 26.06 0 8.7 3.26 16.09 9.78 22.18 6.52 6.09 14.35 9.78 23.48 11.09-1.96 6.09-4.24 12.28-6.85 18.57zm-27.18-112.59c.22 3.48-.44 7.07-1.96 10.76-1.52 3.7-3.7 6.96-6.52 9.78-2.83 2.83-5.98 4.89-9.46 6.2-3.48 1.3-6.85 1.85-10.11 1.63-.22-3.26.43-6.63 1.96-10.11 1.52-3.48 3.7-6.63 6.52-9.46 2.83-2.83 6.09-4.89 9.78-6.2 3.7-1.3 6.96-1.85 9.79-1.6z"></path></svg>
+<span class="font-bold text-[14px] tracking-tight">Pay</span>
+</button>
+</div>
+</div>
+<!-- Option 2: Cash on Collection -->
+<label class="flex items-center justify-between p-space-md rounded-xl bg-surface-container-lowest shadow-[0_4px_16px_-2px_rgba(100,70,30,0.06)] cursor-pointer transition-all active:scale-[0.99] has-[:checked]:bg-primary-fixed/20">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center shrink-0 text-on-surface">
+<span class="material-symbols-outlined text-[22px] text-tertiary">payments</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface truncate">Cash on Collection</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Pay in cash directly at store counter</span>
+</div>
+</div>
+<div class="shrink-0 flex items-center justify-center">
+<input class="w-5 h-5 accent-secondary cursor-pointer" name="payment_method" type="radio" value="cash_pickup">
+</div>
+</label>
+<!-- Option 3: Cash on Delivery -->
+<label class="flex items-center justify-between p-space-md rounded-xl bg-surface-container-lowest shadow-[0_4px_16px_-2px_rgba(100,70,30,0.06)] cursor-pointer transition-all active:scale-[0.99] has-[:checked]:bg-primary-fixed/20">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center shrink-0 text-on-surface">
+<span class="material-symbols-outlined text-[22px] text-on-surface-variant">local_atm</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface truncate">Cash on Delivery</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Deliverer collects upon doorstep arrival</span>
+</div>
+</div>
+<div class="shrink-0 flex items-center justify-center">
+<input class="w-5 h-5 accent-secondary cursor-pointer" name="payment_method" type="radio" value="cash_delivery">
+</div>
+</label>
+</div>
+</div>
+<!-- Price Breakdown Summary -->
+<div class="px-margin mb-space-lg">
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_16px_-2px_rgba(100,70,30,0.06)] flex flex-col gap-2.5">
+<h3 class="font-label-lg text-label-lg text-on-surface mb-1">Receipt &amp; Savings Breakdown</h3>
+<div class="flex items-center justify-between font-body-md text-body-md text-on-surface-variant">
+<span>Items Subtotal</span>
+<span class="text-on-surface font-semibold" id="subtotalVal">€10.00</span>
+</div>
+<div class="flex items-center justify-between font-body-md text-body-md text-outline">
+<span>Regular Retail Value</span>
+<span class="line-through" id="retailVal">€31.50</span>
+</div>
+<!-- Surplus Savings Highlight -->
+<div class="flex items-center justify-between font-label-md text-label-md text-secondary py-1 px-2 rounded-lg bg-secondary-fixed/30">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">savings</span>
+          CheapBytes Surplus Savings
+        </span>
+<span class="font-extrabold" id="savingsVal">-€21.50</span>
+</div>
+
+<div class="my-1.5 h-0.5 bg-surface-container rounded-full"></div>
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">Total to Pay</span>
+<span class="font-label-sm text-label-sm text-tertiary">Incl. VAT (Cyprus 5% &amp; 19%)</span>
+</div>
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-extrabold" id="totalVal">€10.00</span>
+</div>
+</div>
+</div>
+<!-- Guaranteed Freshness Micro-Guarantee -->
+<div class="px-margin mb-space-lg">
+<div class="p-space-sm rounded-xl bg-surface-container-low flex items-center gap-space-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">verified</span>
+<p class="font-body-sm text-body-sm">
+<strong class="text-on-surface">The CheapBytes Guarantee:</strong> If food is not wholesome or has run out, you receive an unconditional 100% instant refund to your Cyprus account.
+      </p>
+</div>
+</div>
+<!-- Checkout Sticky Action Bar (Level 2 Floating Drawer) -->
+<div class="px-margin sticky bottom-2 z-40">
+<div class="bg-surface-container-lowest/95 backdrop-blur-md p-space-md rounded-2xl shadow-[0_12px_32px_-4px_rgba(100,70,30,0.16)] flex flex-col gap-2">
+<div class="flex items-center justify-between px-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant">2 Mystery Bags purchased</span>
+<span class="font-label-md text-label-md text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">lock</span>
+          256-Bit SSL Encrypted
+        </span>
+</div>
+<!-- Primary Action: Burnt Orange Full Pill -->
+<div class="flex flex-col gap-2 w-full">
+<!-- Dedicated Apple Pay Fast Checkout Button -->
+<button class="w-full py-3 px-space-lg rounded-full bg-black hover:bg-stone-900 text-white font-label-lg text-label-lg shadow-lg active:scale-[0.98] transition-all flex items-center justify-center gap-1.5" onclick="openApplePaySheet()" type="button">
+<span class="text-[14px] font-medium">Pay with</span>
+<svg class="w-4 h-4 fill-white inline" viewBox="0 0 170 170"><path d="M150.37 130.25c-2.45 5.66-5.35 10.87-8.71 15.66-4.58 6.53-8.33 11.05-11.22 13.56-4.48 4.12-9.28 6.23-14.42 6.35-3.69 0-8.14-1.05-13.32-3.18-5.19-2.12-9.97-3.17-14.34-3.17-4.58 0-9.49 1.05-14.75 3.17-5.26 2.13-9.5 3.24-12.74 3.35-4.35.13-9.16-1.9-14.42-6.08-3.69-3.04-7.67-7.87-11.93-14.49-7.87-12.27-13.79-26.65-17.76-43.14-3.97-16.5-4.44-31.54-1.42-45.14 3.01-13.6 8.92-24.84 17.72-33.72 8.8-8.88 19.17-13.43 31.11-13.65 4.35 0 9.27 1.05 14.75 3.17 5.48 2.12 9.4 3.24 11.75 3.35 2.58-.11 6.64-1.29 12.19-3.53 5.55-2.24 10.38-3.23 14.49-2.98 11.93.65 21.6 4.78 29.01 12.4-10.45 6.31-15.67 15-15.67 26.06 0 8.7 3.26 16.09 9.78 22.18 6.52 6.09 14.35 9.78 23.48 11.09-1.96 6.09-4.24 12.28-6.85 18.57zm-27.18-112.59c.22 3.48-.44 7.07-1.96 10.76-1.52 3.7-3.7 6.96-6.52 9.78-2.83 2.83-5.98 4.89-9.46 6.2-3.48 1.3-6.85 1.85-10.11 1.63-.22-3.26.43-6.63 1.96-10.11 1.52-3.48 3.7-6.63 6.52-9.46 2.83-2.83 6.09-4.89 9.78-6.2 3.7-1.3 6.96-1.85 9.79-1.6z"></path></svg>
+<span class="text-[15px] font-bold">Pay</span>
+</button>
+<!-- Standard Reservation Button -->
+<button class="w-full py-3 px-space-lg rounded-full bg-secondary text-on-secondary font-label-lg text-label-lg shadow hover:bg-on-secondary-container active:scale-[0.98] transition-all flex items-center justify-center gap-2 group" id="btnConfirm" onclick="triggerOrderSuccess()" type="button">
+<span class="material-symbols-outlined text-[20px] group-hover:rotate-12 transition-transform">shopping_bag</span>
+<span id="btnLabel">Complete Purchase (€10.00)</span>
+</button>
+</div>
+<p class="text-center font-label-sm text-label-sm text-tertiary">Successful Purchase. Bakeries are notified immediately upon payment.</p>
+</div>
+</div>
+<!-- Empty State Container (Hidden initially) -->
+<div class="hidden px-margin py-12 flex-col items-center justify-center text-center" id="emptyCartView">
+<div class="w-24 h-24 rounded-full bg-surface-container flex items-center justify-center mb-space-md text-tertiary">
+<span class="material-symbols-outlined text-[48px]">production_quantity_limits</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Your Cart is Empty</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs mb-space-lg">
+      Fresh batches from Zorbas, Paul, and local bakeries drop every afternoon around Nicosia.
+    </p>
+<a class="px-space-lg py-3 rounded-full bg-primary text-on-primary font-label-lg text-label-lg shadow-md active:scale-95 transition-all" href="#">
+      Explore Bags Near You
+    </a>
+</div>
+</div>
+<!-- SECTION 2: ORDER CONFIRMATION & PICKUP PASS VIEW (Revealed upon Apple Pay authorization or via header toggle) -->
+<div class="hidden flex-col w-full pb-10 transition-all duration-300" id="pickupPassView">
+<!-- Success Celebration Banner -->
+<div class="px-margin mb-space-md">
+<div class="relative overflow-hidden bg-primary/10 border border-primary/20 rounded-2xl p-space-md shadow-sm">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0 shadow-md">
+<span class="material-symbols-outlined text-[26px]">check_circle</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-full bg-primary/20 text-primary font-label-sm text-[10px] font-bold uppercase tracking-wider">Order Confirmed</span>
+<span class="text-tertiary font-label-sm text-label-sm">Apple Pay</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mt-0.5">Surplus Bags Purchased!</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Show this pass at collection counter</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Live Status Progress Stepper -->
+<div class="px-margin mb-space-lg">
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-[0_4px_16px_-2px_rgba(100,70,30,0.06)] border border-surface-container">
+<div class="flex items-center justify-between mb-3">
+<span class="font-label-md text-label-md text-on-surface font-bold">Live Order Status</span>
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-[11px] font-bold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+          Packing Bag
+        </span>
+</div>
+<!-- 4-Stage Stepper -->
+<div class="relative flex items-center justify-between">
+<div class="absolute left-3 right-3 top-3 h-0.5 bg-surface-container z-0"></div>
+<div class="absolute left-3 w-1/3 top-3 h-0.5 bg-primary z-0 transition-all duration-500"></div>
+<!-- Step 1: Confirmed -->
+<div class="relative z-10 flex flex-col items-center">
+<div class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-xs shadow">
+<span class="material-symbols-outlined text-[15px]">done</span>
+</div>
+<span class="font-label-sm text-[10px] text-primary font-bold mt-1">Confirmed</span>
+</div>
+<!-- Step 2: Packing Bag -->
+<div class="relative z-10 flex flex-col items-center">
+<div class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-xs shadow ring-4 ring-primary/20">
+<span class="material-symbols-outlined text-[15px] animate-spin">inventory_2</span>
+</div>
+<span class="font-label-sm text-[10px] text-primary font-bold mt-1">Packing</span>
+</div>
+<!-- Step 3: Ready for Pickup -->
+<div class="relative z-10 flex flex-col items-center">
+<div class="w-7 h-7 rounded-full bg-surface-container text-outline flex items-center justify-center font-bold text-xs">
+<span class="material-symbols-outlined text-[15px]">storefront</span>
+</div>
+<span class="font-label-sm text-[10px] text-outline mt-1">Ready</span>
+</div>
+<!-- Step 4: Collected -->
+<div class="relative z-10 flex flex-col items-center">
+<div class="w-7 h-7 rounded-full bg-surface-container text-outline flex items-center justify-center font-bold text-xs">
+<span class="material-symbols-outlined text-[15px]">task_alt</span>
+</div>
+<span class="font-label-sm text-[10px] text-outline mt-1">Collected</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Digital Pickup Pass Ticket Card with QR Code and PIN -->
+<div class="px-margin mb-space-lg">
+<div class="bg-surface-container-lowest rounded-3xl p-5 shadow-[0_8px_30px_-4px_rgba(100,70,30,0.12)] border border-surface-container relative overflow-hidden">
+<!-- Top Ticket Header -->
+<div class="flex items-start justify-between pb-4 border-b border-dashed border-outline-variant/60">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-xl overflow-hidden shrink-0 bg-surface-container">
+<img alt="Zorbas Bakeries" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCl_KEPR_F6WGmk6gziSahHCcT12D_2SKpAQgTW2wA5s_Cc6EPsY6qV39nG_e6oOxV0ypEXT-Qvey71p-Qa-oXtuHq8eXZ2fSsD0ZKOyzAllmQPAM0uyXIUAp71Ttp5tbN6_fZgjVje12-hWWnsixpKtNBX4y1PySPg6DVOwZ_Urfu0be3ByfDrC7oLDXApK0nrqZAdHD617ze5z-cvkQsDlBvCVbfObaT_XyfvuVc">
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-[10px] uppercase tracking-wider text-tertiary font-bold">Pick-up Station</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Zorbas Bakeries</h3>
+<span class="font-body-sm text-[12px] text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary">location_on</span>
+              Ledras St 45, Nicosia
+            </span>
+</div>
+</div>
+<div class="text-right">
+<span class="px-2.5 py-1 rounded-full bg-primary/10 text-primary font-label-md text-label-md font-bold">Paid €10.00</span>
+<p class="font-label-sm text-[10px] text-outline mt-1">2 Surplus Bags</p>
+</div>
+</div>
+<!-- Pickup Time Box -->
+<div class="mt-4 p-3 rounded-xl bg-surface-container-low flex items-center justify-between border border-surface-container">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[22px]">timer</span>
+<div>
+<p class="font-label-sm text-[10px] text-tertiary uppercase font-bold">Collection Window</p>
+<p class="font-label-md text-on-surface font-extrabold text-[15px]">Today 19:30 – 21:00</p>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed/50 text-secondary font-label-sm text-[11px] font-bold">In 2h 15m</span>
+</div>
+<!-- Scannable QR Code and Secret Passcode PIN -->
+<div class="mt-5 flex flex-col items-center justify-center text-center">
+<!-- SVG Generated Crisp QR Pattern -->
+<div class="p-3 bg-white rounded-2xl border-2 border-surface-container shadow-inner">
+<svg class="w-44 h-44 text-black" fill="currentColor" viewBox="0 0 100 100">
+<!-- Frame corners -->
+<path d="M5 5 h30 v30 h-30 Z M10 10 v20 h20 v-20 Z M15 15 h10 v10 h-10 Z"></path>
+<path d="M65 5 h30 v30 h-30 Z M70 10 v20 h20 v-20 Z M75 15 h10 v10 h-10 Z"></path>
+<path d="M5 65 h30 v30 h-30 Z M10 70 v20 h20 v-20 Z M15 75 h10 v10 h-10 Z"></path>
+<!-- Data dots matrix -->
+<rect height="6" width="6" x="42" y="10"></rect>
+<rect height="6" width="6" x="52" y="10"></rect>
+<rect height="6" width="6" x="42" y="24"></rect>
+<rect height="10" width="6" x="52" y="20"></rect>
+<rect height="6" width="8" x="10" y="44"></rect>
+<rect height="6" width="10" x="24" y="44"></rect>
+<rect fill="#426650" height="20" rx="3" width="20" x="40" y="40"></rect>
+<path d="M47 50 h6 v-6 h-6 Z" fill="#ffffff"></path>
+<rect height="6" width="8" x="68" y="44"></rect>
+<rect height="8" width="10" x="80" y="44"></rect>
+<rect height="10" width="6" x="44" y="68"></rect>
+<rect height="6" width="8" x="54" y="68"></rect>
+<rect height="6" width="12" x="44" y="82"></rect>
+<rect height="6" width="10" x="68" y="68"></rect>
+<rect height="10" width="8" x="82" y="68"></rect>
+<rect height="8" width="20" x="70" y="80"></rect>
+</svg>
+</div>
+<!-- Secret Verification PIN -->
+<div class="mt-3 flex flex-col items-center">
+<span class="font-label-sm text-[11px] uppercase tracking-wider text-outline font-bold">Counter Verification PIN</span>
+<div class="flex items-center gap-2 mt-1">
+<span class="font-headline-xl text-[26px] tracking-widest font-black text-on-surface bg-surface-container px-3 py-1 rounded-xl border border-surface-container-high">
+              #7824-NIC
+            </span>
+<button class="p-2 rounded-xl bg-surface-container hover:bg-surface-container-high text-tertiary active:scale-90 transition-all" onclick="navigator.clipboard &amp;&amp; navigator.clipboard.writeText('7824-NIC')" title="Copy PIN" type="button">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+</div>
+<p class="font-body-sm text-[11px] text-on-surface-variant mt-1.5">Show this screen to the cashier or read the 4-digit code</p>
+</div>
+</div>
+<!-- Action Buttons Row -->
+<div class="mt-5 pt-4 border-t border-surface-container flex items-center gap-2">
+<a class="flex-1 py-2.5 px-3 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md flex items-center justify-center gap-1.5 transition-all active:scale-98" href="https://maps.google.com/?q=Ledras+Street+Nicosia+Cyprus" target="_blank">
+<span class="material-symbols-outlined text-[18px] text-tertiary">near_me</span>
+<span>Directions</span>
+</a>
+<button class="flex-1 py-2.5 px-3 rounded-full bg-black text-white font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-stone-900 transition-all active:scale-98" onclick="alert('Pickup Pass added to Apple Wallet!')" type="button">
+<svg class="w-4 h-4 fill-white inline" viewBox="0 0 170 170"><path d="M150.37 130.25c-2.45 5.66-5.35 10.87-8.71 15.66-4.58 6.53-8.33 11.05-11.22 13.56-4.48 4.12-9.28 6.23-14.42 6.35-3.69 0-8.14-1.05-13.32-3.18-5.19-2.12-9.97-3.17-14.34-3.17-4.58 0-9.49 1.05-14.75 3.17-5.26 2.13-9.5 3.24-12.74 3.35-4.35.13-9.16-1.9-14.42-6.08-3.69-3.04-7.67-7.87-11.93-14.49-7.87-12.27-13.79-26.65-17.76-43.14-3.97-16.5-4.44-31.54-1.42-45.14 3.01-13.6 8.92-24.84 17.72-33.72 8.8-8.88 19.17-13.43 31.11-13.65 4.35 0 9.27 1.05 14.75 3.17 5.48 2.12 9.4 3.24 11.75 3.35 2.58-.11 6.64-1.29 12.19-3.53 5.55-2.24 10.38-3.23 14.49-2.98 11.93.65 21.6 4.78 29.01 12.4-10.45 6.31-15.67 15-15.67 26.06 0 8.7 3.26 16.09 9.78 22.18 6.52 6.09 14.35 9.78 23.48 11.09-1.96 6.09-4.24 12.28-6.85 18.57zm-27.18-112.59c.22 3.48-.44 7.07-1.96 10.76-1.52 3.7-3.7 6.96-6.52 9.78-2.83 2.83-5.98 4.89-9.46 6.2-3.48 1.3-6.85 1.85-10.11 1.63-.22-3.26.43-6.63 1.96-10.11 1.52-3.48 3.7-6.63 6.52-9.46 2.83-2.83 6.09-4.89 9.78-6.2 3.7-1.3 6.96-1.85 9.79-1.6z"></path></svg>
+<span>Add to Wallet</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Cyprus Planet Hero Savings Badge Card -->
+<div class="px-margin mb-space-lg">
+<div class="bg-gradient-to-br from-primary-fixed-dim/40 to-surface-container-lowest rounded-2xl p-space-md border border-primary/20 shadow-sm flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-extrabold flex items-center gap-1">
+<span class="material-symbols-outlined text-[17px]">volunteer_activism</span>
+          Cyprus Planet Hero
+        </span>
+<span class="font-label-sm text-[11px] text-tertiary">Order #CB-9021</span>
+</div>
+<p class="font-headline-sm text-[16px] text-on-surface font-bold leading-snug">
+        You rescued <span class="text-primary font-black">2.4 kg</span> of surplus bread &amp; prevented <span class="text-secondary font-black">3.8 kg CO₂e</span> in Nicosia today!
+      </p>
+<div class="grid grid-cols-2 gap-2 mt-1">
+<div class="p-2.5 rounded-xl bg-surface-container-lowest/80 flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">local_fire_department</span>
+<div>
+<p class="font-label-sm text-[10px] text-outline">Money Saved</p>
+<p class="font-label-md text-secondary font-extrabold">€21.50</p>
+</div>
+</div>
+<div class="p-2.5 rounded-xl bg-surface-container-lowest/80 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">water_drop</span>
+<div>
+<p class="font-label-sm text-[10px] text-outline">Water Conserved</p>
+<p class="font-label-md text-primary font-extrabold">540 Liters</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Return / Modify Trigger Button -->
+<div class="px-margin">
+<button class="w-full py-3 px-space-lg rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-md text-label-md border border-surface-container shadow-sm flex items-center justify-center gap-2 transition-all" onclick="showView('cart')" type="button">
+<span class="material-symbols-outlined text-[18px] text-outline">arrow_back</span>
+<span>Back to Cart &amp; Checkout Settings</span>
+</button>
+</div>
+</div>
+<script>
+  let quantities = { qty1: 1, qty2: 1 };
+  let prices = { qty1: { sale: 4.50, retail: 15.00 }, qty2: { sale: 5.50, retail: 16.50 } };
+  let ecoFee = 0.50;
+
+  function switchFulfilment(mode) {
+    const pickupBtn = document.getElementById('btnPickup');
+    const deliveryBtn = document.getElementById('btnDelivery');
+    const deliveryInfo = document.getElementById('deliveryInfo');
+
+    if (mode === 'pickup') {
+      pickupBtn.className = "flex-1 py-2.5 px-3 rounded-full flex items-center justify-center gap-1.5 font-label-md text-label-md transition-all duration-200 bg-primary-container text-on-primary-container shadow-[0_2px_8px_rgba(66,102,80,0.18)]";
+      pickupBtn.setAttribute('aria-selected', 'true');
+      deliveryBtn.className = "flex-1 py-2.5 px-3 rounded-full flex items-center justify-center gap-1.5 font-label-md text-label-md transition-all duration-200 text-on-surface-variant hover:text-on-surface";
+      deliveryBtn.setAttribute('aria-selected', 'false');
+      deliveryInfo.classList.add('hidden');
+    } else {
+      deliveryBtn.className = "flex-1 py-2.5 px-3 rounded-full flex items-center justify-center gap-1.5 font-label-md text-label-md transition-all duration-200 bg-primary-container text-on-primary-container shadow-[0_2px_8px_rgba(66,102,80,0.18)]";
+      deliveryBtn.setAttribute('aria-selected', 'true');
+      pickupBtn.className = "flex-1 py-2.5 px-3 rounded-full flex items-center justify-center gap-1.5 font-label-md text-label-md transition-all duration-200 text-on-surface-variant hover:text-on-surface";
+      pickupBtn.setAttribute('aria-selected', 'false');
+      deliveryInfo.classList.remove('hidden');
+    }
+  }
+
+  function updateQty(id, change, unitSale, unitRetail, elementId) {
+    const newQty = quantities[id] + change;
+    if (newQty < 1) {
+      removeItem(elementId, unitSale, unitRetail);
+      return;
+    }
+    quantities[id] = newQty;
+    document.getElementById(id).textContent = newQty;
+    recalculate();
+  }
+
+  function removeItem(elementId, unitSale, unitRetail) {
+    const el = document.getElementById(elementId);
+    if (!el) return;
+    el.style.opacity = '0';
+    el.style.transform = 'translateX(20px)';
+    
+    setTimeout(() => {
+      el.remove();
+      if (elementId === 'cartItem1') quantities.qty1 = 0;
+      if (elementId === 'cartItem2') quantities.qty2 = 0;
+
+      const remainingItems = Object.values(quantities).reduce((a, b) => a + b, 0);
+      if (remainingItems === 0) {
+        document.getElementById('cartList').classList.add('hidden');
+        document.getElementById('emptyCartView').classList.remove('hidden');
+        document.getElementById('emptyCartView').classList.add('flex');
+      }
+      recalculate();
+    }, 250);
+  }
+
+  function recalculate() {
+    let subtotal = (quantities.qty1 * prices.qty1.sale) + (quantities.qty2 * prices.qty2.sale);
+    let retailTotal = (quantities.qty1 * prices.qty1.retail) + (quantities.qty2 * prices.qty2.retail);
+    let savings = retailTotal - subtotal;
+    let total = subtotal > 0 ? (subtotal + ecoFee) : 0;
+
+    document.getElementById('subtotalVal').textContent = '€' + subtotal.toFixed(2);
+    document.getElementById('retailVal').textContent = '€' + retailTotal.toFixed(2);
+    document.getElementById('savingsVal').textContent = '-€' + savings.toFixed(2);
+    document.getElementById('totalVal').textContent = '€' + total.toFixed(2);
+    document.getElementById('btnLabel').textContent = 'Confirm & Reserve Orders (€' + total.toFixed(2) + ')';
+  }
+
+  function triggerOrderSuccess() {
+    const btn = document.getElementById('btnConfirm');
+    btn.innerHTML = '<span class="material-symbols-outlined animate-spin text-[20px]">sync</span> Reserving Bag...';
+    btn.disabled = true;
+
+    setTimeout(() => {
+      btn.className = "w-full py-3.5 px-space-lg rounded-full bg-primary text-on-primary font-label-lg text-label-lg shadow-lg flex items-center justify-center gap-2";
+      btn.innerHTML = '<span class="material-symbols-outlined text-[20px]">check_circle</span> Bag Reserved!';
+      setTimeout(() => {
+        showView('pass');
+      }, 700);
+    }, 1000);
+  }
+
+  function showView(view) {
+    const cartView = document.getElementById('cartCheckoutView');
+    const passView = document.getElementById('pickupPassView');
+    const cartBtn = document.getElementById('toggleCartViewBtn');
+    const passBtn = document.getElementById('togglePassViewBtn');
+
+    if (view === 'cart') {
+      cartView.classList.remove('hidden');
+      passView.classList.add('hidden');
+      cartBtn.className = "px-2.5 py-1 rounded-full font-label-sm text-label-sm bg-primary text-on-primary shadow-sm transition-all flex items-center gap-1";
+      passBtn.className = "px-2.5 py-1 rounded-full font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-all flex items-center gap-1";
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else {
+      cartView.classList.add('hidden');
+      passView.classList.remove('hidden');
+      passBtn.className = "px-2.5 py-1 rounded-full font-label-sm text-label-sm bg-primary text-on-primary shadow-sm transition-all flex items-center gap-1";
+      cartBtn.className = "px-2.5 py-1 rounded-full font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-all flex items-center gap-1";
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-8px_24px_-4px_rgba(100,70,30,0.08)]" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-16 px-space-xs max-w-md mx-auto"><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary transition-all group relative" data-path="marketplace-explore" href="#"><span class="material-symbols-outlined text-[24px]">storefront</span><span class="font-label-sm text-label-sm mt-0.5">Explore</span><span class="w-1.5 h-1.5 rounded-full bg-secondary-container absolute top-1 right-3.5 hidden group-[.active]:block"></span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary transition-all" data-path="search-and-filters" href="#"><span class="material-symbols-outlined text-[24px]">search</span><span class="font-label-sm text-label-sm mt-0.5">Search</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] transition-all relative text-primary font-bold" data-path="active-reservations" href="#"><div class="relative flex items-center justify-center"><span class="material-symbols-outlined text-[24px]">shopping_bag</span><span class="absolute -top-1 -right-2 bg-secondary text-on-secondary font-label-sm text-[10px] w-4 h-4 rounded-full flex items-center justify-center shadow-[0_2px_4px_rgba(157,68,0,0.25)]">2</span></div><span class="font-label-sm text-label-sm mt-0.5">Cart</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary transition-all relative" data-path="notifications-center" href="#"><div class="relative flex items-center justify-center"><span class="material-symbols-outlined text-[24px]">notifications</span><span class="absolute 0.5 right-0.5 w-2 h-2 rounded-full bg-secondary ring-2 ring-surface"></span></div><span class="font-label-sm text-label-sm mt-0.5">Alerts</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary transition-all" data-path="profile-hub" href="#"><span class="material-symbols-outlined text-[24px]">person</span><span class="font-label-sm text-label-sm mt-0.5">Profile</span></a></div></nav>
+<!-- Native Apple Pay One-Tap Bottom Sheet Modal -->
+<div aria-labelledby="applePaySheetTitle" aria-modal="true" class="fixed inset-0 z-50 bg-stone-950/70 backdrop-blur-md items-end justify-center transition-opacity duration-300 flex" id="applePayOverlay" onclick="handleApplePayOverlayClick(event)" role="dialog">
+<div class="bg-surface-container-lowest w-full max-w-lg rounded-t-3xl shadow-2xl max-h-[92vh] flex flex-col overflow-hidden transition-transform transform duration-300 border-t border-surface-container text-on-surface" id="applePaySheet" onclick="event.stopPropagation()"><!-- Drag Handle Indicator --><div class="w-full pt-3 pb-1 flex justify-center shrink-0 cursor-grab"><div class="w-10 h-1 rounded-full bg-outline-variant/70"></div></div><!-- Apple Pay Navigation Header --><div class="px-margin pb-3 pt-1 border-b border-surface-container flex items-center justify-between shrink-0"><div class="flex items-center gap-1.5 text-on-surface"><svg class="w-5 h-5 fill-current" viewBox="0 0 170 170"><path d="M150.37 130.25c-2.45 5.66-5.35 10.87-8.71 15.66-4.58 6.53-8.33 11.05-11.22 13.56-4.48 4.12-9.28 6.23-14.42 6.35-3.69 0-8.14-1.05-13.32-3.18-5.19-2.12-9.97-3.17-14.34-3.17-4.58 0-9.49 1.05-14.75 3.17-5.26 2.13-9.5 3.24-12.74 3.35-4.35.13-9.16-1.9-14.42-6.08-3.69-3.04-7.67-7.87-11.93-14.49-7.87-12.27-13.79-26.65-17.76-43.14-3.97-16.5-4.44-31.54-1.42-45.14 3.01-13.6 8.92-24.84 17.72-33.72 8.8-8.88 19.17-13.43 31.11-13.65 4.35 0 9.27 1.05 14.75 3.17 5.48 2.12 9.4 3.24 11.75 3.35 2.58-.11 6.64-1.29 12.19-3.53 5.55-2.24 10.38-3.23 14.49-2.98 11.93.65 21.6 4.78 29.01 12.4-10.45 6.31-15.67 15-15.67 26.06 0 8.7 3.26 16.09 9.78 22.18 6.52 6.09 14.35 9.78 23.48 11.09-1.96 6.09-4.24 12.28-6.85 18.57zm-27.18-112.59c.22 3.48-.44 7.07-1.96 10.76-1.52 3.7-3.7 6.96-6.52 9.78-2.83 2.83-5.98 4.89-9.46 6.2-3.48 1.3-6.85 1.85-10.11 1.63-.22-3.26.43-6.63 1.96-10.11 1.52-3.48 3.7-6.63 6.52-9.46 2.83-2.83 6.09-4.89 9.78-6.2 3.7-1.3 6.96-1.85 9.79-1.6z"></path></svg><span class="font-headline-sm text-[18px] font-bold tracking-tight text-on-surface" id="applePaySheetTitle">Pay</span></div><button aria-label="Cancel Apple Pay transaction" class="text-body-md font-semibold text-primary hover:underline px-2 py-1" onclick="closeApplePaySheet()" type="button">Cancel</button></div><!-- Apple Pay Content --><div class="px-margin py-3 overflow-y-auto flex-1 flex flex-col gap-3 text-on-surface"><!-- Bank Card Selection Row with Stylized Miniature Graphic --><div class="p-3 rounded-2xl bg-surface-container-low flex items-center justify-between border border-surface-container hover:bg-surface-container transition-colors cursor-pointer"><div class="flex items-center gap-3 min-w-0"><div class="w-12 h-8 rounded-lg bg-gradient-to-br from-secondary-container via-stone-900 to-primary p-1 flex flex-col justify-between shrink-0 shadow-sm border border-stone-700"><div class="flex items-center justify-between"><span class="w-2.5 h-2 rounded bg-amber-200/90 inline-block"></span><span class="text-[7px] font-black text-white uppercase tracking-tighter">VISA</span></div><span class="text-[7px] text-white/90 font-mono">•••• 4092</span></div><div class="flex flex-col min-w-0 leading-tight"><div class="flex items-center gap-1.5"><span class="font-label-md text-[13px] font-bold text-on-surface truncate">Bank of Cyprus Debit</span><span class="px-1.5 py-0.2 rounded bg-primary-fixed-dim/35 text-on-primary-fixed-variant font-label-sm text-[9px] font-bold">Default</span></div><span class="font-body-sm text-[12px] text-on-surface-variant flex items-center gap-1"><span>Visa •••• 4092</span><span class="text-outline">•</span><span class="text-primary font-medium text-[11px]">Ready</span></span></div></div><span class="material-symbols-outlined text-[18px] text-outline shrink-0">chevron_right</span></div><!-- Contact / Billing Row --><div class="p-3 rounded-2xl bg-surface-container-low flex items-center justify-between border border-surface-container hover:bg-surface-container transition-colors cursor-pointer"><div class="flex items-center gap-3 min-w-0"><div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center shrink-0 text-primary"><span class="material-symbols-outlined text-[18px]">person</span></div><div class="flex flex-col min-w-0 leading-tight"><div class="flex items-center gap-1"><span class="font-label-md text-[13px] font-bold text-on-surface truncate">Elena Charalambous</span><span class="font-body-sm text-[11px] text-tertiary">• Ledras, Nicosia</span></div><span class="font-body-sm text-[11px] text-on-surface-variant truncate">+357 99 123456 • Cyprus</span></div></div><span class="material-symbols-outlined text-[18px] text-outline shrink-0">chevron_right</span></div><!-- Items & Amount Breakdown Block --><div class="p-3 rounded-2xl bg-surface-container-low flex flex-col gap-2 border border-surface-container"><div class="flex items-center justify-between pb-1.5 border-b border-surface-container/60"><span class="font-label-sm text-[11px] text-tertiary uppercase tracking-wider font-bold">Pay CheapBytes Cyprus</span><span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-[10px] font-bold">2 Bags Purchased</span></div><div class="flex flex-col gap-1.5 font-body-sm text-[13px]"><div class="flex justify-between text-on-surface"><span>CheapBytes Surplus (2 Mystery Bags)</span><span class="font-medium">€10.00</span></div><div class="flex justify-between text-secondary font-semibold"><span>Surplus Savings Offset</span><span>-€21.50</span></div></div><div class="flex justify-between items-baseline pt-2 border-t border-surface-container font-headline-sm text-headline-sm"><span class="text-[15px] font-bold">Total Amount</span><span class="text-[24px] font-extrabold text-on-surface font-headline-xl">€10.00</span></div></div><!-- Biometric Face ID Authentication Scanning Container --><div class="my-1 flex flex-col items-center justify-center p-4 rounded-2xl bg-surface-container border border-surface-container-high relative overflow-hidden transition-all" id="applePayAuthContainer"><div class="flex flex-col items-center text-center cursor-pointer group w-full" id="applePayBiometricInitial" onclick="simulateApplePaySuccess()"><!-- Authentic Face ID Viewfinder with glowing animated corners --><div class="relative w-20 h-20 rounded-2xl bg-stone-900 text-white flex items-center justify-center shadow-lg mb-2.5 ring-4 ring-primary/20 group-hover:scale-105 active:scale-95 transition-all"><span class="absolute top-1.5 left-1.5 w-3 h-3 border-t-2 border-l-2 border-primary rounded-tl-sm"></span><span class="absolute top-1.5 right-1.5 w-3 h-3 border-t-2 border-r-2 border-primary rounded-tr-sm"></span><span class="absolute bottom-1.5 left-1.5 w-3 h-3 border-b-2 border-l-2 border-primary rounded-bl-sm"></span><span class="absolute bottom-1.5 right-1.5 w-3 h-3 border-b-2 border-r-2 border-primary rounded-br-sm"></span><span class="material-symbols-outlined text-[36px] animate-pulse text-white">face</span><span class="absolute -bottom-1 -right-1 w-5 h-5 bg-primary text-white rounded-full flex items-center justify-center text-[10px] font-bold shadow">✓</span></div><span class="font-label-md text-[14px] font-bold text-on-surface">Hold Near Reader / Confirm with Face ID</span><span class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Double Click Side Button or Tap to Authorize</span><!-- Subtle side button indicator prompt --><div class="mt-2 flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-sm text-[11px] shadow-sm"><span class="material-symbols-outlined text-[14px] text-tertiary">arrow_forward</span><span>Confirm with Side Button</span></div></div><!-- Processing State (Hidden initially) --><div class="hidden flex-col items-center text-center py-2" id="applePayProcessing"><div class="relative w-14 h-14 flex items-center justify-center mb-2"><div class="w-14 h-14 rounded-full border-4 border-primary/20 border-t-primary animate-spin"></div><span class="material-symbols-outlined text-primary text-[24px] absolute animate-pulse">€10.00</span></div><span class="font-label-md text-[14px] font-bold text-on-surface">Processing Payment...</span><span class="font-body-sm text-[11px] text-on-surface-variant mt-0.5">Authorizing Bank of Cyprus Secure Token</span></div><!-- Success Authorized State (Hidden initially) --><div class="hidden flex-col items-center text-center py-1" id="applePaySuccess"><div class="w-14 h-14 rounded-full bg-primary text-white flex items-center justify-center mb-1.5 shadow-lg animate-bounce"><span class="material-symbols-outlined text-[32px]">done</span></div><span class="font-headline-sm text-[16px] font-extrabold text-primary">Done</span><span class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">€10.00 Approved • Generating Pickup Pass...</span></div><!-- Interactive Simulation Button --><button class="mt-3 w-full py-2.5 px-4 rounded-full bg-primary hover:bg-surface-tint text-on-primary font-label-md text-label-md shadow flex items-center justify-center gap-1.5 active:scale-95 transition-all" onclick="simulateApplePaySuccess()" type="button"><span class="material-symbols-outlined text-[18px]">fingerprint</span><span>Simulate Face ID Success &amp; Authorize</span></button></div></div><!-- Bottom Apple Pay Safe Footer --><div class="px-margin py-2.5 pb-safe border-t border-surface-container bg-surface-container-low flex items-center justify-center text-center shrink-0"><p class="font-label-sm text-[10px] text-outline flex items-center gap-1"><span class="material-symbols-outlined text-[13px]">security</span>Protected by Apple Pay Device Account Number &amp; Face ID</p></div></div>
+</div>
+<!-- Apple Pay Controller Script -->
+<script>
+  function openApplePaySheet() {
+    const overlay = document.getElementById('applePayOverlay');
+    const sheet = document.getElementById('applePaySheet');
+    const initialView = document.getElementById('applePayBiometricInitial');
+    const processingView = document.getElementById('applePayProcessing');
+    const successView = document.getElementById('applePaySuccess');
+
+    if (initialView) initialView.classList.remove('hidden');
+    if (processingView) processingView.classList.add('hidden');
+    if (successView) successView.classList.add('hidden');
+
+    overlay.classList.remove('hidden');
+    overlay.classList.add('flex');
+    setTimeout(() => {
+      sheet.classList.remove('translate-y-full');
+      sheet.classList.add('translate-y-0');
+    }, 10);
+  }
+
+  function closeApplePaySheet() {
+    const overlay = document.getElementById('applePayOverlay');
+    const sheet = document.getElementById('applePaySheet');
+    sheet.classList.remove('translate-y-0');
+    sheet.classList.add('translate-y-full');
+    setTimeout(() => {
+      overlay.classList.remove('flex');
+      overlay.classList.add('hidden');
+    }, 280);
+  }
+
+  function handleApplePayOverlayClick(e) {
+    if (e.target.id === 'applePayOverlay') {
+      closeApplePaySheet();
+    }
+  }
+
+  function simulateApplePaySuccess() {
+    const initialView = document.getElementById('applePayBiometricInitial');
+    const processingView = document.getElementById('applePayProcessing');
+    const successView = document.getElementById('applePaySuccess');
+
+    initialView.classList.add('hidden');
+    processingView.classList.remove('hidden');
+    processingView.classList.add('flex');
+
+    // Realistic multi-stage verification
+    setTimeout(() => {
+      processingView.classList.remove('flex');
+      processingView.classList.add('hidden');
+      successView.classList.remove('hidden');
+      successView.classList.add('flex');
+
+      // Vibrate if supported
+      if (window.navigator && window.navigator.vibrate) {
+        window.navigator.vibrate([40, 60, 40]);
+      }
+
+      // Automatically transition to Pickup Pass screen after success animation
+      setTimeout(() => {
+        closeApplePaySheet();
+        showView('pass');
+      }, 1000);
+    }, 1200);
+  }
+</script>
+
+</body></html>

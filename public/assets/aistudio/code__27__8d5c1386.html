@@ -1,0 +1,375 @@
+<!DOCTYPE html><html class="h-full" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><title>CheapBytes Admin</title><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{width:100%;margin:0;padding:0;min-height:100%;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-error": "#ffffff", "on-secondary-fixed-variant": "#783200", "primary": "#426650", "tertiary-fixed": "#ffdbcb", "surface-container-highest": "#e6e2db", "on-tertiary-fixed-variant": "#713714", "on-tertiary": "#ffffff", "tertiary-container": "#dd8e65", "surface-container-low": "#f7f3ec", "on-secondary-container": "#632800", "surface-variant": "#e6e2db", "primary-container": "#84aa91", "tertiary-fixed-dim": "#ffb691", "outline": "#727973", "on-secondary-fixed": "#331100", "on-primary": "#ffffff", "surface-container": "#f2ede7", "secondary-fixed-dim": "#ffb690", "surface-container-high": "#ece8e1", "on-secondary": "#ffffff", "secondary": "#9d4400", "on-background": "#1c1c18", "on-primary-container": "#1b3f2b", "background": "#fdf9f2", "inverse-on-surface": "#f5f0e9", "surface-dim": "#ded9d3", "on-surface-variant": "#414843", "primary-fixed-dim": "#a8d0b5", "primary-fixed": "#c4ecd0", "on-primary-fixed": "#002111", "on-tertiary-container": "#5e2806", "surface-container-lowest": "#ffffff", "error-container": "#ffdad6", "on-primary-fixed-variant": "#2b4e3a", "inverse-primary": "#a8d0b5", "on-tertiary-fixed": "#341100", "surface-bright": "#fdf9f2", "secondary-container": "#fe8032", "inverse-surface": "#32302c", "surface-tint": "#426650", "on-error-container": "#93000a", "error": "#ba1a1a", "tertiary": "#8e4d2a", "secondary-fixed": "#ffdbca", "outline-variant": "#c1c8c1", "on-surface": "#1c1c18", "surface": "#fdf9f2" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-lg": "1.5rem", "gutter-sm": "0.75rem", "gutter": "1rem", "margin": "1rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "margin-lg": "1.5rem", "space-md": "1rem", "space-xl": "2rem" }, "fontFamily": { "headline-xl-mobile": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"] }, "fontSize": { "headline-xl-mobile": ["28px", { "lineHeight": "34px", "fontWeight": "800" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "700" }], "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "700" }], "headline-xl": ["36px", { "lineHeight": "44px", "fontWeight": "800" }], "label-sm": ["10px", { "lineHeight": "14px", "fontWeight": "800" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "headline-lg": ["28px", { "lineHeight": "36px", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "18px", "fontWeight": "700" }], "headline-lg-mobile": ["22px", { "lineHeight": "28px", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface min-h-full flex flex-col antialiased"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(100,70,30,0.06)]"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><div class="flex-shrink-0 relative"><span class="flex items-center justify-center w-9 h-9 rounded-full bg-primary/10 text-primary"><span class="material-symbols-outlined text-[20px]">eco</span></span></div><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-on-surface truncate tracking-tight">CheapBytes Admin</span><span class="hidden sm:inline-flex text-on-surface-variant font-label-sm text-label-sm">•</span><span class="hidden sm:inline-flex font-label-md text-label-md text-primary font-bold truncate">Discounts</span></div><div class="flex items-center gap-space-xs"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span><span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider">Cyprus Live</span><span class="text-outline font-label-sm text-label-sm">•</span><span class="font-label-sm text-label-sm text-secondary font-bold">25% Commission</span></div></div></div><div class="flex items-center gap-space-xs flex-shrink-0"><button aria-label="Notifications" class="relative w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[24px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-secondary ring-2 ring-surface"></span></button><div class="flex items-center pl-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_2px_6px_rgba(100,70,30,0.12)]" src="https://lh3.googleusercontent.com/aida/ALJJyrBFM-VdYTgNZd_76BzP0ZwH8qd5PefPkvyGFrJdHcBY6_BDp5kGtHS_Z7ukdBH5M6BIBOK401vJsWh9QiuArQC32h6jbHYoiuGfetiUGX-Gq7zPthD-_WQacjbaOnyz57VqMVKTg5yqVOPaMeSOozclUgEB8pM2lkMTQ3TCPeIKojXGqxesr1wHDArBQ8qp_NFh4BO9upMdPyYq2v_cJKYEGMSStSuWtviPHTsyR3IBNnd0qj0-3flH6Q"></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-24 bg-surface px-margin"><div class="flex flex-col w-full gap-space-md">
+<!-- Policy Governance Banner -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-low p-space-md shadow-sm">
+<div class="absolute -right-6 -bottom-6 w-28 h-28 opacity-10 pointer-events-none text-primary">
+<svg fill="currentColor" viewBox="0 0 100 100">
+<path d="M50 0 C70 25 90 45 100 80 C70 85 45 75 25 50 C15 35 25 15 50 0 Z"></path>
+<path d="M30 40 C45 60 55 75 60 100 C35 95 20 80 10 60 C5 45 15 35 30 40 Z"></path>
+</svg>
+</div>
+<div class="flex items-start gap-space-sm relative z-10">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 text-primary">
+<span class="material-symbols-outlined text-[22px]">gavel</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-headline-sm text-headline-sm text-on-surface">Surplus Discount Governance</span>
+<span class="px-2 py-0.5 rounded-full bg-primary-container/30 text-on-primary-container font-label-sm text-label-sm uppercase tracking-wide">Charter 2025</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 leading-relaxed">
+          The CheapBytes charter mandates a minimum <span class="font-bold text-secondary">50% discount</span> on all surplus listings across Cyprus to guarantee tangible household savings and accelerate national zero-landfill goals.
+        </p>
+</div>
+</div>
+<!-- Active City Scope Pills -->
+<div class="flex items-center gap-space-xs mt-space-sm pt-space-xs overflow-x-auto no-scrollbar">
+<span class="px-2.5 py-1 rounded-full bg-primary text-on-primary font-label-sm text-label-sm flex items-center gap-1 flex-shrink-0">
+<span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
+        All Cyprus (Active)
+      </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm flex-shrink-0">Nicosia (Lefkosia)</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm flex-shrink-0">Limassol (Lemesos)</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm flex-shrink-0">Larnaca</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm flex-shrink-0">Paphos</span>
+</div>
+</div>
+<!-- Realtime Impact Metrics Micro-Grid -->
+<div class="grid grid-cols-2 gap-gutter-sm">
+<div class="bg-surface-container-lowest rounded-xl p-space-sm flex items-center gap-space-xs shadow-sm">
+<div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-[18px]">storefront</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-on-surface leading-tight" id="total-stores-counter">46</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Active Stores Syncing</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-sm flex items-center gap-space-xs shadow-sm">
+<div class="w-8 h-8 rounded-full bg-secondary/10 flex items-center justify-center text-secondary flex-shrink-0">
+<span class="material-symbols-outlined text-[18px]">price_check</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-on-surface leading-tight">66.3%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Island-Wide Avg OFF</span>
+</div>
+</div>
+</div>
+<!-- Category Discount Controls Section Header -->
+<div class="flex items-center justify-between pt-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[20px] text-tertiary">tune</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface tracking-tight">Category Discount Rules</h2>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-bold">Auto-Cascade Enabled</span>
+</div>
+<!-- Card 1: Bakery & Daily Fresh Bakes -->
+<div class="rounded-xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-space-xs">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-xl bg-secondary/15 flex items-center justify-center text-secondary flex-shrink-0">
+<span class="material-symbols-outlined text-[24px]">bakery_dining</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface truncate">Bakery &amp; Daily Fresh Bakes</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Range: 60% – 80% • 24 active stores</span>
+</div>
+</div>
+<div class="flex items-center justify-center px-3 py-1 rounded-full bg-secondary text-on-secondary font-headline-sm text-headline-sm" id="bakery-display">
+        -70%
+      </div>
+</div>
+<!-- Stepper & Visual Slider -->
+<div class="flex flex-col gap-space-xs mt-1">
+<div class="flex items-center justify-between">
+<button class="w-9 h-9 rounded-full bg-surface-container hover:bg-surface-container-high active:scale-95 text-on-surface flex items-center justify-center transition-all" onclick="adjustDiscount('bakery', -1, 60, 80)" type="button">
+<span class="material-symbols-outlined text-[20px]">remove</span>
+</button>
+<div class="flex-1 mx-space-sm">
+<input class="w-full accent-secondary h-2 bg-surface-container-high rounded-full cursor-pointer" id="bakery-range" max="80" min="60" oninput="updateRange('bakery', this.value)" step="1" type="range" value="70">
+<div class="flex justify-between font-label-sm text-label-sm text-outline mt-1 px-1">
+<span>60% (Slower clearance)</span>
+<span>80% (Rapid)</span>
+</div>
+</div>
+<button class="w-9 h-9 rounded-full bg-surface-container hover:bg-surface-container-high active:scale-95 text-on-surface flex items-center justify-center transition-all" onclick="adjustDiscount('bakery', 1, 60, 80)" type="button">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+</div>
+<!-- District Sub-policy switch -->
+<div class="mt-space-xs p-space-sm rounded-lg bg-surface-container-low flex items-center justify-between gap-space-sm">
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface">Strict Urban Floor (Nicosia &amp; Limassol)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Prevent merchants dipping below 65% OFF</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer flex-shrink-0">
+<input checked="" class="sr-only peer" id="toggle-urban-bakery" type="checkbox">
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</div>
+<!-- Card 2: Prepared Deli & Tavern Meals -->
+<div class="rounded-xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-space-xs">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-xl bg-tertiary/15 flex items-center justify-center text-tertiary flex-shrink-0">
+<span class="material-symbols-outlined text-[24px]">soup_kitchen</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface truncate">Prepared Deli &amp; Tavern Meals</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Range: 50% – 75% • 14 active stores</span>
+</div>
+</div>
+<div class="flex items-center justify-center px-3 py-1 rounded-full bg-secondary text-on-secondary font-headline-sm text-headline-sm" id="deli-display">
+        -65%
+      </div>
+</div>
+<div class="flex items-center justify-between mt-1">
+<button class="w-9 h-9 rounded-full bg-surface-container hover:bg-surface-container-high active:scale-95 text-on-surface flex items-center justify-center transition-all" onclick="adjustDiscount('deli', -1, 50, 75)" type="button">
+<span class="material-symbols-outlined text-[20px]">remove</span>
+</button>
+<div class="flex-1 mx-space-sm">
+<input class="w-full accent-secondary h-2 bg-surface-container-high rounded-full cursor-pointer" id="deli-range" max="75" min="50" oninput="updateRange('deli', this.value)" step="1" type="range" value="65">
+<div class="flex justify-between font-label-sm text-label-sm text-outline mt-1 px-1">
+<span>Charter Min 50%</span>
+<span>Clearance 75%</span>
+</div>
+</div>
+<button class="w-9 h-9 rounded-full bg-surface-container hover:bg-surface-container-high active:scale-95 text-on-surface flex items-center justify-center transition-all" onclick="adjustDiscount('deli', 1, 50, 75)" type="button">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+</div>
+</div>
+<!-- Card 3: Artisan Cheeses & Meze Items -->
+<div class="rounded-xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-start justify-between gap-space-xs">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-xl bg-primary/15 flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-[24px]">lunch_dining</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface truncate">Artisan Cheeses &amp; Meze Items</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Range: 50% – 65% • 8 active stores</span>
+</div>
+</div>
+<div class="flex items-center justify-center px-3 py-1 rounded-full bg-secondary text-on-secondary font-headline-sm text-headline-sm" id="cheese-display">
+        -55%
+      </div>
+</div>
+<div class="flex items-center justify-between mt-1">
+<button class="w-9 h-9 rounded-full bg-surface-container hover:bg-surface-container-high active:scale-95 text-on-surface flex items-center justify-center transition-all" onclick="adjustDiscount('cheese', -1, 50, 65)" type="button">
+<span class="material-symbols-outlined text-[20px]">remove</span>
+</button>
+<div class="flex-1 mx-space-sm">
+<input class="w-full accent-secondary h-2 bg-surface-container-high rounded-full cursor-pointer" id="cheese-range" max="65" min="50" oninput="updateRange('cheese', this.value)" step="1" type="range" value="55">
+<div class="flex justify-between font-label-sm text-label-sm text-outline mt-1 px-1">
+<span>Charter Min 50%</span>
+<span>Max Cap 65%</span>
+</div>
+</div>
+<button class="w-9 h-9 rounded-full bg-surface-container hover:bg-surface-container-high active:scale-95 text-on-surface flex items-center justify-center transition-all" onclick="adjustDiscount('cheese', 1, 50, 65)" type="button">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+</div>
+</div>
+<!-- Card 4: Late Night "Flash Rescue" (Urgency Mode) -->
+<div class="rounded-xl bg-surface-container-low p-space-md shadow-sm flex flex-col gap-space-sm relative overflow-hidden">
+<div class="flex items-start justify-between gap-space-xs">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-xl bg-secondary-container/20 flex items-center justify-center text-secondary flex-shrink-0 animate-pulse">
+<span class="material-symbols-outlined text-[24px]">electric_bolt</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-lg text-label-lg text-on-surface truncate">Late Night "Flash Rescue"</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">Post 20:30</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Triggers 60m before merchant close</span>
+</div>
+</div>
+<div class="flex items-center justify-center px-3 py-1 rounded-full bg-secondary text-on-secondary font-headline-sm text-headline-sm" id="flash-display">
+        -75%
+      </div>
+</div>
+<div class="flex items-center justify-between mt-1">
+<button class="w-9 h-9 rounded-full bg-surface-container hover:bg-surface-container-high active:scale-95 text-on-surface flex items-center justify-center transition-all" onclick="adjustDiscount('flash', -1, 70, 85)" type="button">
+<span class="material-symbols-outlined text-[20px]">remove</span>
+</button>
+<div class="flex-1 mx-space-sm">
+<input class="w-full accent-secondary h-2 bg-surface-container-high rounded-full cursor-pointer" id="flash-range" max="85" min="70" oninput="updateRange('flash', this.value)" step="1" type="range" value="75">
+<div class="flex justify-between font-label-sm text-label-sm text-outline mt-1 px-1">
+<span>70%</span>
+<span>85% (Zero Leftover Target)</span>
+</div>
+</div>
+<button class="w-9 h-9 rounded-full bg-surface-container hover:bg-surface-container-high active:scale-95 text-on-surface flex items-center justify-center transition-all" onclick="adjustDiscount('flash', 1, 70, 85)" type="button">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+</div>
+<div class="p-space-xs rounded-lg bg-surface-container-lowest/80 flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-tertiary">schedule</span>
+<span class="font-body-sm text-body-sm text-on-surface">Auto-promotes to Cyprus mobile push notifications at 20:30 EET.</span>
+</div>
+</div>
+<!-- Commission Model & Pricing Rule Engine -->
+<div class="flex items-center gap-space-xs pt-space-xs">
+<span class="material-symbols-outlined text-[20px] text-primary">euro</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface tracking-tight">Commission &amp; Monetization</h2>
+</div>
+<div class="rounded-xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col gap-space-md">
+<!-- Commission Slider Card -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Base Platform Take Rate</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Default Cyprus Partner Agreement</span>
+</div>
+<div class="px-3 py-1 rounded-full bg-primary text-on-primary font-headline-sm text-headline-sm" id="commission-display">
+          25.0%
+        </div>
+</div>
+<div class="flex items-center gap-space-sm pt-2">
+<span class="font-label-sm text-label-sm text-outline">15%</span>
+<input class="w-full accent-primary h-2 bg-surface-container-high rounded-full cursor-pointer" id="commission-range" max="35.0" min="15.0" oninput="updateCommission(this.value)" step="0.5" type="range" value="25.0">
+<span class="font-label-sm text-label-sm text-outline">35%</span>
+</div>
+</div>
+<!-- IBAN Cash-on-Collection Reconciliation Module -->
+<div class="p-space-sm rounded-xl bg-surface-container-low flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-on-surface">
+<span class="material-symbols-outlined text-[20px] text-primary">account_balance</span>
+<span class="font-label-md text-label-md font-bold">Cash-on-Collection Reconciliation</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+        Auto-debit merchant linked Cyprus IBAN on the <span class="font-bold text-on-surface">1st &amp; 15th of each month</span> for cash payments collected at the counter.
+      </p>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-primary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+          SEPA B2B Direct Debit Protocol
+        </span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm">Active</span>
+</div>
+</div>
+<!-- Eco Fee Line Item -->
+
+</div>
+<!-- Operational Guardrails -->
+<div class="flex items-center gap-space-xs pt-space-xs">
+<span class="material-symbols-outlined text-[20px] text-secondary">shield</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface tracking-tight">Stock &amp; Spill Protection</h2>
+</div>
+<div class="rounded-xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-full bg-secondary-container/20 flex items-center justify-center text-secondary flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[22px]">inventory_2</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface">Zero-Stock Instant Delist</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">
+            Immediately locks and hides bags when merchant stock reaches zero to avoid customer walk-in disappointment.
+          </span>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer flex-shrink-0">
+<input checked="" class="sr-only peer" id="toggle-zero-stock" type="checkbox">
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+<!-- Notification state pill -->
+<div class="p-space-xs rounded-lg bg-surface-container-low flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+        SMS Fallback trigger enabled for store manager
+      </span>
+<span class="text-primary font-bold">0s latency</span>
+</div>
+</div>
+<!-- Toast Notification (Interactive Feedback) -->
+<div class="hidden transition-all duration-300 rounded-xl bg-primary text-on-primary p-space-sm shadow-md flex items-center gap-space-sm" id="save-toast">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+<span class="font-label-md text-label-md flex-1">Policies propagated to 46 live merchant listings across Cyprus!</span>
+</div>
+<!-- Action CTA Area -->
+<div class="flex flex-col gap-space-xs pt-space-xs pb-space-sm">
+<button class="w-full h-13 py-3.5 rounded-full bg-secondary hover:bg-on-secondary-container active:scale-[0.98] text-on-secondary font-label-lg text-label-lg shadow-md flex items-center justify-center gap-space-xs transition-all" onclick="publishPolicies()" type="button">
+<span class="material-symbols-outlined text-[20px]">cloud_sync</span>
+<span>Publish Global Policy Updates</span>
+</button>
+<button class="w-full py-2.5 rounded-full text-tertiary hover:bg-surface-container active:scale-[0.98] font-label-md text-label-md transition-all flex items-center justify-center gap-1" onclick="resetDefaults()" type="button">
+<span class="material-symbols-outlined text-[16px]">restart_alt</span>
+<span>Reset to Cyprus Default Surplus Guidelines</span>
+</button>
+</div>
+</div>
+<script>
+  function updateRange(category, val) {
+    const display = document.getElementById(category + '-display');
+    if (display) {
+      display.textContent = '-' + val + '%';
+    }
+  }
+
+  function adjustDiscount(category, delta, min, max) {
+    const input = document.getElementById(category + '-range');
+    if (!input) return;
+    let current = parseInt(input.value, 10);
+    let next = current + delta;
+    if (next >= min && next <= max) {
+      input.value = next;
+      updateRange(category, next);
+    }
+  }
+
+  function updateCommission(val) {
+    const display = document.getElementById('commission-display');
+    if (display) {
+      display.textContent = parseFloat(val).toFixed(1) + '%';
+    }
+  }
+
+  function publishPolicies() {
+    const toast = document.getElementById('save-toast');
+    if (toast) {
+      toast.classList.remove('hidden');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 3500);
+    }
+  }
+
+  function resetDefaults() {
+    // Reset inputs to default values
+    const defaults = {
+      'bakery': 70,
+      'deli': 65,
+      'cheese': 55,
+      'flash': 75
+    };
+    Object.keys(defaults).forEach(key => {
+      const input = document.getElementById(key + '-range');
+      if (input) {
+        input.value = defaults[key];
+        updateRange(key, defaults[key]);
+      }
+    });
+
+    const commInput = document.getElementById('commission-range');
+    if (commInput) {
+      commInput.value = 25.0;
+      updateCommission(25.0);
+    }
+
+    const urbanToggle = document.getElementById('toggle-urban-bakery');
+    if (urbanToggle) urbanToggle.checked = true;
+
+    const zeroStockToggle = document.getElementById('toggle-zero-stock');
+    if (zeroStockToggle) zeroStockToggle.checked = true;
+
+    publishPolicies();
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-4px_20px_rgba(100,70,30,0.08)]" data-active-classes="text-primary font-bold [&amp;&gt;div]:bg-primary-container/25 [&amp;&gt;div&gt;span]:font-bold [&amp;&gt;span]:text-primary"><div class="h-20 px-space-xs flex items-center justify-around"><a class="flex flex-col items-center justify-center w-16 h-14 rounded-xl text-on-surface-variant hover:text-on-surface transition-all gap-space-xs" data-path="overview" href="#"><div class="flex items-center justify-center w-10 h-7 rounded-full transition-colors"><span class="material-symbols-outlined text-[22px]">analytics</span></div><span class="font-label-sm text-label-sm tracking-tight text-center truncate w-full">Overview</span></a><a class="flex flex-col items-center justify-center w-16 h-14 rounded-xl text-on-surface-variant hover:text-on-surface transition-all gap-space-xs" data-path="merchants" href="#"><div class="flex items-center justify-center w-10 h-7 rounded-full transition-colors"><span class="material-symbols-outlined text-[22px]">store</span></div><span class="font-label-sm text-label-sm tracking-tight text-center truncate w-full">Merchants</span></a><a class="flex flex-col items-center justify-center w-16 h-14 rounded-xl text-on-surface-variant hover:text-on-surface transition-all gap-space-xs" data-path="products-&amp;-bags" href="#"><div class="flex items-center justify-center w-10 h-7 rounded-full transition-colors"><span class="material-symbols-outlined text-[22px]">shopping_bag</span></div><span class="font-label-sm text-label-sm tracking-tight text-center truncate w-full">Bags</span></a><a aria-current="page" class="flex flex-col items-center justify-center w-16 h-14 rounded-xl transition-all gap-space-xs text-primary font-bold [&amp;&gt;div]:bg-primary-container/25 [&amp;&gt;div&gt;span]:font-bold [&amp;&gt;span]:text-primary" data-path="discounts" href="#"><div class="flex items-center justify-center w-10 h-7 rounded-full transition-colors"><span class="material-symbols-outlined text-[22px]">percent</span></div><span class="font-label-sm text-label-sm tracking-tight text-center truncate w-full">Discounts</span></a><a class="flex flex-col items-center justify-center w-16 h-14 rounded-xl text-on-surface-variant hover:text-on-surface transition-all gap-space-xs" data-path="finance-&amp;-reports" href="#"><div class="flex items-center justify-center w-10 h-7 rounded-full transition-colors"><span class="material-symbols-outlined text-[22px]">account_balance_wallet</span></div><span class="font-label-sm text-label-sm tracking-tight text-center truncate w-full">Finance</span></a></div></nav>
+
+</body></html>

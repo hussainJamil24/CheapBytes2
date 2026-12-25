@@ -1,0 +1,8 @@
+{
+  "name": "CheapBytes Cyprus",
+  "description": "Surplus food rescue marketplace connecting Cypriot bakeries, taverns, and cafes with rescuers across Nicosia, Limassol, Larnaca, and Paphos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,349 @@
+<!DOCTYPE html><html class="h-full" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><title>CheapBytes Admin</title><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{width:100%;margin:0;padding:0;min-height:100%;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-error": "#ffffff", "on-secondary-fixed-variant": "#783200", "primary": "#426650", "tertiary-fixed": "#ffdbcb", "surface-container-highest": "#e6e2db", "on-tertiary-fixed-variant": "#713714", "on-tertiary": "#ffffff", "tertiary-container": "#dd8e65", "surface-container-low": "#f7f3ec", "on-secondary-container": "#632800", "surface-variant": "#e6e2db", "primary-container": "#84aa91", "tertiary-fixed-dim": "#ffb691", "outline": "#727973", "on-secondary-fixed": "#331100", "on-primary": "#ffffff", "surface-container": "#f2ede7", "secondary-fixed-dim": "#ffb690", "surface-container-high": "#ece8e1", "on-secondary": "#ffffff", "secondary": "#9d4400", "on-background": "#1c1c18", "on-primary-container": "#1b3f2b", "background": "#fdf9f2", "inverse-on-surface": "#f5f0e9", "surface-dim": "#ded9d3", "on-surface-variant": "#414843", "primary-fixed-dim": "#a8d0b5", "primary-fixed": "#c4ecd0", "on-primary-fixed": "#002111", "on-tertiary-container": "#5e2806", "surface-container-lowest": "#ffffff", "error-container": "#ffdad6", "on-primary-fixed-variant": "#2b4e3a", "inverse-primary": "#a8d0b5", "on-tertiary-fixed": "#341100", "surface-bright": "#fdf9f2", "secondary-container": "#fe8032", "inverse-surface": "#32302c", "surface-tint": "#426650", "on-error-container": "#93000a", "error": "#ba1a1a", "tertiary": "#8e4d2a", "secondary-fixed": "#ffdbca", "outline-variant": "#c1c8c1", "on-surface": "#1c1c18", "surface": "#fdf9f2" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-lg": "1.5rem", "gutter-sm": "0.75rem", "gutter": "1rem", "margin": "1rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "margin-lg": "1.5rem", "space-md": "1rem", "space-xl": "2rem" }, "fontFamily": { "headline-xl-mobile": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"] }, "fontSize": { "headline-xl-mobile": ["28px", { "lineHeight": "34px", "fontWeight": "800" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "700" }], "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "700" }], "headline-xl": ["36px", { "lineHeight": "44px", "fontWeight": "800" }], "label-sm": ["10px", { "lineHeight": "14px", "fontWeight": "800" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "headline-lg": ["28px", { "lineHeight": "36px", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "18px", "fontWeight": "700" }], "headline-lg-mobile": ["22px", { "lineHeight": "28px", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface min-h-full flex flex-col antialiased"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(100,70,30,0.06)]"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><div class="flex-shrink-0 relative"><span class="flex items-center justify-center w-9 h-9 rounded-full bg-primary/10 text-primary"><span class="material-symbols-outlined text-[20px]">eco</span></span></div><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-on-surface truncate tracking-tight">CheapBytes Admin</span><span class="hidden sm:inline-flex text-on-surface-variant font-label-sm text-label-sm">•</span><span class="hidden sm:inline-flex font-label-md text-label-md text-primary font-bold truncate">Overview</span></div><div class="flex items-center gap-space-xs"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span><span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider">Cyprus Live</span><span class="text-outline font-label-sm text-label-sm">•</span><span class="font-label-sm text-label-sm text-secondary font-bold">25% Commission</span></div></div></div><div class="flex items-center gap-space-xs flex-shrink-0"><button aria-label="Notifications" class="relative w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[24px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-secondary ring-2 ring-surface"></span></button><div class="flex items-center pl-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_2px_6px_rgba(100,70,30,0.12)]" src="https://lh3.googleusercontent.com/aida/ALJJyrBFM-VdYTgNZd_76BzP0ZwH8qd5PefPkvyGFrJdHcBY6_BDp5kGtHS_Z7ukdBH5M6BIBOK401vJsWh9QiuArQC32h6jbHYoiuGfetiUGX-Gq7zPthD-_WQacjbaOnyz57VqMVKTg5yqVOPaMeSOozclUgEB8pM2lkMTQ3TCPeIKojXGqxesr1wHDArBQ8qp_NFh4BO9upMdPyYq2v_cJKYEGMSStSuWtviPHTsyR3IBNnd0qj0-3flH6Q"></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-24 bg-surface px-margin"><div class="flex flex-col w-full pb-8 space-y-space-md">
+<!-- Executive Platform Ticker -->
+<div class="w-full bg-surface-container-high rounded-xl p-space-sm shadow-sm flex items-center justify-between overflow-hidden">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="w-2 h-2 rounded-full bg-primary animate-ping flex-shrink-0"></span>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-sm text-label-sm truncate">
+<span class="font-bold text-on-surface">4 Cyprus Hubs Active</span>
+<span>•</span>
+<span>1,420 Shoppers</span>
+<span>•</span>
+<span>42 Bakeries</span>
+</div>
+</div>
+<span class="inline-flex items-center text-primary font-label-sm text-label-sm font-bold bg-primary-fixed/50 px-2 py-0.5 rounded-full flex-shrink-0">
+<span class="material-symbols-outlined text-[14px] mr-0.5">verified</span> 99.8% Uptime
+    </span>
+</div>
+<!-- Financial Summary Hero Card -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-space-md shadow-sm relative overflow-hidden">
+<div class="absolute -right-6 -bottom-6 w-32 h-32 rounded-full bg-primary/5 pointer-events-none"></div>
+<div class="flex items-start justify-between mb-space-sm">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider font-bold">CYPRUS GMV (OCTOBER)</span>
+<div class="flex items-baseline gap-space-xs mt-0.5">
+<span class="font-headline-xl-mobile text-headline-xl-mobile text-on-surface tracking-tight">€24,850.00</span>
+<span class="inline-flex items-center font-label-md text-label-md text-primary font-bold bg-primary-fixed/40 px-1.5 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[14px]">trending_up</span> +22.4%
+          </span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">euro</span>
+</div>
+</div>
+<!-- 25% Platform Commission Highlight Strip -->
+<div class="bg-surface-container rounded-xl p-space-sm flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-xs">
+<div class="w-7 h-7 rounded-lg bg-secondary text-on-secondary flex items-center justify-center font-bold text-label-sm">
+          25%
+        </div>
+<div>
+<div class="font-label-sm text-label-sm text-on-surface-variant font-bold leading-none">CheapBytes Net Cut</div>
+<div class="font-headline-sm text-headline-sm text-secondary font-extrabold mt-0.5">€6,212.50</div>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant block font-bold">Auto-withheld</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">0 Disputes</span>
+</div>
+</div>
+<!-- Breakdown Grid -->
+<div class="grid gap-space-sm pt-space-xs">
+<div class="bg-surface-container-low rounded-xl p-space-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary">storefront</span> Baker Payout Pool
+        </span>
+<span class="font-headline-sm text-headline-sm text-on-surface block mt-1">€18,637.50</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">75% Net to shops</span>
+</div>
+
+</div>
+</div>
+<!-- Urgent Admin Action Center -->
+<div class="flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between px-space-xs">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Urgent Queue</h2>
+<span class="font-label-sm text-label-sm text-error font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span> 2 Actions Required
+      </span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-sm shadow-sm space-y-space-xs">
+<!-- KYC Card -->
+<div class="bg-surface-container-low rounded-lg p-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">badge</span>
+</div>
+<div class="min-w-0">
+<div class="font-label-lg text-label-lg text-on-surface truncate">2 Partner KYC Documents</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate">Woodman Bakery (Limassol), Melirryton (Nicosia)</div>
+</div>
+</div>
+<button class="bg-surface-container-highest text-on-surface hover:bg-surface-dim font-label-sm text-label-sm font-bold px-3 py-1.5 rounded-full flex-shrink-0 transition-colors">
+          Verify
+        </button>
+</div>
+<!-- Payout Run Card -->
+<div class="bg-surface-container-low rounded-lg p-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">payments</span>
+</div>
+<div class="min-w-0">
+<div class="font-label-lg text-label-lg text-on-surface truncate">Bi-Weekly Payout Batch #44</div>
+<div class="font-body-sm text-body-sm text-secondary font-bold">€4,120.00 ready • Due tomorrow</div>
+</div>
+</div>
+<button class="bg-secondary text-on-secondary hover:bg-on-secondary-fixed-variant font-label-sm text-label-sm font-bold px-3 py-1.5 rounded-full flex-shrink-0 transition-colors shadow-sm">
+          Approve
+        </button>
+</div>
+</div>
+</div>
+<!-- Environmental Rescue Impact Metrics -->
+<div class="bg-primary text-on-primary rounded-xl p-space-md shadow-sm relative overflow-hidden">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[22px] text-primary-fixed">forest</span>
+<span class="font-headline-sm text-headline-sm tracking-tight text-on-primary">Cyprus Impact Metric</span>
+</div>
+<span class="font-label-sm text-label-sm bg-primary-container/30 px-2 py-0.5 rounded-full font-bold text-on-primary">
+        Live Island Total
+      </span>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="bg-on-primary-container/20 rounded-lg p-space-sm backdrop-blur-sm">
+<div class="flex items-center gap-1 text-primary-fixed font-label-sm text-label-sm font-bold mb-0.5">
+<span class="material-symbols-outlined text-[16px]">bakery_dining</span> Surplus Rescued
+        </div>
+<div class="font-headline-lg-mobile text-headline-lg-mobile font-extrabold text-on-primary">8,420 <span class="text-label-md font-normal">kg</span></div>
+<div class="font-body-sm text-body-sm text-primary-fixed-dim mt-0.5">Across 42 Cypriot bakeries</div>
+</div>
+<div class="bg-on-primary-container/20 rounded-lg p-space-sm backdrop-blur-sm">
+<div class="flex items-center gap-1 text-primary-fixed font-label-sm text-label-sm font-bold mb-0.5">
+<span class="material-symbols-outlined text-[16px]">cloud_done</span> CO₂e Diverted
+        </div>
+<div class="font-headline-lg-mobile text-headline-lg-mobile font-extrabold text-on-primary">19.8 <span class="text-label-md font-normal">t</span></div>
+<div class="font-body-sm text-body-sm text-primary-fixed-dim mt-0.5">Landfill emissions saved</div>
+</div>
+</div>
+<!-- Micro Impact Progress Visualization -->
+<div class="mt-space-sm">
+<div class="flex justify-between font-label-sm text-label-sm mb-1 text-primary-fixed">
+<span>October Milestone (Target: 10,000 kg)</span>
+<span class="font-bold">84.2%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-on-primary-container/30 overflow-hidden">
+<div class="h-full bg-primary-fixed rounded-full" style="width: 84.2%;"></div>
+</div>
+</div>
+</div>
+<!-- City Hub Breakdown -->
+<div class="flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between px-space-xs">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Regional Breakdown</h2>
+<span class="font-label-sm text-label-sm text-primary font-bold">October GMV</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm space-y-space-sm">
+<!-- Nicosia -->
+<div>
+<div class="flex items-center justify-between font-label-lg text-label-lg mb-1">
+<span class="font-bold text-on-surface flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-primary"></span> Nicosia (Lefkosia)
+          </span>
+<span class="font-bold text-on-surface">€12,400.00</span>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm text-on-surface-variant mb-1.5">
+<span>18 Active Merchant Bakeries</span>
+<span>49.9% share</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 49.9%;"></div>
+</div>
+</div>
+<!-- Limassol -->
+<div>
+<div class="flex items-center justify-between font-label-lg text-label-lg mb-1">
+<span class="font-bold text-on-surface flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Limassol (Lemesos)
+          </span>
+<span class="font-bold text-on-surface">€8,150.00</span>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm text-on-surface-variant mb-1.5">
+<span>14 Active Merchant Bakeries</span>
+<span>32.8% share</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 32.8%;"></div>
+</div>
+</div>
+<!-- Larnaca & Paphos -->
+<div>
+<div class="flex items-center justify-between font-label-lg text-label-lg mb-1">
+<span class="font-bold text-on-surface flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span> Larnaca &amp; Paphos
+          </span>
+<span class="font-bold text-on-surface">€4,300.00</span>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm text-on-surface-variant mb-1.5">
+<span>10 Active Merchant Bakeries</span>
+<span>17.3% share</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-tertiary rounded-full" style="width: 17.3%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Live Platform Velocity Stream -->
+<div class="flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between px-space-xs">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Live Rescue Feed</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold">25% Cut Calculated</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-sm shadow-sm space-y-space-xs">
+<!-- Item 1: Zorbas Ledras -->
+<div class="bg-surface-container-low rounded-lg p-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container-highest flex items-center justify-center text-primary font-bold text-label-md flex-shrink-0">
+            ZL
+          </div>
+<div class="min-w-0">
+<div class="font-label-lg text-label-lg text-on-surface font-bold truncate">Zorbas Bakeries • Ledras</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Surplus Artisan Box • 3 min ago</div>
+</div>
+</div>
+<div class="text-right flex-shrink-0">
+<div class="font-label-lg text-label-lg font-bold text-on-surface">€4.50</div>
+<div class="font-label-sm text-label-sm text-secondary font-bold">+€1.13 cut</div>
+</div>
+</div>
+<!-- Item 2: Paul Cyprus -->
+<div class="bg-surface-container-low rounded-lg p-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container-highest flex items-center justify-center text-tertiary font-bold text-label-md flex-shrink-0">
+            PC
+          </div>
+<div class="min-w-0">
+<div class="font-label-lg text-label-lg text-on-surface font-bold truncate">Paul Cyprus • Makariou</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Viennoiserie Bag • 11 min ago</div>
+</div>
+</div>
+<div class="text-right flex-shrink-0">
+<div class="font-label-lg text-label-lg font-bold text-on-surface">€5.40</div>
+<div class="font-label-sm text-label-sm text-secondary font-bold">+€1.35 cut</div>
+</div>
+</div>
+<!-- Item 3: To Kypriako -->
+<div class="bg-surface-container-low rounded-lg p-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container-highest flex items-center justify-center text-secondary font-bold text-label-md flex-shrink-0">
+            TK
+          </div>
+<div class="min-w-0">
+<div class="font-label-lg text-label-lg text-on-surface font-bold truncate">To Kypriako • Limassol Marina</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Dinner Delight Surplus • 24 min ago</div>
+</div>
+</div>
+<div class="text-right flex-shrink-0">
+<div class="font-label-lg text-label-lg font-bold text-on-surface">€11.00</div>
+<div class="font-label-sm text-label-sm text-secondary font-bold">+€2.75 cut</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Featured Hub Spotlight Photo Grid -->
+<div class="flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between px-space-xs">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Top Partner Highlights</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Cyprus Hubs</span>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="relative rounded-xl overflow-hidden shadow-sm bg-surface-container h-36">
+<img class="w-full h-full object-cover" data-alt="Traditional warm artisan bakery counter in Old Town Nicosia Cyprus with golden halloumi pies, fresh sourdough bread, rustic terracotta tiles, sunny Mediterranean midday illumination." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCt_eEs5imnRq5WMWkn14mK9xZTae1u-c4v5YNj8JRkcxMk2i_dCqFmfmwMS4bNj7RZz2x22M6slgaE72haPjqqvjpGQfw0p0DaHzSG1Ld9vDvV3Jruwni91Zz7ZrG2Cz57jpbaZM4QdSWQCqPLNw1tQPPmendMpkjxwgERJsxwtO8QRIbHso_G6cGF-j5ci_mWSKsdn1aZFfDXxiiJa7SmwC7vmhCWJWykm24xi-M">
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/80 via-transparent to-transparent flex flex-col justify-end p-2.5">
+<span class="font-label-md text-label-md text-surface font-bold">Nicosia Old Town</span>
+<span class="font-body-sm text-body-sm text-primary-fixed">98% Rescue Rate</span>
+</div>
+</div>
+<div class="relative rounded-xl overflow-hidden shadow-sm bg-surface-container h-36">
+<img class="w-full h-full object-cover" data-alt="Bustling seafront pastry and coffee storefront in Limassol Marina Cyprus with outdoor wicker seating, olive trees in terracotta planters, warm sunlight, fresh Mediterranean afternoon ambiance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpQLGVSy6YR0EMJPHhTde868FwO8N2oTkBCmIqRqwpAlbM9gTXnlbixAqic9zU1_R4qEOVqyjoz-ZhwBaxigHUiiB60nkxORQSAyvO576ok9GFNC9cZg1C5X9cYufVAA2VxGo4BVRlejT1glwOMjd3bAYj4I__11g6q2IBpNp8lOkBu3ot_9pKLdmd2pMUZlpe_3EilQ4xtrLm4tENBbdqyXPU5C0crclfUbL3-vU">
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/80 via-transparent to-transparent flex flex-col justify-end p-2.5">
+<span class="font-label-md text-label-md text-surface font-bold">Limassol Marina</span>
+<span class="font-body-sm text-body-sm text-secondary-fixed">Top Volume Hub</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Super Admin Actions -->
+<div class="flex flex-col space-y-space-sm pt-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold uppercase tracking-wider px-space-xs">Super Admin Controls</span>
+<div class="flex flex-col gap-space-xs">
+<!-- Primary Action -->
+<button class="w-full bg-secondary hover:bg-on-secondary-fixed-variant text-on-secondary font-label-lg text-label-lg py-3.5 px-space-md rounded-full shadow-sm flex items-center justify-center gap-space-xs active:scale-[0.98] transition-all" id="payoutBtn">
+<span class="material-symbols-outlined text-[20px]">account_balance_wallet</span>
+<span>Run Merchant Payouts (€18,637.50)</span>
+</button>
+<!-- Secondary Action Group -->
+<div class="grid grid-cols-2 gap-space-xs">
+<button class="bg-surface-container-highest hover:bg-surface-dim text-on-surface font-label-md text-label-md py-3 px-space-sm rounded-full flex items-center justify-center gap-1.5 transition-colors">
+<span class="material-symbols-outlined text-[18px] text-tertiary">tune</span>
+<span>Global Discounts</span>
+</button>
+<button class="bg-surface-container-highest hover:bg-surface-dim text-on-surface font-label-md text-label-md py-3 px-space-sm rounded-full flex items-center justify-center gap-1.5 transition-colors" id="taxReportBtn">
+<span class="material-symbols-outlined text-[18px] text-primary">download</span>
+<span>Cyprus Tax VAT</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Notification Toast Container (Micro-interaction) -->
+<div class="fixed bottom-24 left-4 right-4 bg-inverse-surface text-inverse-on-surface px-4 py-3 rounded-xl shadow-lg flex items-center gap-2 transform translate-y-20 opacity-0 pointer-events-none transition-all duration-300 z-50" id="toast">
+<span class="material-symbols-outlined text-primary-fixed text-[20px]">check_circle</span>
+<span class="font-body-md text-body-md" id="toastMsg">Action confirmed successfully</span>
+</div>
+</div>
+<script>
+  (function() {
+    const toast = document.getElementById('toast');
+    const toastMsg = document.getElementById('toastMsg');
+    const payoutBtn = document.getElementById('payoutBtn');
+    const taxReportBtn = document.getElementById('taxReportBtn');
+
+    function showToast(message) {
+      if (!toast || !toastMsg) return;
+      toastMsg.textContent = message;
+      toast.classList.remove('translate-y-20', 'opacity-0', 'pointer-events-none');
+      toast.classList.add('translate-y-0', 'opacity-100');
+      
+      setTimeout(() => {
+        toast.classList.remove('translate-y-0', 'opacity-100');
+        toast.classList.add('translate-y-20', 'opacity-0', 'pointer-events-none');
+      }, 3000);
+    }
+
+    if (payoutBtn) {
+      payoutBtn.addEventListener('click', function() {
+        showToast('Initiated Cyprus SEPA batch for 42 merchants');
+      });
+    }
+
+    if (taxReportBtn) {
+      taxReportBtn.addEventListener('click', function() {
+        showToast('CY VAT 19% summary exported to CSV');
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-4px_20px_rgba(100,70,30,0.08)]" data-active-classes="text-primary font-bold [&amp;&gt;div]:bg-primary-container/25 [&amp;&gt;div&gt;span]:font-bold [&amp;&gt;span]:text-primary"><div class="h-20 px-space-xs flex items-center justify-around"><a aria-current="page" class="flex flex-col items-center justify-center w-16 h-14 rounded-xl transition-all gap-space-xs text-primary font-bold [&amp;&gt;div]:bg-primary-container/25 [&amp;&gt;div&gt;span]:font-bold [&amp;&gt;span]:text-primary" data-path="overview" href="#"><div class="flex items-center justify-center w-10 h-7 rounded-full transition-colors"><span class="material-symbols-outlined text-[22px]">analytics</span></div><span class="font-label-sm text-label-sm tracking-tight text-center truncate w-full">Overview</span></a><a class="flex flex-col items-center justify-center w-16 h-14 rounded-xl text-on-surface-variant hover:text-on-surface transition-all gap-space-xs" data-path="merchants" href="#"><div class="flex items-center justify-center w-10 h-7 rounded-full transition-colors"><span class="material-symbols-outlined text-[22px]">store</span></div><span class="font-label-sm text-label-sm tracking-tight text-center truncate w-full">Merchants</span></a><a class="flex flex-col items-center justify-center w-16 h-14 rounded-xl text-on-surface-variant hover:text-on-surface transition-all gap-space-xs" data-path="products-&amp;-bags" href="#"><div class="flex items-center justify-center w-10 h-7 rounded-full transition-colors"><span class="material-symbols-outlined text-[22px]">shopping_bag</span></div><span class="font-label-sm text-label-sm tracking-tight text-center truncate w-full">Bags</span></a><a class="flex flex-col items-center justify-center w-16 h-14 rounded-xl text-on-surface-variant hover:text-on-surface transition-all gap-space-xs" data-path="discounts" href="#"><div class="flex items-center justify-center w-10 h-7 rounded-full transition-colors"><span class="material-symbols-outlined text-[22px]">percent</span></div><span class="font-label-sm text-label-sm tracking-tight text-center truncate w-full">Discounts</span></a><a class="flex flex-col items-center justify-center w-16 h-14 rounded-xl text-on-surface-variant hover:text-on-surface transition-all gap-space-xs" data-path="finance-&amp;-reports" href="#"><div class="flex items-center justify-center w-10 h-7 rounded-full transition-colors"><span class="material-symbols-outlined text-[22px]">account_balance_wallet</span></div><span class="font-label-sm text-label-sm tracking-tight text-center truncate w-full">Finance</span></a></div></nav>
+
+</body></html>
