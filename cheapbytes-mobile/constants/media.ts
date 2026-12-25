@@ -1,0 +1,18 @@
+import { ImageSourcePropType } from 'react-native';
+
+export const BRAND_LOGO: ImageSourcePropType = require('@/assets/images/logo.png');
+
+export const SAMPLE_FOOD_PHOTOS = {
+  zorbasSpread:
+    'https://lh3.googleusercontent.com/aida-public/AB6AXuAEAuRl-dLQwjVf6XPC8ejrzvVQSHg7--MwgZYIw2V-ZLpV4wtXl8TcdSBXimW3PzfnamzpxaGnFsD18955XW1t_DxnGs0YJKbr13Aet51blNfSo-zedsX5n25RvZvBo-qQGQgK3bSp755bxSFfn7SFFQtw9PUOjU_5rP2-7jOhshpWuc5_FzVot5HlRcP8DNYPHtbgMLBoUd3IHTf_g09gv56JRwhncj2X7p58cUU',
+  sourdoughKoulouri:
+    'https://lh3.googleusercontent.com/aida-public/AB6AXuDY6f0VW7ofRol-f4t_snidsbCxjwArOiNaiV3Q_GqMrbE0xZC06am5P4E0_j--GiyJanXUmlHHAet9Vxk5Fm9lJ1xOD8K1tpbRCQfqScjPk4kQwlVAC3pEItBoeq0XNf4BX0d5NNl15-PKiftbtdPifVpy47Q8cCL1Yu4rK9GNhEUGXQ1lPcFsfxqMSMTUiLOn1iEgGk9haDJTXIneVRA_BumPX4qDLhJylQVQoow',
+  spanakopita:
+    'https://lh3.googleusercontent.com/aida-public/AB6AXuCUf0Sxa30_XQ-9QjRBHZdjMPghB0whCFlLEP6AfFimF84_q8cdJTsS98LT935lJC9Mx4kKAh205-1P6nFE7JAs0Y6SjNewNhBNPA6QJFLH7KPW3DgC-2cBjkrTibW4lL_kqMonF7GWnhFAJAnRrlWkY5IAxKXL2kMPQag5COIFhya40OKU2jdFejMLiGko_pAoSOz0MWuVBM8rMzDTyzxHjFL_kZhu_e3Fk5zCmFM',
+  croissants:
+    'https://lh3.googleusercontent.com/aida-public/AB6AXuBLLuDm_pWqcezAcTd2akS43tY09mBue8AjFKlX8m2CKSxwgmNa97-WB167rmes_o_XcEM50wTToHbpJaP1FRyRV6i1_qwBKlwsf0mxQ9--cEbz4pyUwVADVDn8Xc_75lyZeluJm4JvolrNlaoFKT4uePELAd45kfykzGTjNkqI2cxn4TfeZUltKRitzx989J6-pplCZLF7T10o0YaIsmJF1C80qH1gCVXWp43B0xI',
+  medLunch:
+    'https://lh3.googleusercontent.com/aida-public/AB6AXuDAhMHhVAHLpDFRnIfYT5Svf4Ppy91B2_Qq3pE8Zl_RJwtUH-Di-nENOyd9o7nILyfLnwnHD8FKuJJoQ163qtTByiGQlSK0_V3BtRekGefHOOH7aVjsE99CYO-1Px98DuaRe_m8DaOIE1HGtYFy8HmNPHx6aTofzy2FYgUd81asly51rRTcyLfUTW04pKVUstmG27UZjYBLmwfBr9iTtnJ_ESWQypwk8tA6noS45jo',
+  halloumiDeli:
+    'https://lh3.googleusercontent.com/aida-public/AB6AXuC0yQKkVgs3CQuRGG-vT2NmKVXU5tZ803LdFSkr7Mf6IaCRtCNDmCAQTrnKcicFmEnPcon1Elk6zY6R4nMQqhle4iUrMgewjIkapieqYAvoUPzbeb0fwv25PUWNXU0aCkTIGaiHpKUKHzg8FlGAo19e_hmeYO-Nng9498u5sK7uMdPxI9Bo2UOAjRQ1msXADrppgex6Dzz3UdmwvASYlMW17qN6ixUhEpHrsL9_SSQ',
+} as const;

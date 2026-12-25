@@ -1,0 +1,72 @@
+{
+  "expo": {
+    "name": "CheapBytes Cyprus",
+    "slug": "cheapbytes-cyprus",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icons/icon.png",
+    "scheme": "cheapbytes",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/icons/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#fdf9f2"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "cy.cheapbytes.mobile",
+      "infoPlist": {
+        "NSCameraUsageDescription": "CheapBytes uses the camera to scan customer QR pickup passes and photograph surplus food bags.",
+        "NSPhotoLibraryUsageDescription": "CheapBytes lets you upload photos of your surplus food bags and rescue hauls.",
+        "NSLocationWhenInUseUsageDescription": "CheapBytes uses your location to discover nearby bakeries, cafés, and taverns with surplus food bags."
+      }
+    },
+    "android": {
+      "package": "cy.cheapbytes.mobile",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icons/adaptive-icon.png",
+        "backgroundColor": "#f5eac0"
+      },
+      "permissions": [
+        "CAMERA",
+        "READ_MEDIA_IMAGES",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow CheapBytes to scan customer QR pickup codes and take food bag photos."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow CheapBytes to select food bag and haul photos from your library."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow CheapBytes to find nearby surplus food bags across Cyprus."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icons/icon.png",
+          "color": "#426650"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
