@@ -7,12 +7,6 @@
     "icon": "./assets/icons/icon.png",
     "scheme": "cheapbytes",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
-    "splash": {
-      "image": "./assets/icons/splash-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#fdf9f2"
-    },
     "ios": {
       "supportsTablet": false,
       "bundleIdentifier": "cy.cheapbytes.mobile",
@@ -63,10 +57,22 @@
           "icon": "./assets/icons/icon.png",
           "color": "#426650"
         }
+      ],
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/icons/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#fdf9f2"
+        }
       ]
     ],
     "experiments": {
       "typedRoutes": true
     }
+
+    
   }
 }
