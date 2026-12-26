@@ -162,7 +162,7 @@ const styles = StyleSheet.create({
   cameraWrap: { height: 290, position: 'relative', backgroundColor: Colors.black },
   camera: { flex: 1 },
   reticleOverlay: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     alignItems: 'center',
     justifyContent: 'center',
     backgroundColor: 'rgba(17, 17, 14, 0.25)',

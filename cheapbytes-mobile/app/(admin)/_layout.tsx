@@ -23,37 +23,48 @@ export default function AdminTabsLayout() {
         name="dashboard"
         options={{
           title: 'Overview',
-          tabBarIcon: ({ color, size }) => <Ionicons name="stats-chart-outline" size={size} color={color} />,
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="stats-chart-outline" size={size} color={typeof color === 'string' ? color : Colors.outline} />
+          ),
         }}
       />
       <Tabs.Screen
         name="merchants"
         options={{
           title: 'Merchants',
-          tabBarIcon: ({ color, size }) => <Ionicons name="storefront-outline" size={size} color={color} />,
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="storefront-outline" size={size} color={typeof color === 'string' ? color : Colors.outline} />
+          ),
         }}
       />
       <Tabs.Screen
         name="orders"
         options={{
           title: 'Orders',
-          tabBarIcon: ({ color, size }) => <Ionicons name="receipt-outline" size={size} color={color} />,
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="receipt-outline" size={size} color={typeof color === 'string' ? color : Colors.outline} />
+          ),
         }}
       />
       <Tabs.Screen
         name="discounts"
         options={{
           title: 'Discounts',
-          tabBarIcon: ({ color, size }) => <Ionicons name="pricetag-outline" size={size} color={color} />,
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="pricetag-outline" size={size} color={typeof color === 'string' ? color : Colors.outline} />
+          ),
         }}
       />
       <Tabs.Screen
         name="settings"
         options={{
           title: 'Settings',
-          tabBarIcon: ({ color, size }) => <Ionicons name="settings-outline" size={size} color={color} />,
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="settings-outline" size={size} color={typeof color === 'string' ? color : Colors.outline} />
+          ),
         }}
       />
+
       {/* Hidden secondary routes */}
       <Tabs.Screen name="customers" options={{ href: null }} />
       <Tabs.Screen name="verification" options={{ href: null }} />

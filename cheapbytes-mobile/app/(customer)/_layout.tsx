@@ -29,14 +29,18 @@ export default function CustomerTabsLayout() {
         name="explore"
         options={{
           title: t(language, 'explore'),
-          tabBarIcon: ({ color, size }) => <Ionicons name="storefront-outline" size={size} color={color} />,
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="storefront-outline" size={size} color={typeof color === 'string' ? color : Colors.outline} />
+          ),
         }}
       />
       <Tabs.Screen
         name="map"
         options={{
           title: t(language, 'map'),
-          tabBarIcon: ({ color, size }) => <Ionicons name="map-outline" size={size} color={color} />,
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="map-outline" size={size} color={typeof color === 'string' ? color : Colors.outline} />
+          ),
         }}
       />
       <Tabs.Screen
@@ -45,23 +49,30 @@ export default function CustomerTabsLayout() {
           title: t(language, 'cart'),
           tabBarBadge: itemCount > 0 ? itemCount : undefined,
           tabBarBadgeStyle: { backgroundColor: Colors.secondary, color: Colors.white },
-          tabBarIcon: ({ color, size }) => <Ionicons name="bag-handle-outline" size={size} color={color} />,
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="bag-handle-outline" size={size} color={typeof color === 'string' ? color : Colors.outline} />
+          ),
         }}
       />
       <Tabs.Screen
         name="orders"
         options={{
           title: t(language, 'orders'),
-          tabBarIcon: ({ color, size }) => <Ionicons name="receipt-outline" size={size} color={color} />,
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="receipt-outline" size={size} color={typeof color === 'string' ? color : Colors.outline} />
+          ),
         }}
       />
       <Tabs.Screen
         name="profile"
         options={{
           title: t(language, 'profile'),
-          tabBarIcon: ({ color, size }) => <Ionicons name="person-outline" size={size} color={color} />,
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="person-outline" size={size} color={typeof color === 'string' ? color : Colors.outline} />
+          ),
         }}
       />
+
       {/* Hidden pushed / modal routes inside customer group */}
       <Tabs.Screen name="community" options={{ href: null }} />
       <Tabs.Screen name="search" options={{ href: null }} />

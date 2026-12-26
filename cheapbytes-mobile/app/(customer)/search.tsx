@@ -106,7 +106,7 @@ export default function CustomerSearchScreen() {
                 title="No matching bags"
                 message="Try widening your discount or price filters."
               />
-            ) : null
+            ) : undefined
           }
         />
       </Screen>
