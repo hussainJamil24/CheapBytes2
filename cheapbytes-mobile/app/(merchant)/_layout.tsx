@@ -27,37 +27,48 @@ export default function MerchantTabsLayout() {
         name="dashboard"
         options={{
           title: t(language, 'dashboard'),
-          tabBarIcon: ({ color, size }) => <Ionicons name="grid-outline" size={size} color={color} />,
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="grid-outline" size={size} color={typeof color === 'string' ? color : Colors.outline} />
+          ),
         }}
       />
       <Tabs.Screen
         name="inventory"
         options={{
           title: t(language, 'inventory'),
-          tabBarIcon: ({ color, size }) => <Ionicons name="cube-outline" size={size} color={color} />,
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="cube-outline" size={size} color={typeof color === 'string' ? color : Colors.outline} />
+          ),
         }}
       />
       <Tabs.Screen
         name="scanner"
         options={{
           title: t(language, 'scan'),
-          tabBarIcon: ({ color, size }) => <Ionicons name="qr-code-outline" size={size} color={color} />,
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="qr-code-outline" size={size} color={typeof color === 'string' ? color : Colors.outline} />
+          ),
         }}
       />
       <Tabs.Screen
         name="orders"
         options={{
           title: t(language, 'orders'),
-          tabBarIcon: ({ color, size }) => <Ionicons name="clipboard-outline" size={size} color={color} />,
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="clipboard-outline" size={size} color={typeof color === 'string' ? color : Colors.outline} />
+          ),
         }}
       />
       <Tabs.Screen
         name="reports"
         options={{
           title: t(language, 'reports'),
-          tabBarIcon: ({ color, size }) => <Ionicons name="bar-chart-outline" size={size} color={color} />,
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="bar-chart-outline" size={size} color={typeof color === 'string' ? color : Colors.outline} />
+          ),
         }}
       />
+
       {/* Hidden secondary routes */}
       <Tabs.Screen name="business-profile" options={{ href: null }} />
       <Tabs.Screen name="add-bag" options={{ href: null }} />
