@@ -1,3 +1,4 @@
+import * as Linking from 'expo-linking';
 import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
 import type { Session } from '@supabase/supabase-js';
 import { supabase, isSupabaseConfigured } from '@/lib/supabase';
@@ -228,14 +229,20 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   );
 
   const requestPasswordReset = useCallback(async (email: string) => {
-    if (!isSupabaseConfigured) {
-      throw new Error('Supabase is not configured. Add your project URL and anon key to .env.');
-    }
-    const { error } = await supabase.auth.resetPasswordForEmail(email, {
-      redirectTo: 'cheapbytes://login',
-    });
-    if (error) throw new Error(error.message);
-  }, []);
+  if (!isSupabaseConfigured) {
+    throw new Error('Supabase is not configured.');
+  }
+
+  const redirectTo = Linking.createURL('reset-password');
+
+  console.log('Password recovery redirect:', redirectTo);
+
+  const { error } = await supabase.auth.resetPasswordForEmail(email, {
+    redirectTo,
+  });
+
+  if (error) throw new Error(error.message);
+}, []);
 
   const updateProfile = useCallback(
     async (patch: Partial<Pick<Profile, 'full_name' | 'phone' | 'city' | 'avatar_url'>>) => {

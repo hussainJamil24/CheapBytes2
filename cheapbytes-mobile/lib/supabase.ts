@@ -20,7 +20,8 @@ export const isSupabaseConfigured =
   Boolean(supabaseUrl) &&
   Boolean(supabaseAnonKey) &&
   !supabaseUrl.includes('YOUR_PROJECT_REF') &&
-  !supabaseAnonKey.includes('YOUR_SUPABASE_ANON_KEY');
+  !supabaseAnonKey.includes('YOUR_SUPABASE_ANON_KEY') &&
+  !supabaseAnonKey.includes('YOUR_SUPABASE_PUBLISHABLE_KEY');
 
 export const supabase = createClient(
   isSupabaseConfigured ? supabaseUrl : 'https://placeholder.supabase.co',
@@ -31,6 +32,7 @@ export const supabase = createClient(
       autoRefreshToken: true,
       persistSession: true,
       detectSessionInUrl: false,
+      flowType: 'pkce',
     },
   },
 );
